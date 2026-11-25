@@ -44,11 +44,11 @@ inputs:
   - masc: actividad negociadora previa intentada (solo división judicial, LO 1/2025)
   - comunidad_autonoma: para la advertencia del Impuesto de Sucesiones
 outputs:
-  - aceptacion_herencia: documento de aceptación (pura y simple o a beneficio de inventario), markdown, DRAFT
-  - renuncia_herencia: minuta de renuncia para elevar a escritura notarial, markdown, DRAFT
-  - requerimiento_1005: solicitud de interpelación notarial al heredero silente, markdown, DRAFT
-  - cuaderno_particional: cuaderno particional completo, markdown, DRAFT
-  - solicitud_division_judicial: solicitud de división judicial de la herencia (Arts. 782 y ss. LEC), markdown, DRAFT
+  - aceptacion_herencia: documento de aceptación (pura y simple o a beneficio de inventario), markdown
+  - renuncia_herencia: minuta de renuncia para elevar a escritura notarial, markdown
+  - requerimiento_1005: solicitud de interpelación notarial al heredero silente, markdown
+  - cuaderno_particional: cuaderno particional completo, markdown
+  - solicitud_division_judicial: solicitud de división judicial de la herencia (Arts. 782 y ss. LEC), markdown
 references:
   - references/cc-aceptacion-renuncia-division.md
   - references/cc-particion-herencia.md
@@ -56,6 +56,7 @@ references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/impuesto-sucesiones-y-plazos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-aceptacion-herencia.md
   - assets/template-cuaderno-particional.md
@@ -65,8 +66,6 @@ assets:
 ---
 
 # Tramitar la Herencia: Aceptación, Renuncia, Interpelación y Partición
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -249,7 +248,10 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

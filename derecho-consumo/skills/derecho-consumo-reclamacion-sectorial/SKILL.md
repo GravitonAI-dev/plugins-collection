@@ -74,9 +74,9 @@ inputs:
   - datos_pedido: fecha del pedido, fecha de recepción, importe y medio de pago
   - prueba: billetes, facturas, tarjetas de embarque, capturas, partes de irregularidad y comunicaciones
 outputs:
-  - reclamacion_transporte_aereo: reclamación a la compañía aérea con escalado a la Agencia Estatal de Seguridad Aérea, DRAFT
-  - reclamacion_suministros: reclamación de suministros y telecomunicaciones con escalado sectorial, DRAFT
-  - comunicacion_desistimiento: comunicación de desistimiento de compra a distancia con solicitud de reembolso, DRAFT
+  - reclamacion_transporte_aereo: reclamación a la compañía aérea con escalado a la Agencia Estatal de Seguridad Aérea
+  - reclamacion_suministros: reclamación de suministros y telecomunicaciones con escalado sectorial
+  - comunicacion_desistimiento: comunicación de desistimiento de compra a distancia con solicitud de reembolso
   - checklist_plazos_y_organismos: plazos aplicables, organismo competente en cada fase y prueba a conservar
 references:
   - references/transporte-aereo-compensacion-y-aesa.md
@@ -89,8 +89,6 @@ assets:
 ---
 
 # Reclamaciones de Consumo Sectoriales (Vuelos, Suministros y Desistimiento)
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -259,12 +257,11 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el escrito es un borrador preparatorio; debe ser revisado por un profesional antes de su envío.
-2. **Prueba del envío:** conviene remitir la reclamación por un medio que deje constancia (formulario con acuse, correo electrónico con confirmación de lectura o burofax). Sin prueba del envío, el escalado posterior se complica.
-3. **Reclamación previa obligatoria:** los organismos sectoriales y las administraciones de consumo exigen acreditar que se reclamó antes a la empresa y que esta no respondió satisfactoriamente. Conservar el número de incidencia que la empresa asigne.
-4. **Naturaleza del pronunciamiento:** los informes de los organismos sectoriales y las resoluciones de consumo no siempre son vinculantes ni ejecutivas. Si la empresa no cumple, la vía siguiente es la judicial o el arbitraje de consumo cuando la empresa esté adherida.
-5. **Plazos:** el desistimiento tiene un plazo perentorio de catorce días naturales; las incidencias de equipaje tienen plazos muy breves; las acciones de reclamación de cantidad tienen su propio plazo de prescripción. Vencidos, el derecho se pierde o su reclamación se dificulta gravemente.
-6. **Acumulación de derechos:** en transporte aéreo, la compensación, el reembolso o transporte alternativo y la asistencia son derechos distintos: aceptar un vale o una gestión comercial no implica renunciar a la compensación, y conviene no firmar renuncias.
+1. **Prueba del envío:** conviene remitir la reclamación por un medio que deje constancia (formulario con acuse, correo electrónico con confirmación de lectura o burofax). Sin prueba del envío, el escalado posterior se complica.
+2. **Reclamación previa obligatoria:** los organismos sectoriales y las administraciones de consumo exigen acreditar que se reclamó antes a la empresa y que esta no respondió satisfactoriamente. Conservar el número de incidencia que la empresa asigne.
+3. **Naturaleza del pronunciamiento:** los informes de los organismos sectoriales y las resoluciones de consumo no siempre son vinculantes ni ejecutivas. Si la empresa no cumple, la vía siguiente es la judicial o el arbitraje de consumo cuando la empresa esté adherida.
+4. **Plazos:** el desistimiento tiene un plazo perentorio de catorce días naturales; las incidencias de equipaje tienen plazos muy breves; las acciones de reclamación de cantidad tienen su propio plazo de prescripción. Vencidos, el derecho se pierde o su reclamación se dificulta gravemente.
+5. **Acumulación de derechos:** en transporte aéreo, la compensación, el reembolso o transporte alternativo y la asistencia son derechos distintos: aceptar un vale o una gestión comercial no implica renunciar a la compensación, y conviene no firmar renuncias.
 
 ---
 

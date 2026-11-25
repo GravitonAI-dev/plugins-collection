@@ -1,8 +1,5 @@
 # CONTRATO DE TRABAJO DE DURACIÓN DETERMINADA POR CIRCUNSTANCIAS DE LA PRODUCCIÓN — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y formalización. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -102,14 +99,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y formalización.  
-> 2. **La causa de temporalidad debe ser real, concreta y estar expresada en el contrato.** Una causa genérica que se limite a reproducir el texto legal determina la conversión del contrato en indefinido y constituye infracción sancionable.  
-> 3. Duración máxima: **seis meses**, ampliable hasta **un año** por convenio colectivo de ámbito sectorial. Si se concertó por duración inferior al máximo, cabe **una única prórroga** hasta alcanzarlo.  
-> 4. Para atender situaciones ocasionales, previsibles y de duración reducida y delimitada existe un régimen distinto, con límite anual de días y comunicación a la representación legal de los trabajadores. Verificar el texto vigente del artículo 15.2 antes de acogerse a él.  
-> 5. **Encadenamiento (artículo 15.5):** comprobar los contratos previos de la persona trabajadora y del puesto en los últimos veinticuatro meses. Superados los límites legales, adquiere la condición de fija.  
-> 6. El alta en la Seguridad Social debe solicitarse con anterioridad al inicio de la prestación; el contenido del contrato debe comunicarse al servicio público de empleo en los diez días hábiles siguientes a su concertación.  
-> 7. Preaviso de quince días para la denuncia del contrato si su duración es superior a un año.

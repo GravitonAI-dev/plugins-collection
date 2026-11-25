@@ -1,11 +1,5 @@
 # BUROFAX DE REQUERIMIENTO PREVIO DE PAGO — {{NOMBRE_ACREEDOR}} a {{NOMBRE_DEUDOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Documento de requerimiento extrajudicial que sirve para constituir en mora al deudor (Art. 1100 CC)  
-> y acreditar el intento de solución previa (MASC, LO 1/2025). Enviar por burofax con acuse de recibo y certificación de texto.
-
----
-
 Remitente: {{NOMBRE_ACREEDOR}}, con NIF/CIF {{NIF_ACREEDOR}}, domicilio en {{DOMICILIO_ACREEDOR}}.
 
 Destinatario: {{NOMBRE_DEUDOR}}, con NIF/CIF {{NIF_DEUDOR}}, domicilio en {{DOMICILIO_DEUDOR}}.
@@ -39,11 +33,3 @@ Atentamente,
 
 ___________________________  
 {{NOMBRE_ACREEDOR}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su envío.  
-> 2. Enviar por burofax con acuse de recibo y certificación de contenido; conservar todos los justificantes.  
-> 3. El requerimiento constituye en mora al deudor (Art. 1100 CC) y sirve como intento de solución previa (MASC).  
-> 4. Ajustar el plazo de pago y el medio de pago a la práctica del despacho y al caso concreto.

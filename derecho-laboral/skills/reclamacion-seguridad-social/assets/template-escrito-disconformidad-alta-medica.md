@@ -1,10 +1,5 @@
 # ESCRITO DE DISCONFORMIDAD CON EL ALTA MÉDICA
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> **PLAZO BREVÍSIMO Y CONTADO EN DÍAS NATURALES.** Alta notificada el {{FECHA_NOTIFICACION_ALTA: fecha (DD/MM/AAAA)}} — fecha límite calculada: {{FECHA_LIMITE_DISCONFORMIDAD: fecha (DD/MM/AAAA)}}. Verificar el plazo vigente antes de presentar.
-
----
-
 **A LA {{ORGANO_DESTINATARIO: denominación del órgano destinatario}}**  
 {{DIRECCION_ORGANO: dirección del órgano}}
 
@@ -78,15 +73,3 @@ DNI/NIE {{DNI_INTERESADO: DNI/NIE}}
 ## DOCUMENTACIÓN QUE SE ACOMPAÑA
 
 {{RELACION_DOCUMENTACION_APORTADA: lista, un elemento por línea}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **EL PLAZO ES DE DÍAS NATURALES Y MUY BREVE.** Verificar en el texto vigente de la Ley General de la Seguridad Social y en su normativa de desarrollo el plazo exacto, el órgano ante el que debe presentarse y el procedimiento aplicable, **antes** de presentar. El régimen difiere según el alta la emita el servicio público de salud, la mutua colaboradora o el Instituto Nacional de la Seguridad Social, y según se hayan agotado o no los plazos máximos de la incapacidad temporal.  
-> 3. **Presentar dentro de plazo y ante el órgano correcto es determinante:** fuera de plazo o ante órgano incompetente, el alta despliega todos sus efectos y la única vía restante es la impugnación de la resolución que ponga fin al proceso.  
-> 4. **El alta produce efectos desde la fecha consignada** salvo que la normativa aplicable prevea la prórroga de los efectos de la situación de incapacidad temporal durante la tramitación de la disconformidad. Verificarlo: de ello depende que el trabajador deba o no reincorporarse mientras se resuelve.  
-> 5. **La prueba es médica y debe estar disponible ya.** Un escrito de disconformidad sin informes que acrediten la persistencia de las limitaciones funcionales tiene poca probabilidad de éxito. Aportar informes de especialista con pruebas objetivas y descripción de limitaciones, no solo diagnósticos.  
-> 6. Si el alta se produce por agotamiento de los plazos máximos de la incapacidad temporal, valorar en paralelo la solicitud de incapacidad permanente y el efecto de la reincorporación sobre esa solicitud.  
-> 7. Presentar por registro con **justificante fechado** o por la sede electrónica del órgano, conservando el acuse.  
-> 8. Comunicar a la empresa la situación con constancia escrita, para evitar que la falta de reincorporación se interprete como ausencia injustificada.

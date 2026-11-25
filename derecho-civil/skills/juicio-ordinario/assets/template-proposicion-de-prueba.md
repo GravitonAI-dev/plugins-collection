@@ -1,11 +1,5 @@
 # PROPOSICIÓN DE PRUEBA — JUICIO ORDINARIO — {{NOMBRE_ACTOR}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado antes de la vista. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Proposición de prueba para la audiencia previa (Art. 429 LEC; medios de los Arts. 281-386 LEC).
-
----
-
 ## Datos del procedimiento
 
 | Campo | Dato |
@@ -56,11 +50,3 @@ Cada medio propuesto guarda relación directa con los hechos controvertidos fija
 ## SUPLICO (a integrar en el acta de la audiencia previa)
 
 Que se admitan los medios de prueba propuestos y se señale día y hora para la celebración del juicio, con citación de las partes, testigos y peritos que corresponda.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT de preparación interna. Debe ser revisado por el abogado que asista a la vista.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. La prueba se propone verbalmente en la audiencia previa (Art. 429 LEC); esta minuta ordena su contenido.  
-> 4. El tribunal resuelve sobre la admisión según pertinencia y utilidad (Art. 283 LEC) y puede señalar prueba conveniente (Art. 429.1 LEC).

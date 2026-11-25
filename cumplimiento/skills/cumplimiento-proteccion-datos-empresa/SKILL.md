@@ -72,9 +72,9 @@ inputs:
   - datos_encargado: razón social del proveedor, servicio prestado, subencargados y ubicación de los datos
   - datos_brecha: fecha y hora de detección, naturaleza del incidente, datos y personas afectadas, medidas adoptadas
 outputs:
-  - registro_actividades_tratamiento: registro de actividades de tratamiento por finalidad, DRAFT
-  - contrato_encargado_tratamiento: contrato de encargado del tratamiento con contenido mínimo, DRAFT
-  - notificacion_brecha: notificación de violación de seguridad a la autoridad y comunicación a interesados, DRAFT
+  - registro_actividades_tratamiento: registro de actividades de tratamiento por finalidad
+  - contrato_encargado_tratamiento: contrato de encargado del tratamiento con contenido mínimo
+  - notificacion_brecha: notificación de violación de seguridad a la autoridad y comunicación a interesados
   - checklist_cumplimiento: obligaciones exigibles según plantilla y riesgo, con sus plazos
 references:
   - references/rgpd-registro-encargado-y-brechas.md
@@ -87,8 +87,6 @@ assets:
 ---
 
 # Documentación de Protección de Datos de la Empresa (Registro, Encargado y Brechas)
-
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -262,12 +260,11 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el documento es un borrador preparatorio; debe ser revisado por un profesional antes de su aprobación y publicación.
-2. **La ausencia del documento es la infracción:** no tener registro de actividades, o comunicar datos a un proveedor sin contrato de encargado, se sanciona por sí mismo, sin necesidad de que exista ningún incidente.
-3. **Plazo de setenta y dos horas:** la notificación de una brecha a la autoridad debe hacerse sin dilación indebida y, a más tardar, en setenta y dos horas desde que el responsable tuvo conocimiento. Si se supera, hay que notificar igualmente y motivar el retraso.
-4. **Documento vivo:** el registro debe actualizarse cuando cambien los tratamientos, y el protocolo de brechas exige un registro interno de todos los incidentes, notificables o no.
-5. **Derechos de los interesados:** deben atenderse en el plazo de un mes, prorrogable de forma motivada. Conviene tener el procedimiento definido antes de recibir la primera solicitud.
-6. **Delegado de protección de datos y evaluación de impacto:** su exigencia depende de la actividad y del tipo de tratamiento, no solo del tamaño de la empresa. Si concurre alguno de los supuestos legales, la designación es obligatoria y debe comunicarse a la autoridad.
+1. **La ausencia del documento es la infracción:** no tener registro de actividades, o comunicar datos a un proveedor sin contrato de encargado, se sanciona por sí mismo, sin necesidad de que exista ningún incidente.
+2. **Plazo de setenta y dos horas:** la notificación de una brecha a la autoridad debe hacerse sin dilación indebida y, a más tardar, en setenta y dos horas desde que el responsable tuvo conocimiento. Si se supera, hay que notificar igualmente y motivar el retraso.
+3. **Documento vivo:** el registro debe actualizarse cuando cambien los tratamientos, y el protocolo de brechas exige un registro interno de todos los incidentes, notificables o no.
+4. **Derechos de los interesados:** deben atenderse en el plazo de un mes, prorrogable de forma motivada. Conviene tener el procedimiento definido antes de recibir la primera solicitud.
+5. **Delegado de protección de datos y evaluación de impacto:** su exigencia depende de la actividad y del tipo de tratamiento, no solo del tamaño de la empresa. Si concurre alguno de los supuestos legales, la designación es obligatoria y debe comunicarse a la autoridad.
 
 ---
 

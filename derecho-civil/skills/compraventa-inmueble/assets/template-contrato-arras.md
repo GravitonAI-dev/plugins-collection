@@ -1,10 +1,5 @@
 # CONTRATO DE ARRAS O SEÑAL SOBRE BIEN INMUEBLE — {{NOMBRE_VENDEDOR}} / {{NOMBRE_COMPRADOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LAU verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}
-
----
-
 En {{MUNICIPIO_FIRMA}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -136,13 +131,3 @@ Fecha: {{FECHA_FIRMA_VENDEDOR}}
 Nombre: {{NOMBRE_COMPRADOR}}  
 Firma: ___________________________  
 Fecha: {{FECHA_FIRMA_COMPRADOR}}
-
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Este documento **no transmite la propiedad ni es inscribible** en el Registro de la Propiedad: la transmisión requiere escritura pública notarial.  
-> 3. Antes de firmar, obtenga nota simple o certificación del Registro de la Propiedad, certificado de la comunidad de propietarios y último recibo del Impuesto sobre Bienes Inmuebles.  
-> 4. La clase de arras pactada en la cláusula cuarta determina si una parte puede retirarse lícitamente de la compraventa. Verifíquela antes de firmar.  
-> 5. Versión del Código Civil y de la LAU verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.
-

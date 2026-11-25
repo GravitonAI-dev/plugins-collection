@@ -1,11 +1,5 @@
 # PETICIÓN INICIAL DE PROCESO MONITORIO (RENTAS DE ARRENDAMIENTO) — {{NOMBRE_ACREEDOR}} contra {{NOMBRE_DEUDOR}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Variante para reclamación de rentas impagadas. Conecta con la skill `derecho-civil-arrendamiento`.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_DEUDOR}}
 
 En {{LUGAR}}, a {{FECHA_PETICION}}
@@ -68,13 +62,3 @@ Firma del peticionario / representante:
 
 ___________________________  
 {{NOMBRE_ACREEDOR}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. La reclamación de rentas por monitorio no incluye el desahucio: para recuperar la posesión procede el juicio de desahucio (que puede acumular la reclamación de rentas). Valorar la vía más adecuada con un abogado.  
-> 4. Competencia exclusiva del Juzgado de Primera Instancia del domicilio del deudor (Art. 813 LEC).  
-> 5. Si el deudor se opone, el asunto pasa a juicio verbal u ordinario según la cuantía (Art. 818 LEC).  
-> 6. Conservar el justificante del burofax de requerimiento previo (intento de MASC, LO 1/2025).

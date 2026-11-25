@@ -1,10 +1,5 @@
 # CONTRATO DE ARRENDAMIENTO DE VIVIENDA — {{NOMBRE_ARRENDADOR}} / {{NOMBRE_ARRENDATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su firma. No constituye asesoramiento jurídico.**  
-> Versión de la LAU verificada en el BOE: {{FECHA_VERIFICACION_LAU}}
-
----
-
 En {{MUNICIPIO}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -137,10 +132,3 @@ Fecha: {{FECHA_FIRMA_ARRENDATARIO}}
 ---
 
 ## INVENTARIO DE MOBILIARIO Y ENSERES (ANEXO I)
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión de la LAU verificada: {{FECHA_VERIFICACION_LAU}}.  
-> 3. El depósito de fianza ante {{ORGANISMO_DEPOSITO_FIANZA}} es obligatorio en el plazo de {{PLAZO_DEPOSITO}} desde la firma.  
-> 4. Se recomienda la inscripción del contrato en el Registro de la Propiedad para mayor seguridad jurídica (Art. 37 LAU).

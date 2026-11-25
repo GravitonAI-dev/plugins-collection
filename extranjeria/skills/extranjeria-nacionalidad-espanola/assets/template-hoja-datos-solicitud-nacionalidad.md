@@ -1,10 +1,6 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # HOJA DE DATOS — SOLICITUD DE NACIONALIDAD ESPAÑOLA POR RESIDENCIA
 
 **Modelo oficial y sede de presentación verificados con fecha:** {{FECHA_VERIFICACION_MODELO: fecha de la verificación en formato DD/MM/AAAA}}
-
-> Esta hoja **no sustituye** al formulario oficial: reúne y ordena los datos que este exige, para volcarlos sin errores. Los nombres deben transcribirse **exactamente** como figuran en el pasaporte y en la certificación de nacimiento.
 
 ---
 

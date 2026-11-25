@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # HOJA DE DATOS — IMPUESTO SOBRE TRANSMISIONES PATRIMONIALES (MODELO 600)
 
 Documento preparatorio para cumplimentar la autoliquidación en la sede electrónica de la comunidad autónoma competente. No es el modelo oficial.

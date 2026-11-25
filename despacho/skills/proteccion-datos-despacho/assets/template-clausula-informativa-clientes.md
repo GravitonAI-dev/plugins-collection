@@ -1,9 +1,5 @@
 # INFORMACIÓN SOBRE PROTECCIÓN DE DATOS PERSONALES
 
-> **DRAFT — para revisión por el profesional responsable o por el delegado de protección de datos antes de su entrega. Debe cumplir el contenido del deber de información exigido por el Reglamento (UE) 2016/679, cuyo listado vigente debe verificarse.**
-
----
-
 ## Información básica
 
 | Elemento | Contenido |
@@ -99,17 +95,3 @@ Aplicamos medidas técnicas y organizativas apropiadas para garantizar un nivel 
 Fecha de esta información: {{FECHA_INFORMACION: fecha (DD/MM/AAAA)}}
 
 {{BLOQUE_ACUSE_RECIBO_CLIENTE: bloque condicional que inserta la skill}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable o por el delegado de protección de datos antes de su entrega.  
-> 2. **Verificar el contenido vigente del deber de información** en el Reglamento (UE) 2016/679 y comprobar que la cláusula lo cumple íntegramente, tanto en su capa básica como en la adicional.  
-> 3. **El consentimiento no es la base jurídica por defecto.** La relación con el cliente se funda en la ejecución del contrato y en el cumplimiento de obligaciones legales. Invocar el consentimiento donde no corresponde permite su retirada para un tratamiento que no dependía de la voluntad del interesado.  
-> 4. **La cláusula debe remitir a documentos que existan.** Una remisión a una política de privacidad inexistente o desactualizada es un defecto por sí misma.  
-> 5. **Datos de terceros aportados por el cliente:** el asunto comporta datos de contrapartes, testigos y familiares. Informar al cliente de su obligación de haber informado a esas personas cuando le corresponda, y valorar el régimen del deber de información respecto de datos no obtenidos del propio interesado, con sus excepciones. **Verificar ese régimen antes de concluir.**  
-> 6. **Terceros del asunto:** para ellos debe elaborarse una cláusula específica, con la base jurídica que corresponda y con la modulación que imponga el secreto profesional o la finalidad del asunto. No utilizar sin adaptación la cláusula de clientes.  
-> 7. **Categorías especiales y datos penales:** si el asunto los comporta, informarlo expresamente con su base jurídica reforzada.  
-> 8. **Transferencias internacionales:** mencionarlas cuando existan, con destino y garantía. Un servicio en la nube de proveedor no europeo es una transferencia internacional.  
-> 9. **Plazos concretos** con su fundamento. "El tiempo necesario" no es un plazo.  
-> 10. **Secreto profesional:** el apartado 6 no es una excusa para no atender los derechos, sino la explicación de sus límites cuando el solicitante es un tercero del asunto. Analizar y responder motivadamente cada solicitud.

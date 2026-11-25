@@ -1,10 +1,5 @@
 # SOLICITUD DE JURA DE CUENTAS — ARTÍCULO 35 DE LA LEY DE ENJUICIAMIENTO CIVIL
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma y presentación. Debe adaptarse a la normativa deontológica del colegio de adscripción.**  
-> Procede exclusivamente respecto de honorarios devengados en un **asunto judicial**, y ante el órgano que conoció de él.
-
----
-
 **AL JUZGADO {{ORGANO_JUDICIAL: denominación del órgano judicial}}**  
 **Autos:** {{CLASE_PROCEDIMIENTO: clase de procedimiento judicial}} n.º {{NUMERO_AUTOS: referencia alfanumérica}}
 
@@ -94,17 +89,3 @@ Abogado — Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} del {{COLE
 3. {{DOCUMENTO_3: documento aportado}}
 4. {{DOCUMENTO_4: documento aportado}}
 5. {{DOCUMENTO_5: documento aportado}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su firma y presentación.  
-> 2. **La jura de cuentas solo procede respecto de honorarios devengados en un asunto judicial**, frente a la parte a la que se defendió, y ante el órgano que conoció de él. No cabe para honorarios de asesoramiento extrajudicial: en ese caso las vías son el proceso monitorio o el declarativo que corresponda por la cuantía.  
-> 3. **La minuta detallada y la manifestación formal son requisitos legales**, no formalidades: sin minuta detallada, o sin la manifestación de que los honorarios son debidos y no han sido satisfechos, la reclamación es inviable.  
-> 4. **Verificar los plazos vigentes del artículo 35** —de requerimiento, de impugnación y de pago tras el decreto— antes de consignarlos o de informar al cliente sobre ellos.  
-> 5. **Trámite según el tipo de impugnación:** si el deudor impugna por honorarios **indebidos**, el trámite es el previsto por remisión al artículo 34; si impugna por **excesivos**, procede previamente su tasación con arreglo al régimen de la tasación de costas, y ahí sí operan los criterios orientativos del colegio. Verificar el trámite vigente.  
-> 6. **El decreto que fije la cantidad debida no es susceptible de recurso, pero no prejuzga la sentencia** que pudiera recaer en un juicio ordinario posterior. Es un procedimiento rápido, no una decisión definitiva sobre el fondo.  
-> 7. **Secreto profesional:** el apartado tercero describe actuaciones, no contenidos. Revisar antes de presentar que no se revele estrategia, confidencias del cliente ni datos de terceros, teniendo presente que el escrito se incorpora a las actuaciones.  
-> 8. **Si el cliente es persona física consumidora**, tener presente que puede operar el control de la cláusula de honorarios desde la perspectiva de la transparencia y de la abusividad. Verificar el estado actual de esta cuestión antes de presentar.  
-> 9. Comprobar la **prescripción** de la acción antes de reclamar, y acreditar el requerimiento previo si se practicó.  
-> 10. Valorar el coste reputacional de la reclamación y la posibilidad de acuerdo antes de acudir a este cauce.

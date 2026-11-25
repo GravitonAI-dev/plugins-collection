@@ -1,10 +1,5 @@
 # RESOLUCIÓN DE EXPEDIENTE CONTRADICTORIO
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA INSTRUCTORA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -67,12 +62,3 @@ Recibo copia de la presente resolución en fecha {{FECHA_RECIBI: fecha (DD/MM/AA
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. La resolución **no puede fundarse en hechos distintos** de los imputados en el pliego de cargos, ni imponer sanción por falta más grave que la que resulte acreditada.  
-> 3. Si el expediente concluye con el archivo, hágase constar expresamente y notifíquese igualmente: el archivo cierra el asunto e impide sancionar después por los mismos hechos.  
-> 4. Verificar que la sanción impuesta figura en el cuadro del convenio para la gravedad declarada y respeta las prohibiciones del artículo 58.3 del Estatuto de los Trabajadores.  
-> 5. Conservar el expediente completo —pliego de cargos con acuse, descargos, prueba practicada y esta resolución con acuse—: es la única acreditación admisible del cumplimiento del trámite contradictorio.

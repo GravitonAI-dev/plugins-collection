@@ -1,12 +1,5 @@
 # DEMANDA DE JUICIO ORDINARIO DE IMPUGNACIÓN DE ACUERDOS DE JUNTA — {{NOMBRE_ACTOR}} contra {{NOMBRE_COMUNIDAD}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LPH y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento sustantivo: artículo 18 de la Ley 49/1960, de 21 de julio, sobre propiedad horizontal.  
-> Fundamento procesal: artículos 249.1.8º y 399 de la Ley 1/2000, de Enjuiciamiento Civil. Juicio ordinario cualquiera que sea la cuantía.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_FINCA}}
 
 {{NOMBRE_PROCURADOR}}, Procurador de los Tribunales, en nombre y representación de {{NOMBRE_ACTOR}}, según acredito con el poder que acompaño como Documento nº 1, bajo la dirección del Letrado {{NOMBRE_LETRADO}}, ante el Juzgado comparezco y, como mejor proceda en Derecho, DIGO:
@@ -86,15 +79,3 @@ SUPLICO AL JUZGADO que tenga por hecha la anterior manifestación.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la normativa verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Solo están legitimados para impugnar los propietarios que salvaron su voto en la junta, los ausentes por cualquier causa y los indebidamente privados del derecho de voto (artículo 18.2 de la Ley de Propiedad Horizontal). Quien voto a favor, o se abstuvo sin salvar el voto, no lo está.  
-> 4. El demandante debe estar al corriente del pago de todas las deudas vencidas con la comunidad, o haberlas consignado judicialmente antes de demandar. La única excepción legal son los acuerdos sobre el establecimiento o la alteración de las cuotas de participación del artículo 9.  
-> 5. El plazo es de CADUCIDAD: tres meses desde la adopción del acuerdo, o un año si es contrario a la ley o a los estatutos. Para los ausentes se computa desde la comunicación del acuerdo. No se interrumpe por reclamación extrajudicial, aunque la solicitud de negociación previa suspende la caducidad conforme al artículo 7.1 de la Ley Orgánica 1/2025.  
-> 6. La impugnación NO suspende la ejecución del acuerdo: la suspensión debe pedirse como medida cautelar y la acuerda el juez oída la comunidad (artículo 18.4 de la Ley de Propiedad Horizontal).  
-> 7. Los documentos fundamentales deben acompañarse con la demanda (artículos 265 y 269 de la Ley de Enjuiciamiento Civil). El acta de la junta y la convocatoria lo son.  
-> 8. Abogado y procurador son preceptivos en el juicio ordinario (artículos 23 y 31 de la Ley de Enjuiciamiento Civil).

@@ -1,11 +1,5 @@
 # DEMANDA DE JUICIO VERBAL DE DESAHUCIO POR PRECARIO — {{NOMBRE_DEMANDANTE}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento procesal: Art. 250.1.2 LEC. Fundamento sustantivo: Arts. 348 y 1750 y ss. del Código Civil.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_INMUEBLE}}
 
 En {{LUGAR}}, a {{FECHA_DEMANDA}}
@@ -82,14 +76,3 @@ Es justicia que pido en {{LUGAR}}, a {{FECHA_DEMANDA}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Competencia del tribunal del lugar donde esté sita la finca (Art. 52.1.7 LEC).  
-> 4. La LO 1/2025 exige acreditar el intento previo de un MASC (Art. 403.2 LEC). Conservar el justificante.  
-> 5. En el desahucio por precario no cabe enervación de la acción (Art. 22.4 LEC).  
-> 6. En precario de vivienda pueden aplicar especialidades de vulnerabilidad y traslado a servicios sociales. Verificar la normativa vigente.  
-> 7. Este proceso es para el precario (cesión gratuita previa). Para la okupación ilegal sin relación previa, la vía es la tutela sumaria de la posesión (Art. 250.1.4 LEC).

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # ALEGACIONES A LA PROPUESTA DE RESOLUCIÓN DESESTIMATORIA
 
 **A la {{ORGANO_COMPETENTE: denominación exacta del órgano competente, verificada}}**
@@ -50,5 +48,3 @@ Que, teniendo por presentado este escrito con los documentos que se acompañan, 
 ---
 
 Fdo.: {{NOMBRE_COMPLETO_SOLICITANTE: nombre y apellidos tal como constan en el pasaporte}}
-
-> **Advertencia.** Estas alegaciones se formulan en el trámite de audiencia previo a la resolución, y no son un recurso. Si la resolución final fuera desestimatoria, dispondrá de un plazo propio para recurrirla, que debe verificarse en la notificación que reciba.

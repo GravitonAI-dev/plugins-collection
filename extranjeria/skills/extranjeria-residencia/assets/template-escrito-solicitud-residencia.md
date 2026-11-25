@@ -1,11 +1,5 @@
 # ESCRITO DE SOLICITUD DE AUTORIZACIÓN DE RESIDENCIA — {{NOMBRE_EXTRANJERO}}
 
-> **DRAFT — para revisión por un gestor colegiado o profesional antes de su presentación. No constituye asesoramiento jurídico ni garantiza la concesión del trámite.**
-> Normativa verificada en el BOE: LOEX (BOE-A-2000-544) y Reglamento RD 1155/2024 (BOE-A-2024-24099).
-> Fecha de verificación normativa: {{FECHA_VERIFICACION}}
-
----
-
 ## A LA OFICINA DE EXTRANJERÍA DE {{PROVINCIA}}
 
 En {{LUGAR}}, a {{FECHA_ESCRITO}}
@@ -45,12 +39,3 @@ Firma del interesado / representante:
 
 ___________________________
 {{NOMBRE_EXTRANJERO}}
-
----
-
-> **Advertencias:**
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un gestor o profesional antes de su presentación.
-> 2. Normativa verificada (LOEX y RD 1155/2024): {{FECHA_VERIFICACION}}.
-> 3. La resolución es DISCRECIONAL de la Administración; puede ser denegada o resolverse por silencio.
-> 4. Debe acompañarse el formulario EX oficial firmado, la documentación del checklist y el justificante del pago de la tasa (modelo 790).
-> 5. Pedir cita previa antes de presentar. Los documentos extranjeros deben ir legalizados o apostillados y traducidos.

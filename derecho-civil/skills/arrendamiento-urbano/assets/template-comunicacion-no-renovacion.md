@@ -1,10 +1,5 @@
 # COMUNICACIÓN DE NO RENOVACIÓN DEL CONTRATO DE ARRENDAMIENTO — {{NOMBRE_REMITENTE}} a {{NOMBRE_DESTINATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su envío. No constituye asesoramiento jurídico.**  
-> Versión de la LAU verificada en el BOE: {{FECHA_VERIFICACION_LAU}}
-
----
-
 **REMITENTE ({{CONDICION_REMITENTE}})**  
 {{NOMBRE_REMITENTE}}  
 {{NIF_REMITENTE}}  
@@ -29,11 +24,3 @@ Sin otro particular, reciba un cordial saludo.
 
 Fdo.: {{NOMBRE_REMITENTE}}  
 {{CONDICION_REMITENTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su envío.  
-> 2. Preaviso mínimo del Art. 10.1 LAU: 4 meses si comunica el arrendador, 2 meses si comunica el arrendatario, contados hacia atrás desde la fecha de vencimiento. Verificar que la fecha de envío efectivo respeta el plazo: una comunicación extemporánea no impide la prórroga anual.  
-> 3. Se recomienda el envío por burofax con certificación de texto y acuse de recibo, al domicilio de notificaciones fijado en el contrato.  
-> 4. Esta comunicación es para el vencimiento del plazo o de sus prórrogas (Art. 10 LAU); no sirve para resolver el contrato por incumplimiento (Art. 27 LAU) ni para la recuperación por necesidad del arrendador (Art. 9.3 LAU).

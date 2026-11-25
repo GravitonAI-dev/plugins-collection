@@ -49,13 +49,14 @@ inputs:
   - tipo_contrato: modalidad de contrato y tipo de jornada (para el alta)
   - via_presentacion: Sistema RED (autorizado) / Import@ss (sin autorización RED) si lo conoce
 outputs:
-  - hoja_datos_ta: hoja de datos del modelo TA correspondiente (TA.1, TA.6 o alta-baja de trabajador), DRAFT
+  - hoja_datos_ta: hoja de datos del modelo TA correspondiente (TA.1, TA.6 o alta-baja de trabajador)
   - checklist_documentos: relación de documentos, organismo, vía de presentación y plazo del trámite
 references:
   - references/lgss-y-reglamento-afiliacion.md
   - references/tramites-tgss-modelos-ta.md
   - references/plazos-y-sedes.md
   - references/estilo-redaccion-escritos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-hoja-datos-afiliacion-ta1.md
   - assets/template-hoja-datos-alta-baja-trabajador.md
@@ -63,8 +64,6 @@ assets:
 ---
 
 # Preparar Altas y Bajas en la Seguridad Social (Régimen General y Empleador)
-
-> DRAFT — para revisión por un gestor administrativo o asesor laboral colegiado antes de su presentación oficial. No constituye asesoramiento laboral definitivo ni representación técnica ante la TGSS.
 
 ---
 
@@ -202,7 +201,10 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

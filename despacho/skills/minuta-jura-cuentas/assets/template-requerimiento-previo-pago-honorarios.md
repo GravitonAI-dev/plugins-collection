@@ -1,9 +1,5 @@
 # REQUERIMIENTO DE PAGO DE HONORARIOS PROFESIONALES — {{DENOMINACION_DESPACHO: razón social}} a {{NOMBRE_CLIENTE: nombre y apellidos}}
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma y envío. Debe adaptarse a la normativa deontológica del colegio de adscripción.**
-
----
-
 **REMITENTE**  
 {{DENOMINACION_DESPACHO: razón social}}  
 NIF {{NIF_DESPACHO: CIF/NIF}}  
@@ -72,15 +68,3 @@ Atentamente,
 Fdo.: {{NOMBRE_PROFESIONAL_RESPONSABLE: nombre y apellidos}}  
 Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} — {{COLEGIO_ADSCRIPCION: denominación del colegio}}  
 {{DENOMINACION_DESPACHO: razón social}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su firma y envío.  
-> 2. **Enviar por burofax con certificación de texto y acuse de recibo**, o por medio que acredite el contenido y la fecha de recepción. Un correo electrónico ordinario no acredita ninguno de los dos extremos, y sin ellos el requerimiento no interrumpe la prescripción de forma acreditable.  
-> 3. **No se requiere lo que no se ha minutado antes.** Comprobar que la minuta detallada fue entregada al cliente y que consta su recepción.  
-> 4. Verificar el **plazo de prescripción** aplicable a la reclamación de honorarios profesionales en la normativa civil vigente, incluido su régimen transitorio, antes de reclamar.  
-> 5. Comprobar que la cantidad reclamada **se ajusta a la hoja de encargo**. Reclamar por encima de lo pactado, sin título para el exceso, deteriora la posición del despacho.  
-> 6. **Secreto profesional:** revisar el escrito antes de enviarlo para comprobar que no revela el contenido del asunto ni datos de terceros.  
-> 7. Valorar el **coste reputacional** de la reclamación y, con clientes consumidores, el riesgo de queja deontológica. Ofrecer aclaración de conceptos o fraccionamiento del pago resuelve muchos asuntos sin litigio y sin coste.  
-> 8. Si el cliente es persona física consumidora, tener presente que la cláusula de honorarios queda sujeta al control de transparencia y de abusividad, y que una cláusula opaca puede resultar inoponible.

@@ -1,10 +1,5 @@
 # RENUNCIA A LA HERENCIA DE {{NOMBRE_CAUSANTE}}
 
-> **DRAFT — para revisión por un abogado y elevación a escritura pública notarial antes de su otorgamiento (Art. 1008 del Código Civil). No constituye asesoramiento jurídico ni fiscal.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_CC}}
-
----
-
 ## COMPARECE
 
 En {{LUGAR}}, a {{FECHA_RENUNCIA}}, don/dona {{NOMBRE_RENUNCIANTE}}, con NIF {{NIF_RENUNCIANTE}}, domiciliado en {{DOMICILIO_RENUNCIANTE}}, en su condición de llamado a la herencia de don/dona {{NOMBRE_CAUSANTE}}.
@@ -38,13 +33,3 @@ Firma:
 
 ___________________________  
 {{NOMBRE_RENUNCIANTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente: una MINUTA de trabajo. La renuncia solo es válida otorgada ante Notario en instrumento público (Art. 1008 del Código Civil).  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_CC}}.  
-> 3. La renuncia es IRREVOCABLE una vez hecha (Art. 997 del Código Civil).  
-> 4. Fiscalidad (Art. 28 de la Ley 29/1987 del ISD): en la renuncia pura, simple y gratuita tributan los beneficiarios de la parte renunciada; la renuncia a favor de persona determinada implica aceptación tácita (Art. 1000 del Código Civil) y doble tributación (sucesión del renunciante más cesión o donación); la renuncia hecha después de prescrito el impuesto se reputa donación.  
-> 5. Si el renunciante tiene acreedores a quienes la renuncia perjudique, estos pueden pedir autorización judicial para aceptar en su nombre hasta cubrir sus créditos (Art. 1001 del Código Civil).  
-> 6. Quien repudia la herencia como heredero testamentario la repudia también como abintestato (Art. 1009 del Código Civil): verificar los llamamientos antes de otorgar.

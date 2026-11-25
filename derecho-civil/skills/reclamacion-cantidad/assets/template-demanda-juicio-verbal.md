@@ -1,12 +1,5 @@
 # DEMANDA DE JUICIO VERBAL (RECLAMACIÓN DE CANTIDAD) — {{NOMBRE_ACTOR}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Fundamento procesal: Arts. 437 y ss. LEC. Clase de juicio: verbal (Art. 250 LEC).  
-> Estructura basada en el Modelo Normalizado de Demanda de Juicio Verbal del CGPJ (versión 01/08/2025).
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 ## DATOS DE LA PARTE ACTORA (DEMANDANTE)
@@ -78,12 +71,3 @@ Firma:
 
 ___________________________  
 {{NOMBRE_ACTOR}}  
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. Si la cuantía no excede de 2.000 euros no son preceptivos abogado ni procurador y puede usarse demanda sucinta o el formulario normalizado del CGPJ (Art. 437.2 LEC); si excede, son preceptivos (Arts. 23 y 31 LEC).  
-> 4. Los documentos fundamentales de la acción deben acompañarse con esta demanda (Art. 265 LEC); rige la preclusion del Art. 269 LEC.  
-> 5. La LO 1/2025 exige acreditar el intento previo de un MASC como requisito de procedibilidad (Arts. 264 y 403.2 LEC). Conservar el justificante.  
-> 6. Las rentas y cantidades debidas por arrendamiento de inmueble se reclaman por juicio verbal cualquiera que sea su cuantía (Art. 250.1.1º LEC).

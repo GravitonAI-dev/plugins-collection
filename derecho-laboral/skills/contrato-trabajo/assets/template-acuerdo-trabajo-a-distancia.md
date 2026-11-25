@@ -1,8 +1,5 @@
 # ACUERDO DE TRABAJO A DISTANCIA — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -94,14 +91,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma.  
-> 2. El acuerdo de trabajo a distancia **debe realizarse por escrito** y con carácter previo al inicio de la prestación a distancia. Debe entregarse copia a la representación legal de las personas trabajadoras en el plazo legalmente previsto, y remitirse copia al servicio público de empleo.  
-> 3. **Verificar en el texto vigente de la Ley 10/2021 el porcentaje y el periodo de referencia** que determinan la consideración de trabajo a distancia regular, así como el contenido mínimo obligatorio del acuerdo. No consignarlos de memoria.  
-> 4. El trabajo a distancia es voluntario y reversible: **no puede imponerse unilateralmente ni por la vía del artículo 41 del Estatuto de los Trabajadores**, y la negativa a aceptarlo no es causa de despido ni de modificación de condiciones.  
-> 5. La empresa debe asumir los medios y compensar los gastos: un acuerdo que traslade a la persona trabajadora los costes de equipos, conexión o suministros es contrario a la ley.  
-> 6. Es preceptiva la evaluación de riesgos y la planificación de la actividad preventiva del puesto a distancia, con las particularidades del puesto y del lugar elegido.  
-> 7. Cualquier modificación de las condiciones de este acuerdo requiere **acuerdo escrito** entre ambas partes.

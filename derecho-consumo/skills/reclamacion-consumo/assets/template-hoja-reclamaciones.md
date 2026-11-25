@@ -1,12 +1,8 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # CONTENIDO PARA LA HOJA OFICIAL DE QUEJAS Y RECLAMACIONES
 
 **Comunidad autónoma:** {{COMUNIDAD_AUTONOMA: comunidad autónoma cuyo modelo oficial se aplica}}
 **Modelo oficial verificado:** {{MODELO_OFICIAL: denominación del modelo autonómico y norma que lo aprueba, verificada}}
 **Fecha de verificación del modelo:** {{FECHA_VERIFICACION_MODELO: fecha de la verificación en formato DD/MM/AAAA}}
-
-> Este documento **no sustituye** al impreso oficial: vuelca su contenido para que pueda transcribirse o adjuntarse. El establecimiento está obligado a disponer de hojas oficiales y a entregarlas. Si se niega, hágalo constar y acuda a la administración de consumo.
 
 ---
 

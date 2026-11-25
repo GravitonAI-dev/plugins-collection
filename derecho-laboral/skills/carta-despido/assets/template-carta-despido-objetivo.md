@@ -1,11 +1,5 @@
 # CARTA DE DESPIDO OBJETIVO — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Estatuto de los Trabajadores verificada en el BOE: {{FECHA_VERIFICACION_ET: fecha (DD/MM/AAAA)}}  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -81,13 +75,3 @@ Recibo copia de la presente comunicación y la indemnización puesta a mi dispos
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. Los tres requisitos del artículo 53.1 del Estatuto de los Trabajadores son acumulativos e inexcusables: comunicación escrita con expresión de la causa, puesta a disposición simultánea de la indemnización y preaviso de quince días. La omisión de la comunicación escrita o de la puesta a disposición determina la improcedencia; el incumplimiento del preaviso no invalida la extinción pero obliga a abonar los salarios de ese periodo.  
-> 3. La puesta a disposición solo puede diferirse cuando la causa sea económica y la empresa carezca de liquidez, haciéndolo constar expresamente en esta carta (artículo 53.1.b, párrafo segundo).  
-> 4. Dispone el trabajador de **20 días hábiles** desde la fecha de efectos para impugnar la decisión (artículo 59.3 del Estatuto de los Trabajadores y artículo 103 de la Ley 36/2011). La percepción de la indemnización no supone conformidad ni impide la impugnación (artículo 53.5).  
-> 5. Si la medida afecta a varios trabajadores en periodos de noventa días, comprobar los umbrales del artículo 51.1 del Estatuto de los Trabajadores para descartar un despido colectivo encubierto.  
-> 6. Cuando la causa sea la del artículo 52.c), debe entregarse copia de esta comunicación a la representación legal de los trabajadores.

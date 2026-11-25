@@ -1,12 +1,5 @@
 # PACTO DE CONVIVENCIA DE PAREJA DE HECHO
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Normativa autonómica verificada: {{DENOMINACION_LEY_AUTONOMICA}} — {{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}}  
-> Pacto otorgado al amparo del artículo 1255 del Código Civil. No constituye capitulaciones matrimoniales ni crea régimen económico matrimonial alguno.
-
----
-
 En {{LUGAR_PACTO}}, a {{FECHA_PACTO}}
 
 ## REUNIDOS
@@ -85,16 +78,3 @@ ___________________________
 Firma de {{NOMBRE_CONVIVIENTE_B}}:
 
 ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_NORMATIVA}}. Normativa autonómica verificada: {{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}}.  
-> 3. La pareja de hecho, esté o no inscrita, **no se equipara al matrimonio**. La equiparación no es general: cada efecto — pensión de viudedad, sucesión, fiscalidad, derechos administrativos — tiene su propia norma y sus propios requisitos, que no coinciden entre si ni con los del registro autonómico.  
-> 4. Sin este pacto no existe entre los convivientes régimen económico alguno: cada uno conserva lo suyo y lo adquirido en común se rige por las reglas de la comunidad de bienes según como figure la titularidad.  
-> 5. La compensación económica por la dedicación a la familia o al negocio del otro **no es automática** en la pareja de hecho: las normas del matrimonio no se aplican por analogía y la vía del enriquecimiento injusto exige prueba y tiene resultado incierto. Solo el pacto expreso da certeza.  
-> 6. Salvo lo que prevea la normativa civil aplicable, el conviviente **no hereda sin testamento**. Para protegerse mutuamente es necesario otorgar testamento ante notario, con el límite de las legitimas.  
-> 7. La pensión de viudedad tiene requisitos propios (artículo 221 de la Ley General de la Seguridad Social) que no coinciden con los de la inscripción registral: convivencia acreditada por empadronamiento y antelación mínima de la inscripción o del documento público respecto del fallecimiento. Este pacto no acredita por si solo esos requisitos.  
-> 8. Los efectos fiscales de las adjudicaciones y de las transmisiones entre convivientes dependen de la normativa autonómica y estatal aplicable: deben consultarse con un asesor fiscal antes de la firma.  
-> 9. Si existe violencia entre los convivientes, este modelo NO es aplicable: la situación exige asistencia jurídica especializada inmediata.

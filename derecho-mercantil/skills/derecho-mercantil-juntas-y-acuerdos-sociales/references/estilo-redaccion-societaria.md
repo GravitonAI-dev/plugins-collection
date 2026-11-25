@@ -27,9 +27,10 @@ Guía interna de redacción para los documentos de este plugin. No se publica al
 - Los correos electrónicos y las direcciones web se escriben en texto plano, sin enlaces Markdown ni `mailto:`.
 - Saltos de línea duros entre bloques: cada campo de datos en su propia línea, para que el documento se lea correctamente en el editor.
 
-## Advertencias que deben aparecer siempre
+## Advertencias que se comunican siempre en el chat
 
-- Cabecera DRAFT al inicio del documento.
+Se dicen al entregar el documento; el archivo no las contiene.
+
 - Cuando el documento exija forma pública: advertencia de que se trata de una minuta para el notario y que la escritura la redacta y autoriza él.
 - Cuando el documento deba inscribirse: mención del registro competente y del plazo de presentación.
 - Cuando existan cláusulas cuya validez dependa de un límite temporal o de un derecho de separación (prohibición de transmitir, permanencia): advertencia expresa del límite legal.

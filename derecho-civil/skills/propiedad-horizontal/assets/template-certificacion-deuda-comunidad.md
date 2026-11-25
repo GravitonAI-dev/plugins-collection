@@ -1,11 +1,5 @@
 # CERTIFICACIÓN DEL ACUERDO DE LIQUIDACIÓN DE DEUDA — {{NOMBRE_COMUNIDAD}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LPH y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Documento exigido por el artículo 21.3 de la Ley 49/1960, de 21 de julio, sobre propiedad horizontal, para reclamar la deuda por el proceso monitorio (artículo 812.2.2º de la Ley de Enjuiciamiento Civil).
-
----
-
 ## DATOS DE LA COMUNIDAD
 
 Denominación: {{NOMBRE_COMUNIDAD}}  
@@ -56,13 +50,3 @@ Visto bueno, El Presidente
 
 ___________________________  
 {{NOMBRE_PRESIDENTE}}
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su emisión.  
-> 2. Versión de la normativa verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. La certificación solo es válida si existe un acuerdo previo de la junta que apruebe la liquidación de la deuda (artículos 21.1 y 21.2 de la Ley de Propiedad Horizontal). Sin ese acuerdo, el documento no puede emitirse.  
-> 4. Debe constar el importe adeudado y su desglose (artículo 21.3 de la Ley de Propiedad Horizontal): un importe global sin desglose es un defecto que puede impedir la admisión.  
-> 5. Junto con la petición inicial del monitorio debe aportarse el documento acreditativo de haberse notificado la deuda al deudor. Conservar el justificante.  
-> 6. La firma del presidente solo puede omitirse en el supuesto del artículo 21.3 de la Ley de Propiedad Horizontal (secretario-administrador profesional que no intervendrá en la reclamación).  
-> 7. Adjuntar copia del acta de la junta en la que consten el acuerdo de liquidación y la autorización para reclamar.

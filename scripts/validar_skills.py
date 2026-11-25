@@ -208,7 +208,6 @@ for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
             print(f"  FALLO ley base citada pero no en negrita (la tarjeta SI renderiza Markdown): {_n}"); FALLOS+=1
     _conv=re.search(r'^interaction:\s*conversational\s*$', _fm, re.M) is not None
     if _plug!='gestion-plantillas' and not _conv:
-        if 'DRAFT' not in _t: print(f"  FALLO SKILL.md sin header DRAFT: {_n}"); FALLOS+=1
         if 'origen_plantilla' not in _t: print(f"  FALLO Fase 2 sin formulario origen_plantilla (REG-AST-01): {_n}"); FALLOS+=1
         _f5=_t.split('\n## FASE 5',1)[1].split('\n## ',1)[0] if '\n## FASE 5' in _t else ''
         if 'REG-FDB-01' not in _f5 and not re.search(r'^\s*5\.\s', _f5, re.M):
@@ -221,7 +220,6 @@ _PRIV=re.compile(r'\[(?:PERSON|ORGANIZATION|DATE|LOCATION|EMAIL|PHONE|ID|ADDRESS
 for _a in sorted(glob.glob('*/skills/*/assets/*.md')):
     if 'gestion-plantillas' in _a: continue
     _t=open(_a,encoding='utf-8').read()
-    if 'DRAFT' not in _t: print(f"  FALLO asset sin header DRAFT: {_a}"); FALLOS+=1
     if '{{' in _t and not _os.path.basename(_a).startswith('template-'): print(f"  FALLO asset con marcadores sin prefijo template-: {_a}"); FALLOS+=1
     if 'mailto:' in _t: print(f"  FALLO enlace mailto en asset: {_a}"); FALLOS+=1
     if re.search(r'<!doctype html', _t, re.I): continue
@@ -229,6 +227,16 @@ for _a in sorted(glob.glob('*/skills/*/assets/*.md')):
     if re.search(r'\\[.\-()+\[\]]', _t): print(f"  FALLO escape con barra invertida en asset: {_a}"); FALLOS+=1
     _corch=re.findall(r'\[[^\]\n]{2,60}\]', re.sub(r'\[[^\]]*\]\([^)]*\)|\[[ xX]\]', '', _PRIV.sub('', _t)))
     if _corch: print(f"  FALLO marcador con corchete simple en asset (usar {{{{...}}}}): {_a} {_corch[:3]}"); FALLOS+=1
+
+# Documentos limpios (guia, seccion 1): lo que lee el modelo no lleva avisos de borrador ni de revision.
+# El documento generado es el instrumento, listo para imprimir; las indicaciones van en el chat
+# (references/indicaciones-entrega.md). Reportes HTML y la copia de respaldo quedan fuera.
+_AVISO=re.compile(r'DRAFT|^>.*(?:revisi[oó]n por|No constituye)|^> \*\*Advertencias', re.M)
+_SIN_AVISO=[_f for _g in ('*/skills/*/SKILL.md','*/skills/*/assets/*.md','*/skills/*/references/*.md','*/CLAUDE.md','CLAUDE*.md')
+            for _f in sorted(glob.glob(_g)) if not _f.startswith('asistente-general-backup/') and '/skills/reportes/' not in _f]
+for _f in _SIN_AVISO:
+    _m=_AVISO.search(open(_f,encoding='utf-8').read())
+    if _m: print(f"  FALLO aviso de borrador o revision en material del modelo: {_f} ({_m.group(0)[:40]})"); FALLOS+=1
 
 # ---------------------------------------------------------------- i18n: title + i18n.<lang> en SKILL.md y plugin.json
 # El id canonico de una skill es su carpeta; `i18n.<lang>.name` es un alias que el backend

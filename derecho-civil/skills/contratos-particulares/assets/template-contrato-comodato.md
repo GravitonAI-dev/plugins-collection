@@ -1,10 +1,5 @@
 # CONTRATO DE COMODATO (PRÉSTAMO DE USO GRATUITO) — {{NOMBRE_COMODANTE}} / {{NOMBRE_COMODATARIO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}
-
----
-
 En {{MUNICIPIO_FIRMA}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -125,11 +120,3 @@ Firma: ___________________________
 ---
 
 ## ANEXO I — INVENTARIO Y ESTADO DEL BIEN EN LA ENTREGA
-
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. El comodato es gratuito por definición. Si se pacta cualquier contraprestación a cargo del comodatario, el contrato deja de ser comodato y pasa a regirse por el régimen del arrendamiento, con consecuencias distintas para ambas partes.  
-> 4. Documente el estado del bien en el momento de la entrega (anexo y fotografías): es la única forma de discutir después si un deterioro deriva del uso normal o de un uso indebido.

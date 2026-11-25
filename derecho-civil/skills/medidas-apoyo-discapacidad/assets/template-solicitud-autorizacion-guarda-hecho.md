@@ -1,12 +1,5 @@
 # SOLICITUD DE AUTORIZACIÓN JUDICIAL AL GUARDADOR DE HECHO — {{NOMBRE_GUARDADOR}} en apoyo de {{NOMBRE_PERSONA_APOYADA}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la normativa verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento: Art. 264 del Código Civil (autorización judicial para la actuación representativa del guardador de hecho), en relación con los arts. 250, 263 y 287 del mismo Código, y arts. 52.3, 61, 62 y 63 de la Ley 15/2015, de Jurisdicción Voluntaria.  
-> Estructura basada en el modelo normalizado de solicitud de expediente de jurisdicción voluntaria del Consejo General del Poder Judicial (art. 14.3 de la Ley 15/2015).
-
----
-
 ## AL TRIBUNAL DE INSTANCIA DE {{PARTIDO_JUDICIAL}} — SECCIÓN {{SECCION_TRIBUNAL}}
 **Expediente de jurisdicción voluntaria de autorización judicial (arts. 61 y siguientes de la Ley 15/2015)**
 
@@ -78,13 +71,3 @@ Documento nº 2 — {{DOCUMENTO_2}}
 ---
 
 Firma del solicitante: ___________________________
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la normativa verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. La guarda de hecho **no se constituye ni se inscribe**: es una medida de apoyo informal del artículo 250 del Código Civil. Este escrito no la constituye ni la formaliza; solo pide autorización para un acto concreto que exige actuación representativa.  
-> 4. **No** requieren autorización judicial la solicitud de una prestación económica a favor de la persona que no suponga un cambio significativo en su forma de vida, ni los actos sobre bienes de escasa relevancia económica y sin especial significado personal o familiar (artículo 264, párrafo tercero, del Código Civil).  
-> 5. Antes de resolver, el Tribunal entrevistara por sí mismo a la persona con discapacidad (artículo 52.3 de la Ley 15/2015). La autorización debe ejercitarse conforme a su voluntad, deseos y preferencias.  
-> 6. No es preceptiva la intervención de abogado ni procurador si el valor del acto no supera los 6.000 euros. Cuando lo supere, la solicitud inicial puede presentarse igualmente sin ellos, sin perjuicio de que el Tribunal pueda ordenar después la actuación por medio de abogado (artículo 62.3 de la Ley 15/2015).  
-> 7. Si la persona tiene vecindad civil distinta de la común, puede resultar aplicable el derecho civil propio de su comunidad autónoma. Verificarlo antes de presentar.

@@ -1,7 +1,5 @@
 # HOJA DE ENCARGO PROFESIONAL CON RETRIBUCIÓN VINCULADA AL RESULTADO — {{DENOMINACION_DESPACHO: razón social}} y {{NOMBRE_CLIENTE: nombre y apellidos}}
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma y entrega. La admisibilidad y los límites de la retribución vinculada al resultado deben verificarse en la normativa deontológica vigente del colegio de adscripción.**
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -121,15 +119,3 @@ Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} — {{COLEGIO_ADSCRIPC
 **EL CLIENTE**  
 Fdo.: {{NOMBRE_CLIENTE: nombre y apellidos}}  
 {{TIPO_DOCUMENTO_CLIENTE: tipo de documento: DNI, NIE o CIF}} {{DOCUMENTO_CLIENTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su firma.  
-> 2. **Verificar en la normativa deontológica vigente del colegio de adscripción la admisibilidad y los límites de la retribución vinculada al resultado** antes de utilizar esta plantilla. El régimen ha cambiado y puede variar entre colegios.  
-> 3. **La estipulación quinta es la que decide todos los conflictos futuros.** Definir el resultado con precisión aritmética: qué se considera resultado, sobre qué cuantía se calcula, y en qué momento se entiende obtenido. Un "resultado favorable" sin definir es una cláusula inservible.  
-> 4. **La estipulación séptima es imprescindible, no accesoria.** La mayoría de los asuntos no termina con una sentencia estimatoria íntegra: termina con una transacción, con un desistimiento, con una estimación parcial o con un derecho reconocido pero no cobrado. Si esos supuestos no están pactados, el conflicto es seguro.  
-> 5. Distinguir con claridad entre el **reconocimiento del derecho** y su **cobro efectivo**: pactar la retribución sobre lo reconocido cuando el cliente no llega a cobrar genera un conflicto grave.  
-> 6. **Regular el destino de las costas** percibidas de la contraparte: si se atribuyen al despacho, al cliente, o se imputan a la retribución.  
-> 7. Si el cliente es persona física consumidora, la cláusula variable queda sujeta al **control de transparencia**: debe ser comprensible para un cliente medio, con un ejemplo numérico si es preciso.  
-> 8. Incluir un **importe fijo mínimo** que cubra el trabajo realizado en caso de resultado adverso, si la normativa deontológica lo permite: la retribución exclusivamente vinculada al resultado traslada al despacho todo el riesgo del asunto.

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # REQUERIMIENTO PARA ACTA DE NOTORIEDAD DE DECLARACIÓN DE HEREDEROS ABINTESTATO
 
 **AL NOTARIO** {{NOMBRE_NOTARIO}}, del Ilustre Colegio de {{COLEGIO_NOTARIAL}}, con despacho en {{DIRECCION_NOTARIA}}

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
-
 # MINUTA DE ESCRITURA DE CONSTITUCIÓN DE SOCIEDAD DE RESPONSABILIDAD LIMITADA
 
 Documento preparatorio dirigido a la notaría. El notario autorizante adaptará la redacción, practicará las advertencias legales y completará los datos de protocolo.

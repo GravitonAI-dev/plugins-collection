@@ -1,11 +1,5 @@
 # SOLICITUD DE DIVISIÓN JUDICIAL DE LA HERENCIA DE {{NOMBRE_CAUSANTE}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión de la LEC y del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento procesal: Arts. 782 y siguientes de la LEC. Fundamento sustantivo: Arts. 1051, 1052 y 1059 del Código Civil.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_ULTIMO_DOMICILIO}}
 
 En {{LUGAR}}, a {{FECHA_SOLICITUD}}
@@ -74,15 +68,3 @@ Es justicia que pido en {{LUGAR}}, a {{FECHA_SOLICITUD}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC y del Código Civil verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Competencia del tribunal del último domicilio del causante (Art. 52.1.4.º LEC); si lo tuvo en el extranjero, el del último domicilio en España o el del lugar de la mayor parte de sus bienes, a elección del solicitante.  
-> 4. La LO 1/2025 exige acreditar el intento previo de un MASC en los procesos especiales del Libro IV de la LEC (Arts. 5 LO 1/2025 y 403.2 LEC). Sin justificante, la solicitud puede ser inadmitida.  
-> 5. Los acreedores reconocidos o con título ejecutivo pueden oponerse a que la partición se lleve a efecto hasta que se les pague o afiance (Arts. 782.4 y 788.3 LEC).  
-> 6. La sentencia que resuelva la oposición a las operaciones divisorias no produce cosa juzgada (Art. 787.5 LEC): quedan a salvo los derechos en el juicio ordinario.  
-> 7. En cualquier estado del procedimiento los interesados pueden apartarse de el y alcanzar un acuerdo (Art. 789 LEC): la vía judicial no impide la partición convencional posterior.  
-> 8. Si entre los interesados hay menores o personas con discapacidad sin representación, interviene el Ministerio Fiscal (Art. 783.4 LEC) y pueden exigirse aprobaciones adicionales (Art. 1060 del Código Civil).

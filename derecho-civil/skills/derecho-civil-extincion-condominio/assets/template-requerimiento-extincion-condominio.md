@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # REQUERIMIENTO PARA LA EXTINCIÓN DE CONDOMINIO
 
 **DESTINATARIO:** {{NOMBRE_COMUNERO_REQUERIDO}}

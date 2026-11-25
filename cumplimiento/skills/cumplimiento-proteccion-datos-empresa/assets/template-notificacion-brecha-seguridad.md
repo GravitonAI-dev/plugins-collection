@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
-
 # NOTIFICACIÓN DE VIOLACIÓN DE LA SEGURIDAD DE LOS DATOS PERSONALES
 
 **A LA AGENCIA ESPAÑOLA DE PROTECCIÓN DE DATOS**

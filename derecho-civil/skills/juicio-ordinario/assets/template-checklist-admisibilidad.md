@@ -1,11 +1,5 @@
 # CHECKLIST DE ADMISIBILIDAD — JUICIO ORDINARIO — {{REFERENCIA_ASUNTO}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Umbral de cuantía verbal/ordinario aplicado: {{UMBRAL_CUANTIA}} euros (Art. 249.2 LEC).
-
----
-
 ## 1. Clase de juicio (Art. 249 LEC)
 
 | Comprobación | Resultado |
@@ -63,9 +57,3 @@
 - Procede el juicio ordinario: {{PROCEDE_ORDINARIO}}
 - Presupuestos procesales cumplidos: {{PRESUPUESTOS_OK}}
 - Puntos pendientes antes de presentar: {{PENDIENTES}}
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de presentar la demanda.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. En el juicio ordinario son preceptivos abogado y procurador (Arts. 23 y 31 LEC).  
-> 4. Sin acreditar el intento de MASC (LO 1/2025), la demanda puede ser inadmitida (Art. 403.2 LEC).

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su remisión. No constituye asesoramiento jurídico definitivo.
-
 # OFERTA VINCULANTE CONFIDENCIAL
 
 **Medio adecuado de solución de controversias — Ley Orgánica 1/2025**

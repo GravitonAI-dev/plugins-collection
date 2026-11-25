@@ -53,13 +53,14 @@ inputs:
   - cantidades: desglose por conceptos y periodos, con su total
   - prueba: documental, testifical, pericial e interrogatorio que se propondrá, y prueba en poder de la contraria
 outputs:
-  - demanda_social: demanda completa en markdown, DRAFT, con encabezamiento, hechos, fundamentos, otrosíes y súplica
+  - demanda_social: demanda completa en markdown, con encabezamiento, hechos, fundamentos, otrosíes y súplica
 references:
   - references/fuentes-plantillas-validadas.md
   - references/requisitos-de-la-demanda.md
   - references/modalidades-procesales-y-plazos.md
   - references/competencia-postulacion-y-recursos.md
   - references/prueba-y-carga-probatoria.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-despido.md
   - assets/template-demanda-impugnacion-sancion.md
@@ -69,8 +70,6 @@ assets:
 ---
 
 # Generar la Demanda ante el Juzgado de lo Social
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -246,12 +245,13 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de su firma y presentación.
 - **Documentos que deben acompañarse:** certificación del acto de conciliación o de su intento, o justificación de estar exceptuado; carta de despido o de sanción; contrato y nóminas; poder o designación de representación; y copia de la demanda y de los documentos para cada demandada.
 - **Presentación:** verificar la vía de presentación aplicable —sede judicial electrónica o registro— y conservar el justificante con su fecha, que acredita el cumplimiento del plazo.
 - **Subsanación:** si la demanda adolece de defectos u omisiones, el letrado de la Administración de Justicia advertirá a la parte para que los subsane en el plazo legalmente previsto, con archivo si no se subsanan. Revisar los requisitos antes de presentar evita ese trance con el plazo consumido.
 - **Justicia gratuita:** las personas trabajadoras y las beneficiarias de la Seguridad Social tienen reconocido el derecho a la asistencia jurídica gratuita en el orden social en los términos legalmente previstos. Verificar el alcance vigente antes de informar.
 - **Recursos:** advertir de que no toda sentencia es recurrible en suplicación, señaladamente por razón de la cuantía o en impugnación de sanciones que no sean muy graves. Verificar el régimen vigente del artículo 191 antes de informar.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -266,4 +266,4 @@ Anuncios fijos:
 7. **Cita de jurisprudencia:** prohibido citar sentencias, doctrina o números de recurso que no se hayan verificado en esta misma sesión mediante `web_search` en una fuente oficial. Ante la duda, no citar.
 8. **Cero invención:** no inventar hechos, fechas, importes, juzgados, números de expediente ni nombres de testigos. Los datos no aportados permanecen como marcador con su nombre propio de plantilla.
 9. **Cuantía y recursos:** no afirmar que una sentencia será o no recurrible sin verificar el umbral y las exclusiones vigentes del artículo 191.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

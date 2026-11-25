@@ -1,11 +1,5 @@
 # DEMANDA DE IMPUGNACIÓN DE MODIFICACIÓN SUSTANCIAL DE CONDICIONES DE TRABAJO — {{NOMBRE_DEMANDANTE: nombre y apellidos}} contra {{RAZON_SOCIAL_DEMANDADA: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Plazo de caducidad: 20 días hábiles desde el {{FECHA_NOTIFICACION_MEDIDA: fecha (DD/MM/AAAA)}} — fecha límite calculada: {{FECHA_LIMITE_DEMANDA: fecha (DD/MM/AAAA)}}  
-> Proceso urgente y de tramitación preferente, **exceptuado del intento de conciliación previa** (artículo 64 de la Ley 36/2011)
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**
 
 {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}, {{CONDICION_REPRESENTANTE_PROCESAL: condición: abogado, procurador o graduado social}}, con número de colegiado {{NUMERO_COLEGIADO: número de colegiado}} y domicilio a efectos de notificaciones en {{DOMICILIO_NOTIFICACIONES: domicilio completo}}, en nombre y representación de **{{NOMBRE_DEMANDANTE: nombre y apellidos}}**, mayor de edad, con DNI/NIE {{DNI_DEMANDANTE: DNI/NIE}} y domicilio en {{DOMICILIO_DEMANDANTE: domicilio completo}}, según acredito mediante {{TITULO_REPRESENTACION: título que acredita la representación}}, ante el Juzgado comparezco y como mejor proceda en Derecho
@@ -108,15 +102,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}
 **ÚLTIMO OTROSÍ DIGO:** que esta parte designa como domicilio a efectos de notificaciones el indicado en el encabezamiento.
 
 **SUPLICO AL JUZGADO** que así lo acuerde.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **Plazo de caducidad de veinte días hábiles** desde la notificación de la decisión empresarial. El proceso está **exceptuado de conciliación previa**: presentar papeleta no suspende el plazo y puede consumirlo inútilmente.  
-> 3. **La opción es excluyente:** si la persona trabajadora ha optado ya por la extinción indemnizada del artículo 41.3 o del artículo 40.1, no puede impugnar la medida. Verificarlo antes de demandar.  
-> 4. **La medida es ejecutiva** mientras no recaiga resolución: la persona trabajadora debe cumplirla. El abandono del puesto tras recibir la comunicación puede calificarse como dimisión o como falta muy grave.  
-> 5. **Si la condición modificada procede de convenio colectivo estatutario**, la vía del artículo 41 no era aplicable y su inaplicación exigía el procedimiento del artículo 82.3: es un motivo de impugnación de primer orden que debe alegarse expresamente.  
-> 6. **Régimen de recursos restringido** en esta modalidad procesal. Verificar el régimen vigente antes de informar al cliente sobre las posibilidades de recurso.  
-> 7. Si la medida afecta a derechos de conciliación de la vida personal, familiar y laboral, o si concurre vulneración de derechos fundamentales, el cauce y los efectos varían: valorar la acumulación de la pretensión de tutela con su indemnización.  
-> 8. Conservar el justificante de presentación con su fecha.

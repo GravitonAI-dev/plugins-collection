@@ -1,10 +1,5 @@
 # COMUNICACIÓN DE BAJA VOLUNTARIA — {{NOMBRE_TRABAJADOR: nombre y apellidos}} a {{RAZON_SOCIAL_EMPRESA: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **REMITENTE (PERSONA TRABAJADORA)**  
 {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}  
@@ -53,13 +48,3 @@ Recibida la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/AAAA)}}
 
 Fdo.: {{NOMBRE_RECEPTOR_EMPRESA: nombre y apellidos}}  
 {{CARGO_RECEPTOR_EMPRESA: cargo de quien recibe}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. **La baja voluntaria no genera indemnización ni derecho a la prestación contributiva por desempleo**, por no constituir situación legal de desempleo. Es una decisión de consecuencias graves e irreversibles: valórela antes de comunicarla.  
-> 3. **Preaviso:** el plazo lo fija el convenio colectivo. Su incumplimiento faculta a la empresa para descontar del finiquito los días no preavisados. Comprobar el artículo aplicable antes de fijar la fecha de efectos.  
-> 4. Si la decisión de marcharse obedece a incumplimientos graves de la empresa —impago o retrasos continuados del salario, modificaciones sustanciales que menoscaban la dignidad, falta de ocupación efectiva, acoso—, **no se firme una baja voluntaria**: el cauce adecuado es la acción de extinción del artículo 50 del Estatuto de los Trabajadores, que da derecho a la indemnización del despido improcedente y a la prestación por desempleo. Consulte antes con un profesional.  
-> 5. Conserve copia sellada del escrito o envíelo por burofax con certificación de texto y acuse de recibo: sin constancia de la fecha, el preaviso no es acreditable.  
-> 6. No firme documentos de baja voluntaria preparados por la empresa cuyo contenido no haya leído, especialmente si incluyen renuncias de acciones o declaraciones sobre la causa de la extinción.

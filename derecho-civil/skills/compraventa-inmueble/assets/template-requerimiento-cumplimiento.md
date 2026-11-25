@@ -1,11 +1,5 @@
 # REQUERIMIENTO DE CUMPLIMIENTO DE CONTRATO DE COMPRAVENTA DE INMUEBLE — {{NOMBRE_REQUIRENTE}} a {{NOMBRE_REQUERIDO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Requerimiento extrajudicial dirigido a exigir el cumplimiento del contrato o a habilitar su resolución. Debe practicarse por medio que acredite su contenido y su recepción.
-
----
-
 Remitente: {{NOMBRE_REQUIRENTE}}, con NIF/CIF {{NIF_REQUIRENTE}}, domicilio en {{DOMICILIO_REQUIRENTE}}, en su condición de {{CONDICION_REQUIRENTE}} en el contrato que se cita.
 
 Destinatario: {{NOMBRE_REQUERIDO}}, con NIF/CIF {{NIF_REQUERIDO}}, domicilio en {{DOMICILIO_REQUERIDO}}, en su condición de {{CONDICION_REQUERIDO}} en el contrato que se cita.
@@ -45,12 +39,3 @@ Atentamente,
 
 ___________________________  
 {{NOMBRE_REQUIRENTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su envío.  
-> 2. **Si la finalidad es resolver la compraventa por impago del precio, el requerimiento debe practicarse judicialmente o por acta notarial (artículo 1.504 del Código Civil).** Un burofax constituye en mora al deudor, fija la fecha e interrumpe la prescripción, pero **no cierra la facultad del comprador de pagar tardíamente**: mientras no medie requerimiento judicial o notarial, podrá pagar aun después de vencido el plazo y evitar la resolución.  
-> 3. Enviar por medio que acredite el contenido y la recepción; conservar todos los justificantes.  
-> 4. Ajustar el plazo de cumplimiento a lo pactado en el contrato y a la práctica del despacho.  
-> 5. Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.

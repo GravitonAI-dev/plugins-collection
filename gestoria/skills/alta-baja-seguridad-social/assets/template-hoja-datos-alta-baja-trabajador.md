@@ -1,10 +1,5 @@
 # HOJA DE DATOS — {{TIPO_OPERACION: ALTA / BAJA}} DE TRABAJADOR EN LA SEGURIDAD SOCIAL — {{NOMBRE_TRABAJADOR}}
 
-> **DRAFT — para revisión por un gestor o asesor laboral antes de su presentación. No constituye asesoramiento laboral.**
-> Modelo y plazos verificados en la TGSS: {{FECHA_VERIFICACION}}
-
----
-
 ## ORGANISMO Y TRÁMITE
 
 | Campo | Valor |
@@ -72,12 +67,3 @@
 
 - [ ] Fecha y causa de cese confirmadas.
 - [ ] Baja comunicada dentro del plazo aplicable.
-
----
-
-> **Advertencias:**
-> 1. Esta hoja de datos es un DRAFT. Debe revisarse por un gestor o asesor laboral antes de tramitar la operación.
-> 2. Modelo y plazos verificados: {{FECHA_VERIFICACION}}.
-> 3. El alta debe ser PREVIA al inicio de la actividad; la baja se comunica en plazo (3 días naturales en el Régimen General; 6 en empleadas de hogar, admitiendo Import@ss 3).
-> 4. El alta o la baja fuera de plazo puede conllevar recargos, responsabilidad en prestaciones y sanciones.
-> 5. Las empresas del Régimen General transmiten por el Sistema RED; el empleador de hogar por Import@ss.

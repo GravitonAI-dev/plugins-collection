@@ -1,10 +1,5 @@
 # CONTRATO DE COMPRAVENTA DE VEHÍCULO — {{MARCA_VEHICULO}} {{MODELO_VEHICULO}} ({{MATRICULA}})
 
-> **DRAFT — para revisión por un gestor o profesional antes de su firma. No constituye asesoramiento jurídico ni fiscal.**
-> Normativa de referencia verificada: {{FECHA_VERIFICACION}} (RGV, RD 2822/1998).
-
----
-
 En {{LUGAR}}, a {{FECHA_TRANSMISION}}
 
 ## REUNIDOS
@@ -73,11 +68,3 @@ Parte vendedora:                          Parte compradora:
 
 ___________________________               ___________________________
 {{NOMBRE_VENDEDOR}}               {{NOMBRE_COMPRADOR}}
-
----
-
-> **Advertencias:**
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un profesional antes de su firma.
-> 2. La parte compradora dispone de 30 días naturales para solicitar el cambio de titularidad en la DGT.
-> 3. La parte vendedora dispone de 10 días para notificar la venta a la DGT y dejar de figurar como titular.
-> 4. Antes de la transferencia debe autoliquidarse el ITP (modelo 620) en la Hacienda autonómica de la parte compradora, salvo exención.

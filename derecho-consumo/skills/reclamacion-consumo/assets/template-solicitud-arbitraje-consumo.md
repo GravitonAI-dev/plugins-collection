@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # SOLICITUD DE ARBITRAJE DE CONSUMO
 
 **A la {{JUNTA_ARBITRAL: denominación exacta de la Junta Arbitral de Consumo competente, verificada}}**
@@ -81,5 +79,3 @@ Que se tenga por presentada esta solicitud de arbitraje de consumo, se admita a 
 ---
 
 Fdo.: {{NOMBRE_SOLICITANTE: nombre y apellidos}}
-
-> **Advertencias.** El arbitraje de consumo es gratuito. Si la empresa no está adherida al sistema, puede negarse a someterse, en cuyo caso el procedimiento termina sin laudo y queda expedita la vía judicial. El laudo que se dicte obliga a las partes y es ejecutable; frente a él solo cabe la acción de anulación en los supuestos tasados. Régimen verificado con fecha {{FECHA_VERIFICACION_NORMATIVA: fecha de la verificación en formato DD/MM/AAAA}}.

@@ -1,7 +1,5 @@
 # COMPROMISO DE CONFIDENCIALIDAD Y DEBER DE SECRETO
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma. No constituye asesoramiento jurídico definitivo.**
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -82,16 +80,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_DESPACHO: nombre y apellidos}}
 **LA PERSONA OBLIGADA**  
 Fdo.: {{NOMBRE_PERSONA_OBLIGADA: nombre y apellidos}}  
 {{DOCUMENTO_PERSONA_OBLIGADA: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su firma.  
-> 2. **Debe firmarse al inicio de la relación**, no después. Un compromiso firmado con retraso deja sin cobertura documental el periodo anterior.  
-> 3. **Aplicable a todas las personas con acceso a información**, no solo al personal laboral: colaboradores externos, becarios, personal de prácticas, servicio de limpieza con acceso a despachos, informáticos externos y personal de archivo. Para los prestadores de servicios que traten datos por cuenta del despacho, además, hay que suscribir **contrato de encargado de tratamiento**: son documentos distintos y complementarios.  
-> 4. **El deber de secreto profesional es propio y anterior** a la normativa de protección de datos: los dos regímenes conviven y el más protector prevalece. La cláusula primera los recoge conjuntamente.  
-> 5. **La cláusula tercera no es accesoria:** la prohibición de revelación en prevención del blanqueo alcanza a todo el personal, y su incumplimiento por un empleado tiene consecuencias para el despacho.  
-> 6. **Conservar el ejemplar firmado** en el expediente de la persona: es la acreditación del cumplimiento de la obligación de garantizar el compromiso de confidencialidad de quienes acceden a los datos.  
-> 7. Acompañar la **entrega efectiva** de la normativa interna que se menciona en la cláusula séptima, y que esa normativa exista realmente.  
-> 8. Revisar el compromiso cuando cambien las funciones de la persona o la normativa aplicable, y renovar la formación con constancia documental.  
-> 9. Verificar la proporcionalidad de las consecuencias del incumplimiento previstas en la cláusula quinta conforme a la normativa laboral y al convenio aplicable, sin establecer sanciones prohibidas.

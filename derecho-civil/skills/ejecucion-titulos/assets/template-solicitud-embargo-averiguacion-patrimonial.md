@@ -1,11 +1,5 @@
 # SOLICITUD DE EMBARGO Y AVERIGUACIÓN PATRIMONIAL — Ejecución {{NUMERO_AUTOS_EJECUCION}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Fundamento procesal: Arts. 589, 590 y 592 de la Ley 1/2000, de Enjuiciamiento Civil. Escrito de designación de bienes e investigación patrimonial.
-
----
-
 ## AL JUZGADO {{DENOMINACION_JUZGADO}} DE {{PARTIDO_JUDICIAL}}
 
 **Procedimiento:** Ejecución de títulos {{CLASE_EJECUCION}} nº {{NUMERO_AUTOS_EJECUCION}}
@@ -51,13 +45,3 @@ Es justicia que pido en {{LUGAR}}, a {{FECHA_ESCRITO}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. El requerimiento de manifestación de bienes del artículo 589 de la Ley de Enjuiciamiento Civil se acuerda de oficio salvo que el ejecutante haya señalado bienes que estime suficientes. Designar bienes claramente insuficientes sin advertirlo puede impedir que se acuerde.  
-> 4. La investigación patrimonial del artículo 590 exige indicar destinatarios concretos y expresar la razón por la que se estima que cada uno dispone de información. El Juzgado no reclamará datos que el ejecutante o su procurador puedan obtener por sí mismos.  
-> 5. El orden de embargos del artículo 592 antepone la mayor facilidad de enajenación y la menor onerosidad para el ejecutado; la escala de nueve rangos es subsidiaria.  
-> 6. Los límites de embargo de sueldos y pensiones del artículo 607 se calculan sobre el salario mínimo interprofesional vigente en el ejercicio; verificar el importe del año en curso antes de cuantificar una retención.

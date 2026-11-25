@@ -62,14 +62,15 @@ inputs:
   - liquidacion: acuerdo de adjudicación, venta o compensación de cuotas (solo ruptura)
 outputs:
   - checklist_inscripcion_registro: >
-      checklist de requisitos, documentación y trámite del registro autonómico, en markdown, DRAFT, con la fecha de verificación de la normativa autonómica
-  - pacto_convivencia: pacto de convivencia en markdown, DRAFT
-  - pacto_ruptura_pareja_hecho: pacto de extinción de la convivencia y liquidación en markdown, DRAFT
+      checklist de requisitos, documentación y trámite del registro autonómico, en markdown, con la fecha de verificación de la normativa autonómica
+  - pacto_convivencia: pacto de convivencia en markdown
+  - pacto_ruptura_pareja_hecho: pacto de extinción de la convivencia y liquidación en markdown
 references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/regimen-pareja-hecho-derecho-comun.md
   - references/verificacion-normativa-autonomica.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-checklist-inscripcion-registro.md
   - assets/template-pacto-convivencia.md
@@ -77,8 +78,6 @@ assets:
 ---
 
 # Constitución, Convivencia y Ruptura de la Pareja de Hecho
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -271,7 +270,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

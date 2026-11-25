@@ -71,8 +71,8 @@ inputs:
   - motivos_recurso: motivos de fondo y de forma de la impugnación
   - situacion_actual: situación documental, laboral y de arraigo del interesado en España
 outputs:
-  - alegaciones_proteccion_internacional: escrito de alegaciones y relato de persecución, DRAFT
-  - recurso_resolucion_extranjeria: recurso administrativo contra la resolución desfavorable, DRAFT
+  - alegaciones_proteccion_internacional: escrito de alegaciones y relato de persecución
+  - recurso_resolucion_extranjeria: recurso administrativo contra la resolución desfavorable
   - checklist_plazos_y_garantias: plazos aplicables, garantías del solicitante y organismos de apoyo
 references:
   - references/ley-12-2009-proteccion-internacional.md
@@ -84,8 +84,6 @@ assets:
 ---
 
 # Protección Internacional y Recursos en Extranjería
-
-> DRAFT — para revisión por un abogado especialista en extranjería antes de su presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -242,7 +240,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

@@ -82,6 +82,6 @@ Los datos del seguro se consignan en la hoja de encargo: es información relevan
 
 ## Estilo de redacción
 
-Principios aplicados en los assets: estructura de contrato con REUNIDOS, EXPONEN y ESTIPULACIONES numeradas; **objeto del encargo definido por inclusión y por exclusión en dos estipulaciones separadas**, porque es el origen de la mayoría de los conflictos; desglose económico en tabla con base, impuestos y retenciones separados; distinción explícita entre honorarios y gastos o suplidos; naturaleza de la obligación como estipulación propia; bloque final de advertencias dirigido al profesional que revisa, con las comprobaciones previas a la firma.
+Principios aplicados en los assets: estructura de contrato con REUNIDOS, EXPONEN y ESTIPULACIONES numeradas; **objeto del encargo definido por inclusión y por exclusión en dos estipulaciones separadas**, porque es el origen de la mayoría de los conflictos; desglose económico en tabla con base, impuestos y retenciones separados; distinción explícita entre honorarios y gastos o suplidos; naturaleza de la obligación como estipulación propia; indicaciones de entrega dirigidas al profesional, que se comunican en el chat y no se escriben en el documento, con las comprobaciones previas a la firma.
 
 En los documentos dirigidos al cliente del despacho prima la **claridad comprensible** sobre la elegancia jurídica: una hoja de encargo que el cliente no entiende no cumple su función informativa y, si el cliente es consumidor, puede resultar inoponible.

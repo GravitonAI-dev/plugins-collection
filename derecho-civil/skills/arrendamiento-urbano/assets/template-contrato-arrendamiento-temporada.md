@@ -1,10 +1,5 @@
 # CONTRATO DE ARRENDAMIENTO DE VIVIENDA POR TEMPORADA — {{NOMBRE_ARRENDADOR}} / {{NOMBRE_ARRENDATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su firma. No constituye asesoramiento jurídico.**  
-> Versión de la LAU verificada en el BOE: {{FECHA_VERIFICACION_LAU}}
-
----
-
 En {{MUNICIPIO}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -130,12 +125,3 @@ Fecha: {{FECHA_FIRMA_ARRENDATARIO}}
 |---|---|---|
 | {{ELEMENTO_1}} | {{ESTADO_1}} | {{OBSERVACIONES_1}} |
 | ... | ... | ... |
-
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión de la LAU verificada: {{FECHA_VERIFICACION_LAU}}.  
-> 3. La causa de temporada debe ser real y acreditable. Si el uso efectivo es la residencia habitual y permanente del arrendatario, el contrato podría recalificarse como arrendamiento de vivienda, con aplicación íntegra del Título II de la LAU (plazos mínimos y prórrogas).  
-> 4. El depósito de fianza (2 mensualidades) ante {{ORGANISMO_DEPOSITO_FIANZA}} es obligatorio.  
-> 5. Este contrato no ampara la comercialización del inmueble como vivienda de uso turístico (Art. 5.e LAU), sujeta a normativa autonómica propia.

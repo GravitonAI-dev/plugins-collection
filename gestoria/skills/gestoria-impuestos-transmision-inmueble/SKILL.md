@@ -73,9 +73,9 @@ inputs:
   - comunidad_autonoma: comunidad competente y tipo de gravamen aplicable, con sus bonificaciones
   - motivo_rectificacion: causa por la que se considera indebido el ingreso y su importe
 outputs:
-  - hoja_datos_itp: hoja de datos para la autoliquidación del modelo 600 autonómico, DRAFT
-  - hoja_datos_plusvalia: hoja de datos de la plusvalía municipal con los dos métodos comparados, DRAFT
-  - solicitud_rectificacion: escrito de rectificación de autoliquidación y devolución de ingresos indebidos, DRAFT
+  - hoja_datos_itp: hoja de datos para la autoliquidación del modelo 600 autonómico
+  - hoja_datos_plusvalia: hoja de datos de la plusvalía municipal con los dos métodos comparados
+  - solicitud_rectificacion: escrito de rectificación de autoliquidación y devolución de ingresos indebidos
   - checklist_plazos_y_documentos: documentos, sede de presentación y cómputo de plazos de cada impuesto
 references:
   - references/itp-base-imponible-y-valor-referencia.md
@@ -88,8 +88,6 @@ assets:
 ---
 
 # Impuestos de la Transmisión de un Inmueble (ITP y Plusvalía Municipal)
-
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
 
 ---
 
@@ -249,7 +247,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

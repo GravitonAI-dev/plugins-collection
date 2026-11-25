@@ -1,10 +1,5 @@
 # SOLICITUD DE INTERPELACIÓN NOTARIAL AL HEREDERO — ART. 1005 DEL CÓDIGO CIVIL
 
-> **DRAFT — para revisión por un abogado antes de su presentación ante Notario. No constituye asesoramiento jurídico.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_CC}}
-
----
-
 ## AL NOTARIO DE {{PLAZA_NOTARIO_REQUERIDO}}
 
 En {{LUGAR}}, a {{FECHA_SOLICITUD}}
@@ -45,13 +40,3 @@ Firma del requirente:
 
 ___________________________  
 {{NOMBRE_REQUIRENTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación ante Notario.  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_CC}}.  
-> 3. La interpelación del Art. 1005 del Código Civil es NOTARIAL (redacción dada por la Ley 15/2015, de Jurisdicción Voluntaria): la practica el Notario, no el Juzgado.  
-> 4. El silencio del requerido durante los treinta días naturales produce la aceptación PURA Y SIMPLE de la herencia, con responsabilidad ultra vires (Arts. 1005 y 1003 del Código Civil).  
-> 5. Si el requerido opta por el beneficio de inventario o el derecho de deliberar, rigen los plazos y formas de los Arts. 1010 a 1015 del Código Civil (declaración ante Notario, treinta días para pedir la formación de inventario).  
-> 6. El requirente debe acreditar documentalmente su interés (título sucesorio, condición de coheredero, legatario o acreedor) ante el Notario.

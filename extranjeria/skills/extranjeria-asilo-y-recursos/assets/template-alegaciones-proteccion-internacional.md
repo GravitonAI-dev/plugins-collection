@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado especialista en extranjería antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # ALEGACIONES Y RELATO EN SOLICITUD DE PROTECCIÓN INTERNACIONAL
 
 **A LA OFICINA DE ASILO Y REFUGIO**

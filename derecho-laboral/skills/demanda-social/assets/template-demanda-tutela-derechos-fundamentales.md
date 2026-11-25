@@ -1,11 +1,5 @@
 # DEMANDA DE TUTELA DE DERECHOS FUNDAMENTALES Y LIBERTADES PÚBLICAS — {{NOMBRE_DEMANDANTE: nombre y apellidos}} contra {{RAZON_SOCIAL_DEMANDADA: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Proceso urgente y de tramitación preferente, **exceptuado del intento de conciliación previa** (artículo 64 de la Ley 36/2011). El Ministerio Fiscal será siempre parte.  
-> Derecho fundamental invocado: {{DERECHO_FUNDAMENTAL_INVOCADO: derecho fundamental: igualdad, indemnidad, libertad sindical, intimidad}}
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**
 
 {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}, {{CONDICION_REPRESENTANTE_PROCESAL: condición: abogado, procurador o graduado social}}, con número de colegiado {{NUMERO_COLEGIADO: número de colegiado}} y domicilio a efectos de notificaciones en {{DOMICILIO_NOTIFICACIONES: domicilio completo}}, en nombre y representación de **{{NOMBRE_DEMANDANTE: nombre y apellidos}}**, mayor de edad, con DNI/NIE {{DNI_DEMANDANTE: DNI/NIE}} y domicilio en {{DOMICILIO_DEMANDANTE: domicilio completo}}, según acredito mediante {{TITULO_REPRESENTACION: título que acredita la representación}}, ante el Juzgado comparezco y como mejor proceda en Derecho
@@ -122,16 +116,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}
 **ÚLTIMO OTROSÍ DIGO:** que esta parte designa como domicilio a efectos de notificaciones el indicado en el encabezamiento.
 
 **SUPLICO AL JUZGADO** que así lo acuerde.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **El panorama indiciario es el eje del proceso.** Sin indicios concretos —circunstancia protegida o derecho ejercitado, conocimiento por la empresa, proximidad temporal, trato diferenciado respecto de otros trabajadores— no se desplaza la carga de la prueba y la demanda se desestima. Los indicios se construyen con hechos, no con valoraciones.  
-> 3. **La indemnización debe reclamarse en la demanda, con sus bases de cálculo.** Una petición genérica de indemnización sin cuantificación ni fundamento dificulta su concesión.  
-> 4. **Plazo:** cuando la pretensión de tutela se acumule a la impugnación de un acto empresarial sujeto a plazo propio —despido, sanción, modificación—, rige el plazo de esa modalidad, que es de caducidad. Verificar el plazo aplicable en el artículo 179 de la Ley 36/2011 antes de presentar.  
-> 5. **Acumulación:** valorar si conviene impugnar el acto por su modalidad propia con alegación de nulidad, o acudir al proceso de tutela, o acumular ambas pretensiones. La elección tiene consecuencias sobre el plazo, los efectos y la indemnización.  
-> 6. Si la vulneración se imputa también a personas físicas concretas —por acoso, por ejemplo—, valorar su llamada al proceso conforme al artículo 177.4 de la Ley 36/2011.  
-> 7. Si la conducta lesiva persiste, valorar la solicitud de **medidas cautelares** conforme al artículo 180 de la Ley 36/2011.  
-> 8. **No citar jurisprudencia constitucional o del Tribunal Supremo sin verificarla** en la misma sesión de redacción en una fuente oficial.  
-> 9. Conservar el justificante de presentación con su fecha.

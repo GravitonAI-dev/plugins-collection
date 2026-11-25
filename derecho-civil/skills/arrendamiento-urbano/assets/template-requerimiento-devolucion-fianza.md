@@ -1,10 +1,5 @@
 # REQUERIMIENTO DE DEVOLUCIÓN DE FIANZA — {{NOMBRE_REMITENTE}} a {{NOMBRE_DESTINATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su envío. No constituye asesoramiento jurídico.**  
-> Versión de la LAU verificada en el BOE: {{FECHA_VERIFICACION_LAU}}
-
----
-
 **REMITENTE (ARRENDATARIO)**  
 {{NOMBRE_REMITENTE}}  
 {{NIF_REMITENTE}}  
@@ -34,11 +29,3 @@ Sin otro particular, reciba un cordial saludo.
 
 Fdo.: {{NOMBRE_REMITENTE}}  
 ARRENDATARIO
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su envío.  
-> 2. El plazo de devolución de la fianza es de 1 mes desde la entrega de llaves; el saldo no devuelto devenga desde entonces el interés legal del dinero (Art. 36.4 LAU). No enviar este requerimiento antes de que haya transcurrido ese mes.  
-> 3. Se recomienda el envío por burofax con certificación de texto y acuse de recibo, que además sirve como intento de solución extrajudicial previo a una eventual reclamación judicial.  
-> 4. Si el arrendador no atiende el requerimiento, la reclamación puede canalizarse por proceso monitorio (skill `derecho-civil-monitorio`) o por el juicio que corresponda a la cuantía.

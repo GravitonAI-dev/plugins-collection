@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # HOJA DE DATOS — PLUSVALÍA MUNICIPAL (IMPUESTO SOBRE EL INCREMENTO DE VALOR DE LOS TERRENOS DE NATURALEZA URBANA)
 
 Documento preparatorio para cumplimentar la autoliquidación o declaración ante el ayuntamiento competente. No es el modelo oficial.

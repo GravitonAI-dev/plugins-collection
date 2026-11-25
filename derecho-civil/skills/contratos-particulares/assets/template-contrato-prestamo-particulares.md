@@ -1,10 +1,5 @@
 # CONTRATO DE PRÉSTAMO ENTRE PARTICULARES — {{NOMBRE_PRESTAMISTA}} / {{NOMBRE_PRESTATARIO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}
-
----
-
 En {{MUNICIPIO_FIRMA}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -101,11 +96,3 @@ Firma: ___________________________
 
 Nombre: {{NOMBRE_PRESTATARIO}}  
 Firma: ___________________________
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Conserve el justificante de la transferencia o del medio de entrega del capital: acredita que el dinero se entregó efectivamente, que es lo que con más frecuencia se discute en un préstamo entre particulares.  
-> 4. Presente la autoliquidación del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados aunque la operación esté exenta.
-

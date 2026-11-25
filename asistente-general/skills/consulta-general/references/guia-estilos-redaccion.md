@@ -10,7 +10,7 @@ Orientación para redactar, no moldes: nada de esta guía se copia al documento.
 - **Tono firme, nunca ofensivo.** Se describe, no se insulta. Lo que se afirme debe poder probarse; lo que no, se formula como «según consta» o «a mi entender».
 - **Fundamentación integrada en la prosa.** Citar una ley da fuerza; citar una ley mal la quita. Todo documento jurídico o administrativo se apoya en la ley: cada petición, exigencia u obligación relevante va acompañada, en la misma frase, de la norma que la ampara, con su denominación oficial y artículo, verificada antes en la sesión en el BOE consolidado u otra fuente oficial. Ejemplos: «De acuerdo con el artículo … de la Ley …, procedo a exigir…»; «Conforme a lo dispuesto en el artículo … del Código Civil, las partes acuerdan…». No se crea un apartado separado de fundamentos. Solo si la fuente no pudo verificarse se menciona la norma por su nombre general («la normativa de consumo», «la Ley del Procedimiento Administrativo Común») sin número de artículo. Las URLs de las fuentes van en el chat, no en el documento, salvo en el informe o memorando. Las cartas personales y las comunicaciones de negocio sin efecto jurídico no llevan citas.
 - **Datos identificativos completos y coherentes.** El mismo nombre y número de documento en encabezado, cuerpo y firma. Si falta un dato, `{{MARCADOR}}` en todas sus apariciones.
-- **Aviso de borrador.** Todo documento jurídico o administrativo abre con la línea `> DRAFT — Para revisión por un abogado o profesional colegiado antes de su firma o presentación.` Las comunicaciones de negocio y los textos personales no la llevan.
+- **Documento limpio.** El archivo contiene solo el documento, listo para imprimir y firmar: sin avisos, notas ni comentarios. Lo que el usuario deba saber se dice en el chat.
 - **Formato Markdown limpio:** título `#`, secciones `##`, listas cuando ayuden, sin tablas salvo que el contenido sea tabular, sin enlaces automáticos en correos ni URLs (salvo las URLs en texto plano del apartado de fuentes de un informe o memorando).
 
 ## Reclamación de consumo u hoja de reclamaciones
@@ -109,7 +109,7 @@ Orientación para redactar, no moldes: nada de esta guía se copia al documento.
 
 **Imprescindibles.** Propósito en el primer párrafo, petición o siguiente paso en el último, datos de contacto.
 
-**Errores frecuentes.** Empezar con antecedentes largos; varios temas sin separar; pedir sin plazo; firmar sin contacto. No lleva aviso de borrador.
+**Errores frecuentes.** Empezar con antecedentes largos; varios temas sin separar; pedir sin plazo; firmar sin contacto.
 
 ## Informe, memorando o dictamen
 
@@ -133,7 +133,7 @@ Orientación para redactar, no moldes: nada de esta guía se copia al documento.
 
 ## Carta personal
 
-**Para qué.** Un texto de uso personal: una carta a un familiar o vecino, una comunicación a una comunidad, una explicación o disculpa, una petición informal. No es un documento jurídico y no lleva aviso de borrador.
+**Para qué.** Un texto de uso personal: una carta a un familiar o vecino, una comunicación a una comunidad, una explicación o disculpa, una petición informal. No es un documento jurídico.
 
 **Estructura orientativa.** Saludo; motivo en el primer párrafo; desarrollo breve; lo que se pide o se desea, si hay algo; despedida y nombre.
 

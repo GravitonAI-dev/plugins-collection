@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
-
 # CONTRATO DE ENCARGO DEL TRATAMIENTO DE DATOS PERSONALES
 
 En {{LUGAR_FIRMA}}, a {{FECHA_FIRMA}}.

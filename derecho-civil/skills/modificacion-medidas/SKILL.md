@@ -63,8 +63,8 @@ inputs:
   - modificacion_provisional: si se interesa (art. 775.3 LEC)
   - partido_judicial: el del Juzgado que acordó las medidas (art. 775.1 LEC)
 outputs:
-  - demanda_modificacion_medidas: escrito del Art. 775 LEC en markdown, DRAFT, en variante consensuada o contenciosa
-  - solicitud_extincion_alimentos: escrito de extinción de la pensión de alimentos en markdown, DRAFT
+  - demanda_modificacion_medidas: escrito del Art. 775 LEC en markdown, en variante consensuada o contenciosa
+  - solicitud_extincion_alimentos: escrito de extinción de la pensión de alimentos en markdown
 references:
   - references/cc-alimentos-extincion-arts142-152.md
   - references/cc-modificacion-medidas-arts90-101.md
@@ -72,14 +72,13 @@ references:
   - references/fuentes-plantillas-validadas.md
   - references/lec-modificacion-medidas-art775-776.md
   - references/requisitos-alteracion-sustancial.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-modificacion-medidas.md
   - assets/template-solicitud-extincion-pension-alimentos.md
 ---
 
 # Generar Escritos de Modificación de Medidas Definitivas
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -260,7 +259,10 @@ Anuncios fijos y secciones:
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

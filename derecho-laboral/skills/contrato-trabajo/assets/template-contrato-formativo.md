@@ -1,9 +1,5 @@
 # CONTRATO DE TRABAJO FORMATIVO — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y formalización. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})  
-> Submodalidad: {{SUBMODALIDAD_FORMATIVA: submodalidad del contrato formativo}}
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -109,15 +105,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y formalización.  
-> 2. **Antes de firmar, verificar en el texto vigente del artículo 11 del Estatuto de los Trabajadores** los límites propios de la submodalidad contratada: duración mínima y máxima, porcentaje máximo de jornada dedicada al trabajo efectivo en la formación en alternancia, porcentajes mínimos de retribución respecto del grupo profesional, plazo máximo transcurrido desde la finalización de los estudios en la práctica profesional, y duración del periodo de prueba. Estos parámetros han sido objeto de reformas sucesivas y no deben consignarse de memoria.  
-> 3. El contrato formativo **debe formalizarse por escrito**, y en la formación en alternancia debe existir acuerdo con el centro o entidad formativa y **plan formativo individual** anexo al contrato.  
-> 4. Debe designarse **persona tutora** en la empresa con la formación y experiencia adecuadas, y en la alternancia también tutor del centro formativo.  
-> 5. No caben horas complementarias ni extraordinarias, salvo fuerza mayor, ni trabajo nocturno o a turnos, salvo las excepciones legalmente admitidas.  
-> 6. El puesto y las funciones deben permitir efectivamente la adquisición de la práctica profesional: un contrato formativo empleado para cubrir un puesto ordinario es fraudulento y deviene indefinido.  
-> 7. A la finalización debe entregarse el certificado de la experiencia y la formación adquiridas.  
-> 8. El alta en la Seguridad Social debe solicitarse con anterioridad al inicio de la prestación; el contenido del contrato debe comunicarse al servicio público de empleo en los diez días hábiles siguientes a su concertación.

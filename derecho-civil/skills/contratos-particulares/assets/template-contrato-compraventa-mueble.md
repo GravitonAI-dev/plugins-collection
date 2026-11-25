@@ -1,10 +1,5 @@
 # CONTRATO DE COMPRAVENTA DE BIEN MUEBLE — {{NOMBRE_VENDEDOR}} / {{NOMBRE_COMPRADOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}
-
----
-
 En {{MUNICIPIO_FIRMA}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -115,12 +110,3 @@ Firma: ___________________________
 
 Nombre: {{NOMBRE_COMPRADOR}}  
 Firma: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. El plazo para reclamar por vicios ocultos es de seis meses desde la entrega (artículo 1.490 del Código Civil). Es un plazo breve: revise el bien cuanto antes.  
-> 4. Este contrato presupone que ambas partes actúan como particulares. Si el vendedor actuase como empresario o profesional, se aplicaría la normativa de protección de los consumidores, con un régimen de garantía distinto y más favorable al comprador.
-

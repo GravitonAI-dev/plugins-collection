@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # ESCRITO DE OPOSICIÓN AL RECURSO DE APELACIÓN
 
 **AL JUZGADO DE PRIMERA INSTANCIA Nº {{NUMERO_JUZGADO}} DE {{PARTIDO_JUDICIAL}}**

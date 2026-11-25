@@ -1,9 +1,5 @@
 # FICHA DE IDENTIFICACIÓN FORMAL DEL CLIENTE
 
-> **DRAFT — para revisión por el profesional responsable o por el responsable de cumplimiento antes de su uso y conservación. Documento de diligencia debida conforme a la Ley 10/2010, de prevención del blanqueo de capitales y de la financiación del terrorismo. No constituye dictamen de cumplimiento.**
-
----
-
 **SUJETO OBLIGADO**  
 {{DENOMINACION_DESPACHO: razón social}} — NIF {{NIF_DESPACHO: CIF/NIF}}  
 Profesional responsable del expediente: {{NOMBRE_PROFESIONAL_RESPONSABLE: nombre y apellidos}}, colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} del {{COLEGIO_ADSCRIPCION: denominación del colegio}}
@@ -112,15 +108,3 @@ Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} — {{COLEGIO_ADSCRIPC
 Fecha: {{FECHA_FICHA: fecha (DD/MM/AAAA)}}
 
 {{BLOQUE_VISTO_RESPONSABLE_CUMPLIMIENTO: bloque condicional que inserta la skill}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable o por el responsable de cumplimiento antes de su uso y conservación.  
-> 2. **La sujeción del profesional no es general:** depende de la actuación concreta encargada. El apartado 1 debe resolverse verificando el precepto vigente, no por defecto.  
-> 3. **La identificación formal se practica mediante documento fehaciente y con carácter previo** al establecimiento de la relación de negocios o a la ejecución de la operación, en los términos legalmente previstos. Verificar el régimen vigente.  
-> 4. **Verificar en el texto vigente** el umbral de participación que determina la titularidad real, los supuestos de diligencia simplificada y reforzada, la relación de medidas reforzadas y el plazo de conservación. Ninguno de estos datos se escribe de memoria.  
-> 5. Si el cliente **no facilita** la información exigible o no es posible determinar la titularidad real, la ley prevé consecuencias sobre la posibilidad de establecer o mantener la relación. Consultar al responsable de cumplimiento antes de continuar.  
-> 6. **Ante indicios de blanqueo o de financiación del terrorismo, no continuar con este documento:** aplicar el protocolo interno, no revelar nada al cliente ni a terceros, y derivar al responsable de cumplimiento o a especialista.  
-> 7. Este expediente contiene **datos personales**: su tratamiento debe reflejarse en el registro de actividades del despacho, con base jurídica en el cumplimiento de una obligación legal, y conservarse con acceso restringido.  
-> 8. Esta ficha documenta el cumplimiento, pero **no es un dictamen de cumplimiento**. El diseño del sistema de prevención del despacho exige asesoramiento especializado.

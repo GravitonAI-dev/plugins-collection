@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # ESCRITO DE SUBSANACIÓN
 
 **A la {{ORGANO_COMPETENTE: denominación exacta del órgano que ha requerido, verificada}}**
@@ -44,5 +42,3 @@ Que, teniendo por presentado este escrito con los documentos que se acompañan, 
 ---
 
 Fdo.: {{NOMBRE_COMPLETO_SOLICITANTE: nombre y apellidos tal como constan en el pasaporte}}
-
-> **Advertencia.** El transcurso del plazo de subsanación sin atender el requerimiento puede determinar que se le tenga por desistido de su solicitud. Conserve el justificante de presentación de este escrito con su fecha de registro.

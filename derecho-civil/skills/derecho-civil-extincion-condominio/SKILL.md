@@ -68,9 +68,9 @@ inputs:
   - uso_del_inmueble: quién ha usado el inmueble y desde cuando, y si se reclama compensación por el uso
   - fiscalidad: reparto de impuestos, notaría y registro entre los comuneros
 outputs:
-  - requerimiento_extincion_condominio: requerimiento previo a los comuneros con propuesta y valoración, DRAFT
-  - minuta_escritura_extincion: minuta de escritura de extinción de condominio para el notario, DRAFT
-  - demanda_division_cosa_comun: demanda de división de la cosa común, DRAFT
+  - requerimiento_extincion_condominio: requerimiento previo a los comuneros con propuesta y valoración
+  - minuta_escritura_extincion: minuta de escritura de extinción de condominio para el notario
+  - demanda_division_cosa_comun: demanda de división de la cosa común
   - checklist_tramites: trámites, tributación, cancelación de cargas e inscripción registral
 references:
   - references/cc-comunidad-de-bienes-y-division.md
@@ -83,8 +83,6 @@ assets:
 ---
 
 # Extinción de Condominio y División de la Cosa Común
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -245,7 +243,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

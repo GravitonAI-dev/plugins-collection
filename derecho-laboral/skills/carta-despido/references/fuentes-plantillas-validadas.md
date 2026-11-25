@@ -51,4 +51,4 @@ Esta skill **no cita jurisprudencia de memoria**. Cuando la redacción o el ases
 
 ## Estilo de redacción
 
-Principios aplicados en los assets: encabezamiento con identificación completa de ambas partes; cuerpo dividido en apartados numerados con ordinales; hechos imputados en párrafos separados, uno por hecho, con fecha y conducta; pie de firma de la empresa y recibí del trabajador con la salvedad de que la firma acredita recepción y no conformidad; bloque final de advertencias dirigido al profesional que revisa el borrador, nunca al trabajador destinatario.
+Principios aplicados en los assets: encabezamiento con identificación completa de ambas partes; cuerpo dividido en apartados numerados con ordinales; hechos imputados en párrafos separados, uno por hecho, con fecha y conducta; pie de firma de la empresa y recibí del trabajador con la salvedad de que la firma acredita recepción y no conformidad; indicaciones de entrega dirigidas al profesional, que se comunican en el chat y no se escriben en el documento, nunca al trabajador destinatario.

@@ -1,9 +1,5 @@
 # DESIGNACIÓN DE REPRESENTACIÓN Y DEFENSA EN EL ORDEN SOCIAL
 
-> **DRAFT — para revisión por el profesional responsable antes de su presentación. No constituye asesoramiento jurídico definitivo.**
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**  
 {{BLOQUE_IDENTIFICACION_AUTOS: bloque condicional que inserta la skill}}
 
@@ -76,15 +72,3 @@ Fdo.: {{NOMBRE_OTORGANTE: nombre y apellidos}}
 **EL PROFESIONAL DESIGNADO, que acepta**  
 Fdo.: {{NOMBRE_PROFESIONAL: nombre y apellidos}}  
 {{CONDICION_PROFESIONAL: condición: abogado o graduado social}} — Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} del {{COLEGIO_ADSCRIPCION: denominación del colegio}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su presentación.  
-> 2. **Régimen propio del orden social:** en la instancia las partes pueden comparecer por sí mismas o conferir su representación a abogado, procurador, graduado social colegiado o cualquier persona que se encuentre en el pleno ejercicio de sus derechos civiles. **En los recursos de suplicación y casación la defensa de abogado es preceptiva.** Verificar el régimen vigente de los artículos 18 y 21 de la Ley 36/2011 antes de utilizar esta plantilla.  
-> 3. **Forma de conferir la representación:** puede otorgarse por poder notarial, por comparecencia ante el letrado de la Administración de Justicia, o mediante designación en la forma que la ley admita. Verificar el cauce exigido por el órgano y, si es la comparecencia, coordinar este escrito con ella.  
-> 4. **Distinguir representación de defensa.** Una persona puede representar sin dirigir técnicamente la defensa. Precisar el alcance de la designación evita problemas en el acto del juicio.  
-> 5. **La facultad de transigir es la decisiva en el orden social**, donde el acuerdo en el acto de conciliación o en el juicio es el desenlace más frecuente. Si no está conferida, el profesional no podrá cerrar el acuerdo y habrá que suspender.  
-> 6. **Conciliación administrativa previa:** comprobar si la representación acreditada ante el juzgado sirve también para el acto de conciliación ante el servicio administrativo, o si este exige acreditación propia.  
-> 7. Si el otorgante es persona jurídica, acreditar el cargo y la suficiencia de facultades de quien designa.  
-> 8. Designar siempre domicilio a efectos de notificaciones: es requisito de la demanda cuando la parte litiga por sí misma y evita notificaciones fallidas.

@@ -1,12 +1,5 @@
 # BORRADOR DE AUTOLIQUIDACIÓN DEL IMPUESTO DE SUCESIONES (MODELO 650)
 
-> **DRAFT — para revisión por un gestor o asesor fiscal antes de su presentación. No constituye asesoramiento fiscal ni jurídico.**
-> Versión de la Ley 29/1987 verificada en el BOE: {{FECHA_VERIFICACION_ISD}}
-> Comunidad autónoma competente: {{COMUNIDAD_AUTONOMA}}
-> IMPORTANTE: la cuota es una ESTIMACIÓN , no la cuota definitiva.
-
----
-
 ## 1. Tributo y organismo
 
 | Campo | Valor |
@@ -89,13 +82,3 @@ Total deducible: {{TOTAL_DEDUCIBLE}} EUR
 Régimen autonómico aplicado (fuente verificada): {{FUENTE_NORMATIVA_AUTONOMICA}} 
 
 ## 6. Plusvalía municipal (IIVTNU)
-
----
-
-> **Advertencias:**
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un gestor o asesor fiscal antes de su presentación.
-> 2. La cuota es una ESTIMACIÓN , no la cuota definitiva. Los importes, reducciones y bonificaciones dependen de la CCAA {{COMUNIDAD_AUTONOMA}} y del ejercicio.
-> 3. Versión de la Ley 29/1987 verificada: {{FECHA_VERIFICACION_ISD}}.
-> 4. Plazo: 6 meses desde el fallecimiento, prorrogable por otros 6 (solicitud dentro de los 5 primeros meses).
-> 5. Organismo: Hacienda autonómica de {{COMUNIDAD_AUTONOMA}}. Modelo 650 o el autonómico equivalente .
-> 6. Si hay inmuebles urbanos, liquidar además la plusvalía municipal (IIVTNU) en el ayuntamiento correspondiente.

@@ -1,10 +1,5 @@
 # COMUNICACIÓN DE ACTUALIZACIÓN DE RENTA — {{NOMBRE_REMITENTE}} a {{NOMBRE_DESTINATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su envío. No constituye asesoramiento jurídico.**  
-> Versión de la LAU verificada en el BOE: {{FECHA_VERIFICACION_LAU}}
-
----
-
 **REMITENTE ({{CONDICION_REMITENTE}})**  
 {{NOMBRE_REMITENTE}}  
 {{NIF_REMITENTE}}  
@@ -34,11 +29,3 @@ Sin otro particular, reciba un cordial saludo.
 
 Fdo.: {{NOMBRE_REMITENTE}}  
 {{CONDICION_REMITENTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su envío.  
-> 2. La renta solo puede actualizarse si el contrato lo pacta expresamente (Art. 18.1 LAU); sin pacto, no procede esta comunicación.  
-> 3. Se recomienda el envío por burofax con certificación de texto y acuse de recibo, al domicilio de notificaciones fijado en el contrato, para dejar constancia fehaciente de contenido, fecha y recepción.  
-> 4. La renta actualizada solo es exigible a partir del mes siguiente a la notificación (Art. 18.2 LAU).

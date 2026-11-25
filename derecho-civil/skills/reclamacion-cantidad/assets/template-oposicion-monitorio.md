@@ -1,11 +1,5 @@
 # ESCRITO DE OPOSICIÓN A PROCESO MONITORIO — {{NOMBRE_DEUDOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Fundamento procesal: Arts. 815.1 y 818 LEC. Plazo: VEINTE DÍAS desde el requerimiento de pago.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA Nº {{NUMERO_JUZGADO}} DE {{PARTIDO_JUDICIAL}}
 
 **Proceso Monitorio nº {{NUMERO_AUTOS}}**
@@ -44,12 +38,3 @@ Firma:
 
 ___________________________  
 {{NOMBRE_DEUDOR}}  
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. El plazo de oposición es de VEINTE DÍAS desde el requerimiento de pago; presentada fuera de plazo, se despachara ejecución (Art. 816 LEC).  
-> 4. La oposición debe ser fundada y motivada (Art. 815.1 LEC): una negativa genérica puede ser rechazada.  
-> 5. Si la cuantía reclamada excede de 2.000 euros, la oposición requiere abogado y procurador (Arts. 23 y 31 LEC).  
-> 6. Tras la oposición, el asunto sigue por juicio verbal (hasta 15.000 euros; el acreedor podrá impugnar la oposición en 10 días) o el acreedor deberá interponer demanda de juicio ordinario en un mes (superior a 15.000 euros), Art. 818 LEC.

@@ -99,7 +99,7 @@ Cómo viaja una solicitud del usuario a través del sistema, end to end:
    │     - Fase 2: Plan de acción y marco BOE │
    │     - Fase 3: Creación documento base    │
    │     - Fase 4: Edición incremental        │
-   │     - Fase 5: Feedback y cierre DRAFT    │
+   │     - Fase 5: Feedback y cierre          │
    │  8. Si la skill lo requiere:             │
    │     - Invoca tools (create_file, etc.)   │
    │     - Conecta MCP servers o web_search   │
@@ -109,7 +109,7 @@ Cómo viaja una solicitud del usuario a través del sistema, end to end:
                ▼
    ┌──────────────────────────────────────────┐
    │              Output                      │
-   │  10. Contrato / documento DRAFT en       │
+   │  10. Contrato / documento final en       │
    │      el workspace del usuario            │
    │  11. Advertencias legales preceptivas    │
    └──────────────────────────────────────────┘
@@ -217,7 +217,7 @@ plugins-collection/                       ← raíz del marketplace
 
 ### 6.4 `CLAUDE.md` (raíz)
 
-**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (DRAFT header, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id).
+**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (documento limpio e imprimible, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id).
 
 **Regla clave**: las reglas de un plugin solo pueden **estrechar** las reglas globales, nunca ampliarlas.
 
@@ -473,7 +473,7 @@ Regla de oro: **definir una vez, referenciar por id**.
 - **Tono**: profesional, claro, sin jerga innecesaria. Cero emojis salvo que el usuario los pida.
 - **Nombres**: kebab-case para archivos y skills (`nda-review`, `nda-clause-checklist.md`).
 - **Sin secretos en el repo**: nunca. `.env`, `*.local.md`, `drafts/`, `private/`.
-- **DRAFT por defecto**: cualquier output que toque temas legales / regulatorios / fiscales / privacidad lleva el header `> DRAFT — para revisión por un abogado. No constituye asesoría legal.`
+- **Documento limpio por defecto**: el usuario es un profesional del Derecho. Los documentos generados contienen solo el instrumento, listo para imprimir y firmar, sin avisos de borrador ni de revisión; las indicaciones prácticas se comunican en el chat.
 
 ---
 
@@ -547,7 +547,7 @@ Cuando un catálogo global cambia de manera incompatible, **todos** los plugins 
 
 Aplican a **todos** los plugins y skills. Viven en `CLAUDE.md` raíz y se resumen aquí:
 
-1. **Borrador, no consejo.** Output jurídico / regulatorio / fiscal / privacidad lleva header `DRAFT — para revisión por un abogado`.
+1. **Documento limpio, criterio profesional.** El usuario es el abogado: los documentos salen listos para imprimir, sin avisos de borrador, y el asistente no se excusa ni remite a «consultar a un abogado».
 2. **Atribución.** Toda cita a jurisprudencia, regulación o doctrina lleva fuente enlazada. Sin research tool conectado → `[verificar]`.
 3. **Defaults conservadores.** En llamadas subjetivas, elegir la posición más conservadora. Marcar asunción de jurisdicción.
 4. **Gates.** Nada de `file`, `send`, `commit`, `delete`, `escalate` sin confirmación explícita.

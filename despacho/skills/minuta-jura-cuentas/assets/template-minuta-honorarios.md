@@ -1,9 +1,5 @@
 # MINUTA DE HONORARIOS PROFESIONALES N.º {{NUMERO_MINUTA: referencia alfanumérica}}
 
-> **DRAFT — para revisión por el profesional responsable antes de su emisión y entrega. Debe adaptarse a la normativa deontológica del colegio de adscripción.**
-
----
-
 **EMISOR**  
 {{DENOMINACION_DESPACHO: razón social}}  
 NIF {{NIF_DESPACHO: CIF/NIF}}  
@@ -107,16 +103,3 @@ Recibida la presente minuta y sus justificantes en fecha {{FECHA_RECIBI: fecha (
 
 Fdo.: {{NOMBRE_CLIENTE: nombre y apellidos}}  
 {{TIPO_DOCUMENTO_CLIENTE: tipo de documento: DNI, NIE o CIF}} {{DOCUMENTO_CLIENTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su emisión y entrega.  
-> 2. **La minuta debe ser detallada, no global.** Un importe único sin relación de actuaciones ni desglose es el defecto que más impugnaciones provoca y el que hace inviable la jura de cuentas del artículo 35 de la Ley de Enjuiciamiento Civil, que exige precisamente minuta detallada.  
-> 3. **Secreto profesional:** el apartado 2 describe **actuaciones**, no contenidos. Revisar antes de entregar que no se transcriba la estrategia del asunto, las confidencias del cliente ni datos de terceros.  
-> 4. **Separar honorarios de suplidos.** Los suplidos son cantidades abonadas por cuenta del cliente a terceros: se justifican uno a uno y se repercuten sin recargo. Su confusión con los honorarios es la causa más frecuente de impugnación por excesivos.  
-> 5. Verificar los tipos vigentes de impuesto sobre el valor añadido y de retención a cuenta del IRPF, y si el cliente está obligado a practicar retención: la retención no procede cuando el cliente es un particular.  
-> 6. Comprobar que la minuta **se ajusta a la hoja de encargo**. Una minuta que se aparta del pacto es el mejor argumento del cliente. Si el asunto excedió del alcance pactado, minutarlo como concepto separado y explicar su título.  
-> 7. **Acreditar la entrega** de la minuta y su recepción: es el paso previo a cualquier reclamación posterior.  
-> 8. Acompañar los justificantes de todos los suplidos repercutidos.  
-> 9. Emitir la factura con los requisitos formales exigidos por la normativa de facturación, que esta minuta no sustituye si el régimen aplicable exige documento distinto.

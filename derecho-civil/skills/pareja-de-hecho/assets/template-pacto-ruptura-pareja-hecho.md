@@ -1,12 +1,5 @@
 # PACTO DE EXTINCIÓN DE LA CONVIVENCIA Y LIQUIDACIÓN DE LA PAREJA DE HECHO
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Normativa autonómica verificada: {{DENOMINACION_LEY_AUTONOMICA}} — {{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}}  
-> Pacto otorgado al amparo del artículo 1255 del Código Civil. No constituye convenio regulador ni liquidación de régimen económico matrimonial alguno.
-
----
-
 En {{LUGAR_PACTO}}, a {{FECHA_PACTO}}
 
 ## REUNIDOS
@@ -64,16 +57,3 @@ ___________________________
 Firma de {{NOMBRE_CONVIVIENTE_B}}:
 
 ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_NORMATIVA}}. Normativa autonómica verificada: {{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}}.  
-> 3. Entre convivientes no casados **no existe régimen económico matrimonial que liquidar**: lo que se liquida es la comunidad de bienes sobre lo adquirido conjuntamente y los créditos recíprocos, nada más.  
-> 4. La compensación económica por la ruptura **no es automática**: las normas del matrimonio no se aplican por analogía a la pareja de hecho, y la vía del enriquecimiento injusto exige acreditar sus requisitos y tiene resultado incierto. Si en este pacto se conviene una compensación, es el pacto — y no la ley — el que la crea.  
-> 5. Los repartos de cuotas hipotecarias y de deudas producen efectos entre los otorgantes, pero **no vinculan a las entidades acreedoras**, frente a las cuales ambos siguen respondiendo mientras no medie su consentimiento expreso.  
-> 6. La adjudicación de bienes inmuebles requiere escritura pública para acceder al Registro de la Propiedad, y puede tener consecuencias fiscales relevantes: debe consultarse con un asesor fiscal antes de la firma.  
-> 7. Las medidas relativas a los hijos comunes no se regulan en este documento y no producen efecto sin aprobación judicial.  
-> 8. Mientras no se cancele la inscripción registral de la pareja, esta sigue produciendo los efectos que le atribuya la normativa aplicable.  
-> 9. Si existe violencia entre los convivientes, este modelo NO es aplicable: la situación exige asistencia jurídica especializada inmediata.

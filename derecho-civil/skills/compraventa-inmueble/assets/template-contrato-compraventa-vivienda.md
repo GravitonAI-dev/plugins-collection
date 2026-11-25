@@ -1,10 +1,5 @@
 # CONTRATO PRIVADO DE COMPRAVENTA DE VIVIENDA — {{NOMBRE_VENDEDOR}} / {{NOMBRE_COMPRADOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LAU verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}
-
----
-
 En {{MUNICIPIO_FIRMA}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -179,13 +174,3 @@ Fecha: {{FECHA_FIRMA_COMPRADOR}}
 ---
 
 ## INVENTARIO DE MOBILIARIO Y ENSERES (ANEXO I)
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Este documento **no transmite la propiedad frente a terceros ni es inscribible** en el Registro de la Propiedad: la transmisión requiere escritura pública notarial.  
-> 3. Antes de firmar, obtenga nota simple o certificación del Registro de la Propiedad, certificado de la comunidad de propietarios y último recibo del Impuesto sobre Bienes Inmuebles.  
-> 4. Conserve los justificantes de todos los medios de pago: serán exigidos para el otorgamiento de la escritura pública.  
-> 5. El tipo del Impuesto sobre Transmisiones Patrimoniales y la cuota de la plusvalía municipal dependen de la normativa autonómica y de la ordenanza municipal aplicables. Verifíquelos antes de firmar.  
-> 6. Versión del Código Civil y de la LAU verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.
-

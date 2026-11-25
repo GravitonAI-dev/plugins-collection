@@ -1,11 +1,5 @@
 # PAPELETA DE CONCILIACIÓN POR IMPUGNACIÓN DE SANCIÓN
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Organismo de presentación: {{ORGANISMO_CONCILIACION: denominación exacta del servicio de conciliación competente}}  
-> Plazo de caducidad: 20 días hábiles desde el {{FECHA_NOTIFICACION_SANCION: fecha (DD/MM/AAAA)}} — fecha límite calculada: {{FECHA_LIMITE_CADUCIDAD: fecha (DD/MM/AAAA)}}
-
----
-
 **AL {{ORGANISMO_CONCILIACION: denominación exacta del servicio de conciliación competente}}**
 
 ## DATOS DEL SOLICITANTE
@@ -64,14 +58,3 @@ En {{LUGAR_PRESENTACION: localidad}}, a {{FECHA_PRESENTACION: fecha (DD/MM/AAAA)
 
 Fdo.: {{NOMBRE_SOLICITANTE: nombre y apellidos}}  
 DNI/NIE {{DNI_SOLICITANTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su presentación.  
-> 2. **Plazo de caducidad de veinte días hábiles** desde la notificación de la sanción (artículos 59.3 del Estatuto de los Trabajadores y 114 de la Ley 36/2011).  
-> 3. La presentación de esta papeleta **suspende** el plazo de caducidad, con la reanudación prevista en el artículo 65 de la Ley 36/2011.  
-> 4. **La impugnación no suspende la ejecución de la sanción:** la suspensión de empleo y sueldo se cumple en las fechas fijadas salvo acuerdo. Si la sanción se revoca después, procede el reintegro de los salarios descontados.  
-> 5. La carga de probar la realidad de los hechos imputados y su entidad corresponde a la empresa, que **no podrá alegar en juicio motivos distintos** de los consignados en la carta de sanción.  
-> 6. Motivos de impugnación que conviene revisar antes de redactar: falta de comunicación escrita en faltas graves y muy graves, ausencia de expediente contradictorio preceptivo, prescripción de la falta, ausencia de tipificación en el convenio, desproporción de la sanción, vulneración del principio *non bis in ídem*, sanción prohibida por el artículo 58.3, y móvil discriminatorio o de represalia.  
-> 7. Conservar copia sellada con su fecha de presentación y la certificación del acto: ambos documentos deben acompañarse a la demanda.

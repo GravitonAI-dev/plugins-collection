@@ -1,11 +1,5 @@
 # HOJA DE DATOS — BAJA CENSAL (MODELO 036) — {{NOMBRE_INTERESADO}}
 
-> **DRAFT — para revisión por un gestor o asesor antes de su presentación. No constituye asesoramiento fiscal.**
-> Normativa y modelo verificados en la AEAT: {{FECHA_VERIFICACION}}
-> Trámite de baja censal por cese de actividad (complementario a la baja en el RETA).
-
----
-
 ## ORGANISMO Y TRÁMITE
 
 | Campo | Valor |
@@ -71,12 +65,3 @@
 - [ ] Fecha de cese confirmada (casilla 152).
 - [ ] Marcar la causa de baja en el censo (casilla 150).
 - [ ] Presentación del modelo 036 de baja en la Sede Electrónica de la AEAT en el plazo de 1 mes desde el cese.
-
----
-
-> **Advertencias:**
-> 1. Esta hoja de datos es un DRAFT. Debe revisarse por un gestor o asesor antes de presentar el modelo.
-> 2. Normativa y modelo verificados: {{FECHA_VERIFICACION}}.
-> 3. La baja censal se presenta en el plazo de 1 mes desde el cese; la fecha efectiva se consigna en la casilla 152.
-> 4. La baja censal NO exime de presentar las ultimas declaraciones del periodo (IVA, IRPF, retenciones) ni de saldar deudas pendientes con la AEAT.
-> 5. Debe tramitarse también la baja en el RETA (ver hoja de datos de la baja en el RETA), cuyo plazo es de solo 3 días naturales desde el cese.

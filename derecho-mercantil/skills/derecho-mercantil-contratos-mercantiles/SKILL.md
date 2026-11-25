@@ -68,10 +68,10 @@ inputs:
   - propiedad_intelectual: titularidad y licencia de los resultados o de las marcas
   - ley_y_fuero: ley aplicable y sumisión a tribunales o a arbitraje
 outputs:
-  - contrato_prestacion_servicios: contrato de prestación de servicios entre empresas, DRAFT
-  - acuerdo_confidencialidad: acuerdo de confidencialidad unilateral o reciproco, DRAFT
-  - contrato_agencia: contrato de agencia mercantil con su régimen de comisión e indemnización, DRAFT
-  - contrato_distribucion: contrato de distribución con territorio, objetivos y terminación, DRAFT
+  - contrato_prestacion_servicios: contrato de prestación de servicios entre empresas
+  - acuerdo_confidencialidad: acuerdo de confidencialidad unilateral o reciproco
+  - contrato_agencia: contrato de agencia mercantil con su régimen de comisión e indemnización
+  - contrato_distribucion: contrato de distribución con territorio, objetivos y terminación
 references:
   - references/regimen-contratos-mercantiles.md
   - references/agencia-vs-distribucion-y-morosidad.md
@@ -84,8 +84,6 @@ assets:
 ---
 
 # Redactar Contratos entre Empresas (Servicios, Confidencialidad, Agencia y Distribución)
-
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -274,12 +272,11 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el contrato es un borrador preparatorio; debe ser revisado por un abogado antes de su firma.
-2. **Agencia: derechos irrenunciables.** La indemnización por clientela y el preaviso mínimo son de régimen imperativo y no pueden pactarse en perjuicio del agente. Una cláusula de renuncia anticipada es ineficaz.
-3. **Distribución: no hay ley propia.** Al no existir una regulación específica, lo que no diga el contrato lo decidirá un juez por analogía o por buena fe. Conviene regular expresamente preaviso, stock y clientela.
-4. **Laboralidad.** Si el colaborador trabaja con horario, medios e instrucciones del empresario y sin organización propia, la relación puede calificarse como laboral, con las consecuencias correspondientes. Si además concentra en un solo cliente la mayor parte de sus ingresos, puede ser trabajador autónomo económicamente dependiente, con régimen propio.
-5. **Plazos de pago.** La normativa de morosidad limita el plazo de pago entre empresas y sanciona los pactos que lo excedan. Los intereses de demora se devengan automáticamente.
-6. **Protección de datos.** Si el prestador accede a datos personales, el contrato de encargado del tratamiento no es opcional: su ausencia es por sí misma una infracción.
+1. **Agencia: derechos irrenunciables.** La indemnización por clientela y el preaviso mínimo son de régimen imperativo y no pueden pactarse en perjuicio del agente. Una cláusula de renuncia anticipada es ineficaz.
+2. **Distribución: no hay ley propia.** Al no existir una regulación específica, lo que no diga el contrato lo decidirá un juez por analogía o por buena fe. Conviene regular expresamente preaviso, stock y clientela.
+3. **Laboralidad.** Si el colaborador trabaja con horario, medios e instrucciones del empresario y sin organización propia, la relación puede calificarse como laboral, con las consecuencias correspondientes. Si además concentra en un solo cliente la mayor parte de sus ingresos, puede ser trabajador autónomo económicamente dependiente, con régimen propio.
+4. **Plazos de pago.** La normativa de morosidad limita el plazo de pago entre empresas y sanciona los pactos que lo excedan. Los intereses de demora se devengan automáticamente.
+5. **Protección de datos.** Si el prestador accede a datos personales, el contrato de encargado del tratamiento no es opcional: su ausencia es por sí misma una infracción.
 
 ---
 

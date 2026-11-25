@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # SOLICITUD DE RECTIFICACIÓN DE AUTOLIQUIDACIÓN Y DEVOLUCIÓN DE INGRESOS INDEBIDOS
 
 **A LA ATENCIÓN DE:** {{ADMINISTRACION_DESTINATARIA}}

@@ -1,10 +1,5 @@
 # CARTA DE SANCIÓN CON SUSPENSIÓN DE EMPLEO Y SUELDO — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -64,13 +59,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. Dispone el trabajador de **20 días hábiles** desde la notificación para impugnar la sanción ante el Juzgado de lo Social, previa conciliación (artículo 114 de la Ley 36/2011). El juzgado puede confirmarla, revocarla totalmente, o revocarla en parte autorizando la imposición de una sanción adecuada a la falta de menor gravedad que resulte probada (artículo 115).  
-> 3. Verificar la prescripción de la falta antes de la entrega (artículo 60.2 del Estatuto de los Trabajadores): 20 días para las graves y 60 para las muy graves desde que la empresa tuvo conocimiento, y 6 meses desde su comisión en todo caso.  
-> 4. Comprobar que la duración de la suspensión no excede del máximo previsto en el convenio colectivo para la gravedad de la falta.  
-> 5. Están prohibidas las sanciones que consistan en reducción de la duración de las vacaciones, en otra minoración de los derechos al descanso, o en multa de haber (artículo 58.3 del Estatuto de los Trabajadores).  
-> 6. Si el trabajador es representante legal de los trabajadores o delegado sindical, es preceptivo el expediente contradictorio previo; su omisión determina la nulidad de la sanción.

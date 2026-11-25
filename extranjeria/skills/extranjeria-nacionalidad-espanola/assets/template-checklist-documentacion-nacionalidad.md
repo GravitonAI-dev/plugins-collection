@@ -1,12 +1,8 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # CHECKLIST DOCUMENTAL — NACIONALIDAD ESPAÑOLA POR RESIDENCIA
 
 **Vía alegada:** {{VIA_ALEGADA: vía por la que se computa el plazo de residencia}}
 **Plazo exigible:** {{PLAZO_EXIGIBLE: plazo de residencia legal exigible, verificado}}
 **Documentación verificada con fecha:** {{FECHA_VERIFICACION_DOCUMENTACION: fecha de la verificación en formato DD/MM/AAAA}}
-
-> La relación exacta la fijan la norma y las instrucciones administrativas vigentes, y puede variar entre oficinas. **Verificar antes de reunir la documentación.**
 
 ---
 

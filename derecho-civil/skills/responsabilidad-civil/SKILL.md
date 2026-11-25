@@ -69,15 +69,16 @@ inputs:
   - cuantificacion: importe por partida y su fuente (tabla del baremo del ejercicio o informe pericial)
   - datos_oferta_motivada: tipo de comunicación, fecha de notificación, importe ofertado, requisitos cumplidos
 outputs:
-  - reclamacion_extrajudicial_danos: reclamación extrajudicial fehaciente de daños en markdown, DRAFT
-  - demanda_responsabilidad_civil: demanda de juicio ordinario o verbal de responsabilidad civil en markdown, DRAFT
-  - respuesta_oferta_motivada: escrito de aceptación, aceptación a cuenta o rechazo de la oferta o respuesta motivada en markdown, DRAFT
+  - reclamacion_extrajudicial_danos: reclamación extrajudicial fehaciente de daños en markdown
+  - demanda_responsabilidad_civil: demanda de juicio ordinario o verbal de responsabilidad civil en markdown
+  - respuesta_oferta_motivada: escrito de aceptación, aceptación a cuenta o rechazo de la oferta o respuesta motivada en markdown
 references:
   - references/cuantificacion-danos-y-baremo.md
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/prescripcion-y-computo-de-plazos.md
   - references/regimenes-de-responsabilidad-por-supuesto.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-responsabilidad-civil.md
   - assets/template-reclamacion-extrajudicial-danos.md
@@ -85,8 +86,6 @@ assets:
 ---
 
 # Reclamación de Daños y Perjuicios por Responsabilidad Civil
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -325,7 +324,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

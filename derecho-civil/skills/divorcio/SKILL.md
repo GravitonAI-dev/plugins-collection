@@ -54,9 +54,9 @@ inputs:
   - medidas_provisionales: en contencioso, si se interesan (art. 773 LEC)
   - partido_judicial: competencia (art. 769 LEC), en las vías judiciales
 outputs:
-  - convenio_regulador: convenio regulador de separación o divorcio en markdown, DRAFT
-  - demanda_mutuo_acuerdo: opcional, demanda conjunta del Art. 777 LEC en markdown, DRAFT
-  - demanda_contenciosa: demanda de separación o divorcio del Art. 770 LEC en markdown, DRAFT
+  - convenio_regulador: convenio regulador de separación o divorcio en markdown
+  - demanda_mutuo_acuerdo: opcional, demanda conjunta del Art. 777 LEC en markdown
+  - demanda_contenciosa: demanda de separación o divorcio del Art. 770 LEC en markdown
 references:
   - references/cc-convenio-regulador-art90.md
   - references/cc-divorcio-separacion-art81-87.md
@@ -65,6 +65,7 @@ references:
   - references/fuentes-plantillas-validadas.md
   - references/lec-proceso-contencioso-arts770-774.md
   - references/lec-proceso-mutuo-acuerdo-art777.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-convenio-regulador.md
   - assets/template-demanda-divorcio-contencioso.md
@@ -72,8 +73,6 @@ assets:
 ---
 
 # Generar Convenio Regulador y Demandas de Separación o Divorcio
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -267,7 +266,10 @@ Al crearla, vuelca sin volver a preguntar todos los datos ya recogidos en 5-A (c
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

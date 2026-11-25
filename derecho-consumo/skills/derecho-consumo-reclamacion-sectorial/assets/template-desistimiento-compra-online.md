@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # COMUNICACIÓN DE DESISTIMIENTO DE COMPRA A DISTANCIA
 
 **DESTINATARIO:** {{RAZON_SOCIAL_EMPRESA}}

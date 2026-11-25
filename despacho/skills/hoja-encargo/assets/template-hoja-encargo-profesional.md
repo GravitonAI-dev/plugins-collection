@@ -1,7 +1,5 @@
 # HOJA DE ENCARGO PROFESIONAL — {{DENOMINACION_DESPACHO: razón social}} y {{NOMBRE_CLIENTE: nombre y apellidos}}
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma y entrega. Debe adaptarse a la normativa deontológica del colegio de adscripción.**
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -133,15 +131,3 @@ Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} — {{COLEGIO_ADSCRIPC
 **EL CLIENTE**  
 Fdo.: {{NOMBRE_CLIENTE: nombre y apellidos}}  
 {{TIPO_DOCUMENTO_CLIENTE: tipo de documento: DNI, NIE o CIF}} {{DOCUMENTO_CLIENTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable y adaptado a la normativa deontológica del colegio de adscripción antes de su firma.  
-> 2. **Debe estar firmado antes de iniciar la actuación.** Un encargo iniciado sin documento escrito deja al despacho sin base sólida para reclamar honorarios y sin defensa frente a una discrepancia sobre el alcance.  
-> 3. **La mayoría de los conflictos por honorarios nace del alcance, no del precio.** Revisar que las estipulaciones primera y segunda enumeren con precisión lo incluido y lo excluido, señaladamente recursos, ejecución, procedimientos conexos e intervención de procurador, peritos y notarios.  
-> 4. **Si el cliente es persona física consumidora**, la hoja de encargo queda sujeta al control de transparencia: las cláusulas económicas deben ser comprensibles para un cliente medio, y la cláusula de fuero no puede perjudicarle.  
-> 5. Verificar los tipos vigentes de impuesto sobre el valor añadido y de retención a cuenta del IRPF, y si el cliente está obligado a practicar retención, antes de cerrar el desglose económico.  
-> 6. **Los criterios orientativos de honorarios de los colegios solo pueden emplearse a los efectos legalmente admitidos**, señaladamente la tasación de costas y la jura de cuentas: no sirven como única definición del honorario frente al cliente.  
-> 7. Comprobar antes de la firma: ausencia de conflicto de intereses, competencia profesional para el objeto del encargo, y vigencia y cobertura del seguro de responsabilidad civil.  
-> 8. Entregar un ejemplar firmado al cliente y conservar el original en el expediente.

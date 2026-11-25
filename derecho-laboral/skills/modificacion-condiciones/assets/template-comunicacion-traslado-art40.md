@@ -1,10 +1,5 @@
 # COMUNICACIÓN DE TRASLADO CON CAMBIO DE RESIDENCIA — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -81,14 +76,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. El artículo 40 exige que la medida implique **cambio de residencia**. Sin cambio de residencia no hay traslado ni desplazamiento a estos efectos, y el cambio de centro se rige por el poder de dirección ordinario o, en su caso, por el artículo 41.  
-> 3. Preaviso: **treinta días** de antelación a la fecha de efectividad en el traslado (artículo 40.1); **cinco días laborables** en desplazamientos temporales de duración superior a tres meses (artículo 40.6). El convenio puede ampliarlos.  
-> 4. Los desplazamientos que en un periodo de tres años excedan de doce meses tienen, a todos los efectos, el tratamiento de traslado (artículo 40.6).  
-> 5. Verificar el número de trabajadores afectados: superados los umbrales, el traslado es colectivo y exige periodo de consultas (artículo 40.2).  
-> 6. Comprobar los derechos concurrentes: preferencia de permanencia de los representantes legales, derecho del cónyuge que trabaja en la misma empresa, y garantías reforzadas de víctimas de violencia de género y de trabajadores con discapacidad.  
-> 7. La notificación simultánea a la representación legal de los trabajadores es preceptiva.

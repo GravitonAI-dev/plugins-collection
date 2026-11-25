@@ -1,11 +1,5 @@
 # HOJA DE DATOS — AFILIACIÓN Y NÚMERO DE LA SEGURIDAD SOCIAL (MODELO TA.1) — {{NOMBRE_TRABAJADOR}}
 
-> **DRAFT — para revisión por un gestor o asesor laboral antes de su presentación. No constituye asesoramiento laboral.**
-> Modelo y plazos verificados en la TGSS: {{FECHA_VERIFICACION}}
-> Trámite previo: la afiliación es requisito para cualquier alta posterior.
-
----
-
 ## ORGANISMO Y TRÁMITE
 
 | Campo | Valor |
@@ -46,11 +40,3 @@
 - [ ] Certificado digital, DNI-e o Cl@ve para tramitar por Import@ss (o autorización RED si lo hace el empresario).
 - [ ] Datos de contacto del trabajador (domicilio, teléfono, correo).
 - [ ] Solicitud presentada antes del primer alta.
-
----
-
-> **Advertencias:**
-> 1. Esta hoja de datos es un DRAFT. Debe revisarse por un gestor o asesor laboral antes de tramitar la afiliación.
-> 2. Modelo y plazos verificados: {{FECHA_VERIFICACION}}.
-> 3. La afiliación es única y vitalicia: si el trabajador ya tuvo NUSS, no procede una nueva, sino variación de datos.
-> 4. Sin NUSS no puede tramitarse el alta del trabajador: este trámite es previo.

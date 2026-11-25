@@ -52,14 +52,15 @@ inputs:
   - datos_contrato_vigente: fecha del contrato, vencimiento, renta vigente, fechas de extinción y entrega de llaves (solo comunicaciones)
   - clausulas_adicionales: opcionales, a petición del usuario
 outputs:
-  - contrato_arrendamiento: contrato completo en markdown, DRAFT, con las cláusulas del régimen legal aplicable
-  - comunicacion_arrendaticia: carta breve en markdown, DRAFT, lista para envío por burofax
+  - contrato_arrendamiento: contrato completo en markdown, con las cláusulas del régimen legal aplicable
+  - comunicacion_arrendaticia: carta breve en markdown, lista para envío por burofax
 references:
   - references/fuentes-plantillas-validadas.md
   - references/lau-arrendamiento-local-negocio.md
   - references/lau-derechos-obligaciones-partes.md
   - references/lau-vivienda-plazos-renta-fianza.md
   - references/temporada-habitacion-comunicaciones.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-comunicacion-actualizacion-renta.md
   - assets/template-comunicacion-no-renovacion.md
@@ -71,8 +72,6 @@ assets:
 ---
 
 # Generar Documentos de Arrendamiento Urbano
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -291,7 +290,10 @@ Anuncios fijos:
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

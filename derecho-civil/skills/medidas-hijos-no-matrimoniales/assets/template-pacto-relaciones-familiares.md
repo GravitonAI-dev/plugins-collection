@@ -1,11 +1,5 @@
 # PACTO DE RELACIONES FAMILIARES
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Medidas relativas a los hijos comunes de progenitores no unidos por matrimonio, conforme a los artículos 154, 156, 92, 93, 94, 142, 146 y 148 del Código Civil.
-
----
-
 En {{LUGAR_PACTO}}, a {{FECHA_PACTO}}
 
 ## REUNIDOS
@@ -61,14 +55,3 @@ ___________________________
 Firma de {{NOMBRE_PROGENITOR_B}}:
 
 ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma y presentación.  
-> 2. Versión del Código Civil y de la Ley de Enjuiciamiento Civil verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Este pacto no produce plenos efectos ni tiene fuerza ejecutiva hasta su aprobación judicial. Un pacto privado no aprobado exige un proceso declarativo previo para poder exigir su cumplimiento.  
-> 4. Al existir hijos menores, la intervención del Ministerio Fiscal es preceptiva (artículo 749.2 de la Ley de Enjuiciamiento Civil) y el Juzgado no aprobara las cláusulas dañosas para los hijos.  
-> 5. La pensión de alimentos de los hijos menores no es renunciable. Un pacto sin pensión, o con una pensión irrisoria, no será aprobado.  
-> 6. Este pacto no regula ni puede regular la liquidación de un régimen económico matrimonial ni la pensión compensatoria del artículo 97 del Código Civil: ambas instituciones son privativas del matrimonio.  
-> 7. Si existe violencia de género o doméstica, la competencia corresponde a la Sección de Violencia sobre la Mujer (artículo 89, apartados 6 y 7, de la Ley Orgánica del Poder Judicial, y artículo 44 de la Ley Orgánica 1/2004), está vedada la utilización de los medios adecuados de solución de controversias y de la mediación (artículo 89.9 de la Ley Orgánica del Poder Judicial) y no procede la guarda conjunta (artículo 92.7 del Código Civil): este modelo NO es aplicable.

@@ -52,13 +52,14 @@ inputs:
   - facultades_especiales: facultades del artículo 25.2 que el otorgante concede o excluye expresamente
   - datos_procedimiento: órgano, clase de procedimiento y número de autos, si el apoderamiento es para un asunto concreto
 outputs:
-  - minuta_poder: minuta del poder para su otorgamiento ante notario en markdown, DRAFT
-  - escrito_apoderamiento: solicitud de apoderamiento apud acta o designación de representación en markdown, DRAFT
+  - minuta_poder: minuta del poder para su otorgamiento ante notario en markdown
+  - escrito_apoderamiento: solicitud de apoderamiento apud acta o designación de representación en markdown
 references:
   - references/fuentes-y-normativa-colegial.md
   - references/representacion-procesal-y-postulacion.md
   - references/facultades-del-poder-y-poder-especial.md
   - references/apoderamientos-electronicos-y-registros.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-autorizacion-representacion-administrativa.md
   - assets/template-designacion-representacion-social.md
@@ -68,8 +69,6 @@ assets:
 ---
 
 # Generar el Instrumento de Representación
-
-> DRAFT — para revisión por el profesional responsable antes de su otorgamiento o presentación. La minuta de poder debe ser revisada y adaptada por el notario autorizante.
 
 ---
 
@@ -236,12 +235,14 @@ Anuncios fijos:
 ```
 
 ### Advertencias Preceptivas de Cierre
-- **Carácter DRAFT:** la minuta de poder debe ser revisada y adaptada por el **notario autorizante**, que es quien da forma al instrumento público y valora la capacidad y la suficiencia de facultades. Esta minuta es una propuesta de contenido, no una escritura.
+- **Intervención notarial:** la minuta de poder la adapta el **notario autorizante**, que es quien da forma al instrumento público y valora la capacidad y la suficiencia de facultades. Esta minuta es una propuesta de contenido, no una escritura.
 - **Documentación que debe llevarse al otorgamiento:** documento de identidad del otorgante; si es persona jurídica, escritura de constitución y estatutos vigentes, escritura o certificación del nombramiento del cargo con su inscripción, y en su caso certificación registral actualizada.
 - **Coste:** el otorgamiento notarial tiene arancel; el apoderamiento apud acta, personal o electrónico, no tiene ese coste. Informar de la alternativa.
 - **Aportación al procedimiento:** el poder debe aportarse en la forma que exija el órgano, y la representación acreditarse antes de la primera actuación que la requiera.
 - **Facultades del artículo 25.2:** verificar antes de la primera vista que el poder contiene las que puedan necesitarse. Descubrir en la vista que no se puede transigir es un perjuicio real para el cliente.
 - **Revocación y cese:** informar al cliente de que puede revocar el poder en cualquier momento, y al despacho de que el cese en la representación debe comunicarse en la forma que proceda.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -256,4 +257,4 @@ Anuncios fijos:
 7. **Régimen administrativo:** distinguir los actos de mero trámite, en que la representación se presume, de aquellos en que debe acreditarse por medio que deje constancia fidedigna.
 8. **Facultades de cobro:** advertir expresamente de su alcance y del régimen de rendición de cuentas antes de incluirlas.
 9. **Cero invención:** no inventar números de colegiado, datos notariales, números de protocolo, datos de inscripción registral, denominaciones de registros electrónicos ni números de autos. Lo no aportado permanece como marcador con su nombre propio de plantilla.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

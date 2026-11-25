@@ -67,9 +67,9 @@ inputs:
   - datos_cuentas: ejercicio, fecha de cierre, resultado y propuesta de aplicación
   - datos_administrador: identidad, NIF, domicilio y cargo del administrador nombrado o cesado
 outputs:
-  - convocatoria_junta: anuncio o comunicación individual de convocatoria con orden del día, DRAFT
-  - acta_junta_general: acta de la junta general con asistentes, acuerdos y mayorías, DRAFT
-  - certificacion_acuerdos: certificación de acuerdos sociales firmada por el órgano de administración, DRAFT
+  - convocatoria_junta: anuncio o comunicación individual de convocatoria con orden del día
+  - acta_junta_general: acta de la junta general con asistentes, acuerdos y mayorías
+  - certificacion_acuerdos: certificación de acuerdos sociales firmada por el órgano de administración
   - calendario_plazos: cómputo de los plazos de convocatoria, aprobación y depósito de cuentas
 references:
   - references/lsc-junta-general-y-acuerdos.md
@@ -82,8 +82,6 @@ assets:
 ---
 
 # Convocatoria, Acta y Certificación de Acuerdos de la Junta General
-
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -254,11 +252,10 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el documento es un borrador preparatorio; debe ser revisado por un abogado mercantilista y, cuando proceda, por el notario autorizante.
-2. **Libro de actas:** el acta debe transcribirse al libro de actas de la sociedad, que se legaliza en el Registro Mercantil. Sin esa transcripción, la prueba del acuerdo se debilita.
-3. **Acuerdos que exigen forma pública e inscripción:** la modificación de estatutos, el aumento y la reducción de capital y el cambio de órgano de administración requieren escritura pública e inscripción en el Registro Mercantil para desplegar plenos efectos frente a terceros.
-4. **Cuentas anuales:** la junta ordinaria debe celebrarse dentro de los seis primeros meses del ejercicio siguiente al que se aprueba, y las cuentas deben depositarse en el Registro Mercantil dentro del mes siguiente a su aprobación. El incumplimiento del depósito puede dar lugar a cierre registral y a sanción.
-5. **Plazos de impugnación:** los acuerdos sociales son impugnables en plazos breves de caducidad. Si algún socio anuncia su oposición, conviene asesoramiento inmediato.
+1. **Libro de actas:** el acta debe transcribirse al libro de actas de la sociedad, que se legaliza en el Registro Mercantil. Sin esa transcripción, la prueba del acuerdo se debilita.
+2. **Acuerdos que exigen forma pública e inscripción:** la modificación de estatutos, el aumento y la reducción de capital y el cambio de órgano de administración requieren escritura pública e inscripción en el Registro Mercantil para desplegar plenos efectos frente a terceros.
+3. **Cuentas anuales:** la junta ordinaria debe celebrarse dentro de los seis primeros meses del ejercicio siguiente al que se aprueba, y las cuentas deben depositarse en el Registro Mercantil dentro del mes siguiente a su aprobación. El incumplimiento del depósito puede dar lugar a cierre registral y a sanción.
+4. **Plazos de impugnación:** los acuerdos sociales son impugnables en plazos breves de caducidad. Si algún socio anuncia su oposición, conviene asesoramiento inmediato.
 
 ---
 

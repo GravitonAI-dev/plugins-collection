@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # ESCRITO DE ALEGACIONES EN PROCEDIMIENTO SANCIONADOR DE TRÁFICO
 
 **A LA ATENCIÓN DE:** {{ORGANISMO_SANCIONADOR}}

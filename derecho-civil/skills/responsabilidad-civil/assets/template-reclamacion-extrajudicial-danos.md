@@ -1,12 +1,5 @@
 # RECLAMACIÓN EXTRAJUDICIAL DE DAÑOS Y PERJUICIOS — {{NOMBRE_PERJUDICADO}} frente a {{NOMBRE_RESPONSABLE}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de las normas verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento: {{FUNDAMENTO_SUSTANTIVO_RECLAMACION}}  
-> Triple función de este escrito: interrumpir la prescripción (artículo 1973 del Código Civil), abrir la actividad negociadora previa exigida por el artículo 5 de la Ley Orgánica 1/2025 y, en su caso, constituir la reclamación previa al asegurador.
-
----
-
 ## REMITENTE
 
 {{NOMBRE_PERJUDICADO}}  
@@ -82,15 +75,3 @@ Firma: ___________________________
 Documento n.º 1 — {{DOCUMENTO_1}}  
 Documento n.º 2 — {{DOCUMENTO_2}}  
 {{DOCUMENTOS_ADICIONALES}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su envío.  
-> 2. Versión de las normas verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. **El envío debe ser fehaciente.** Un correo electrónico sin acuse de recibo o una llamada telefónica no acreditan la interrupción de la prescripción. Utilice burofax con certificación de contenido y acuse de recibo, o notificación notarial, y conserve el justificante: es el documento que sostendrá el fundamento de no prescripción de una eventual demanda.  
-> 4. **Conserve también la falta de respuesta.** El artículo 9.1 de la Ley Orgánica 1/2025 excluye de la confidencialidad la información relativa a si las partes acudieron o no al intento de negociación previa y al objeto de la controversia: eso es precisamente lo que habrá que acreditar con la demanda (artículo 264.4.º de la Ley de Enjuiciamiento Civil).  
-> 5. **Si hay aseguradora identificada, conviene remitir el escrito tanto al causante como a la aseguradora.** La reclamación dirigida solo a una de ellas puede no interrumpir la prescripción frente a la otra.  
-> 6. **En un accidente de circulación, la reclamación previa al asegurador no es opcional:** sin acreditar la oferta o la respuesta motivada, o en su defecto la reclamación previa, la demanda no se admite a trámite (artículo 7.8 del texto refundido de la Ley sobre responsabilidad civil y seguro en la circulación de vehículos a motor, en relación con el artículo 403 de la Ley de Enjuiciamiento Civil).  
-> 7. **Al notificarse fehacientemente la oferta o la respuesta motivada se inicia un nuevo plazo de prescripción de un año** (artículo 7.1 del citado texto refundido). Anote esa fecha: es el nuevo vencimiento.  
-> 8. Las cuantías del sistema de valoración se actualizan automáticamente cada 1 de enero en el porcentaje del índice general de precios al consumo del año anterior (artículo 49.1 del citado texto refundido). Verifique que las utilizadas son las del ejercicio del accidente.

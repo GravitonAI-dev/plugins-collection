@@ -1,9 +1,5 @@
 # COMUNICACIÓN DE FINALIZACIÓN DEL ENCARGO PROFESIONAL — {{DENOMINACION_DESPACHO: razón social}} a {{NOMBRE_CLIENTE: nombre y apellidos}}
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma y envío. Debe adaptarse a la normativa deontológica del colegio de adscripción.**
-
----
-
 **DESPACHO**  
 {{DENOMINACION_DESPACHO: razón social}}  
 NIF {{NIF_DESPACHO: CIF/NIF}}  
@@ -85,15 +81,3 @@ Recibida la presente comunicación y, en su caso, la documentación puesta a mi 
 
 Fdo.: {{NOMBRE_CLIENTE: nombre y apellidos}}  
 {{TIPO_DOCUMENTO_CLIENTE: tipo de documento: DNI, NIE o CIF}} {{DOCUMENTO_CLIENTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su firma y envío.  
-> 2. **Si el asunto está judicializado, la renuncia exige comprobar los plazos vivos antes de comunicarla.** El deber de evitar la indefensión del cliente obliga a un preaviso suficiente para que pueda designar nuevo letrado y a no abandonar el asunto en un momento que le cause perjuicio irreparable. Comprobar señalamientos, plazos de recurso y trámites pendientes, y hacerlos constar expresamente en el apartado cuarto.  
-> 3. **La renuncia a la dirección de un asunto judicial debe comunicarse también al órgano judicial** en la forma que proceda, y coordinarse con la actuación del procurador cuando intervenga. Verificar el trámite aplicable.  
-> 4. Verificar si la normativa deontológica del colegio de adscripción impone requisitos adicionales de comunicación, de plazo de preaviso o de comunicación al propio colegio.  
-> 5. **La documentación aportada por el cliente es suya** y debe entregársele. La retención de documentación como medio de presión por honorarios impagados puede constituir infracción deontológica: verificar el régimen aplicable antes de condicionar la entrega.  
-> 6. Acompañar siempre la minuta detallada y la justificación de gastos: una liquidación sin desglose invita a la impugnación.  
-> 7. Enviar por medio que permita acreditar la recepción y su fecha, y conservar el acuse en el expediente.  
-> 8. Si la finalización deriva de un conflicto con el cliente o de una queja deontológica, valorar la comunicación previa al colegio y a la aseguradora de responsabilidad civil profesional antes de emitir este escrito.

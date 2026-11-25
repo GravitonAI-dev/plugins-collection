@@ -1,11 +1,5 @@
 # {{TITULO_ESCRITO_RESPUESTA}} — {{NOMBRE_PERJUDICADO}} frente a {{NOMBRE_ASEGURADORA}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de las normas verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento: Arts. 7.2 a 7.6, 9 y 14 del texto refundido de la Ley sobre responsabilidad civil y seguro en la circulación de vehículos a motor (Real Decreto Legislativo 8/2004), y arts. 18 y 20 de la Ley 50/1980, de Contrato de Seguro.
-
----
-
 ## REMITENTE
 
 {{NOMBRE_PERJUDICADO}}  
@@ -69,16 +63,3 @@ Firma: ___________________________
 Documento n.º 1 — {{DOCUMENTO_1}}  
 Documento n.º 2 — {{DOCUMENTO_2}}  
 {{DOCUMENTOS_ADICIONALES}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su envío.  
-> 2. Versión de las normas verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. **El envío debe ser fehaciente** y debe conservarse el justificante: este escrito y su acuse de recibo son la prueba de la disconformidad y del cómputo de plazos.  
-> 4. **Plazo que corre desde ya:** la notificación fehaciente de la oferta o de la respuesta motivada inicia un nuevo plazo de prescripción de un año (artículo 7.1 del texto refundido de la Ley sobre responsabilidad civil y seguro en la circulación de vehículos a motor). Anote la fecha de vencimiento y no la deje pasar por estar negociando.  
-> 5. **Aceptar la oferta no obliga a renunciar a nada.** El artículo 7.3.d) del citado texto refundido impide condicionar el pago a la renuncia del perjudicado al ejercicio de futuras acciones. Si el documento que le proponen firmar contiene una renuncia o un finiquito total, no lo firme sin revisión.  
-> 6. **La oferta motivada presentada en plazo y con el contenido del artículo 7.3 exonera de los intereses de mora, pero solo respecto de la cantidad ofertada y satisfecha o consignada** (artículo 9.a) del citado texto refundido). La diferencia entre lo ofertado y lo finalmente reconocido sigue devengando el interés del artículo 20 de la Ley 50/1980: el interés legal del dinero incrementado en el cincuenta por ciento, con un mínimo del veinte por ciento anual transcurridos dos años desde el siniestro.  
-> 7. **Los informes periciales complementarios del artículo 7.5 pueden pedirse al Instituto de Medicina Legal y Ciencias Forenses con cargo a la aseguradora aun sin su acuerdo**, y su solicitud mantiene interrumpido el plazo de prescripción.  
-> 8. Fuera del ámbito de la circulación, la aseguradora no está sujeta al procedimiento de oferta y respuesta motivada del artículo 7: su propuesta es una oferta contractual ordinaria, y los plazos aplicables son los de los artículos 18 y 20 de la Ley 50/1980, de Contrato de Seguro.  
-> 9. Las cuantías del sistema de valoración se actualizan automáticamente cada 1 de enero en el porcentaje del índice general de precios al consumo del año anterior (artículo 49.1 del citado texto refundido). Compruebe que la aseguradora ha aplicado las del ejercicio del accidente y no las de un ejercicio anterior: es una de las discrepancias más frecuentes.

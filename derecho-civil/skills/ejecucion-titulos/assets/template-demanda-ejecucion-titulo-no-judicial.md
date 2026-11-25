@@ -1,11 +1,5 @@
 # DEMANDA EJECUTIVA DE TÍTULO NO JUDICIAL — {{NOMBRE_EJECUTANTE}} contra {{NOMBRE_EJECUTADO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Fundamento procesal: Arts. 517.2, 520, 549, 550 y 572 a 575 de la Ley 1/2000, de Enjuiciamiento Civil. Ejecución dineraria de título no judicial.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 {{NOMBRE_PROCURADOR}}, Procurador de los Tribunales, en nombre y representación de {{NOMBRE_EJECUTANTE}}, mayor de edad, con NIF/CIF {{NIF_EJECUTANTE}} y domicilio en {{DOMICILIO_EJECUTANTE}}, según acredito con el poder que acompaño como Documento nº 1, bajo la dirección del Letrado {{NOMBRE_LETRADO}}, ante el Juzgado comparezco y, como mejor proceda en Derecho, DIGO:
@@ -75,16 +69,3 @@ Documento nº 2 — {{DOCUMENTO_2}}
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. Solo cabe despachar ejecución por título no judicial si la cantidad determinada excede de 300 euros (artículo 520 de la Ley de Enjuiciamiento Civil) y es líquida (artículo 572.1).  
-> 4. El plazo de espera de veinte días del artículo 548 de la Ley de Enjuiciamiento Civil no se aplica a las escrituras públicas ni a los demás títulos no judiciales; si se aplica a los laudos arbitrales y a los acuerdos de mediación.  
-> 5. La caducidad de cinco años del artículo 518 de la Ley de Enjuiciamiento Civil alcanza a los laudos y acuerdos de mediación, pero no a la escritura pública notarial, cuya acción se rige por los plazos de prescripción de la obligación documentada.  
-> 6. Solo cabe despachar ejecución frente a quien figure como deudor en el título o se encuentre en alguno de los supuestos tasados de los artículos 538 a 544 de la Ley de Enjuiciamiento Civil. Dirigirla contra terceros no amparados por el título genera responsabilidad por daños y perjuicios (artículo 538.4).  
-> 7. Si el título deriva de un contrato con un consumidor, el juzgado examinara de oficio el carácter abusivo de las cláusulas que fundan la ejecución y de las que determinan la cantidad exigible (artículos 551.2.5º y 552 de la Ley de Enjuiciamiento Civil).  
-> 8. Si el ejecutado ha sido declarado en concurso, no pueden iniciarse ejecuciones singulares contra los bienes de la masa activa y las en trámite quedan en suspenso (artículos 142 y 143 del texto refundido de la Ley Concursal).  
-> 9. No es exigible acreditar el intento de un medio adecuado de solución de controversias para interponer una demanda ejecutiva (artículo 5.3 de la Ley Orgánica 1/2025).

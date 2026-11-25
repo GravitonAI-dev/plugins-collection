@@ -45,7 +45,7 @@ Responde con la letra. El builder te guía paso a paso desde ahí.
 1. **Discovery**. El builder te hace preguntas **una por una** (nombre, dominio, audiencia, dependencias, etc.). Responde cada una antes de pasar a la siguiente.
 2. **Plan global**. Antes de escribir nada, el builder te presenta el árbol de archivos a crear/modificar con contenido tentativo. Te pide **OK** antes de continuar.
 3. **Ejecución**. Tras el OK, escribe los archivos **uno por uno**, mostrándote el contenido completo y pidiendo confirmación antes de cada `write`.
-4. **Validación**. Al final corre un checklist (IDs en catálogos, kebab-case, semver, DRAFT header). Si algo falla, propone el fix concreto y espera confirmación.
+4. **Validación**. Al final corre un checklist (IDs en catálogos, kebab-case, semver, documentos sin avisos de borrador). Si algo falla, propone el fix concreto y espera confirmación.
 5. **Cierre**. Resumen de archivos creados/modificados, IDs pendientes en catálogos globales (si los hubo), sugerencias de versión bump.
 
 El builder **nunca** escribe un archivo sin tu confirmación previa.

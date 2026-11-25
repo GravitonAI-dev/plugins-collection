@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
-
 # PROTOCOLO DE PREVENCIÓN Y ACTUACIÓN FRENTE AL ACOSO
 
 **Entidad:** {{RAZON_SOCIAL}} — CIF {{CIF}} — {{DOMICILIO}}

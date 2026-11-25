@@ -1,10 +1,5 @@
 # RECIBO DE FINIQUITO — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -82,15 +77,3 @@ Fecha: {{FECHA_FIRMA_RECIBO: fecha (DD/MM/AAAA)}}
 **POR LA EMPRESA**  
 Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}  
 {{CARGO_REPRESENTANTE: cargo del firmante}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. **A la persona trabajadora:** no firme sin comprobar cada concepto y su cálculo. Si discrepa de algún importe, o si no ha podido comprobarlo, firme añadiendo de su puño y letra la expresión **"no conforme"**, y conserve copia del documento firmado.  
-> 3. La firma del finiquito **no impide impugnar el despido** dentro del plazo de veinte días hábiles desde la fecha de efectos, ni reclamar las cantidades no incluidas o incorrectamente calculadas.  
-> 4. **A la empresa:** el recibo debe acompañarse del desglose de conceptos; una liquidación sin detalle carece de eficacia liberatoria y facilita la reclamación posterior.  
-> 5. Si las pagas extraordinarias se abonan prorrateadas en la nómina mensual, **no procede su liquidación adicional**: hágase constar expresamente para evitar la duplicidad o la reclamación.  
-> 6. Las vacaciones devengadas y no disfrutadas se abonan **y se cotizan**, prolongando la situación de alta durante los días correspondientes. Ajustar la fecha de baja en la Seguridad Social en consecuencia.  
-> 7. Toda deducción debe identificarse con su concepto y contar con respaldo documental. Un descuento no justificado convierte el finiquito en el origen de la reclamación.  
-> 8. Las cantidades adeudadas prescriben al año desde que la acción pudo ejercitarse (artículo 59.2 del Estatuto de los Trabajadores), y su impago genera el interés por mora del artículo 29.3.

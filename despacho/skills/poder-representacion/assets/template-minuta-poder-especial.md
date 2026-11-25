@@ -1,9 +1,5 @@
 # MINUTA DE PODER ESPECIAL
 
-> **DRAFT — minuta de contenido para su otorgamiento ante notario. Corresponde al notario autorizante dar forma al instrumento público y valorar la capacidad y la suficiencia de facultades del otorgante. No constituye escritura ni asesoramiento jurídico definitivo.**
-
----
-
 ## OTORGANTE
 
 {{BLOQUE_IDENTIFICACION_OTORGANTE: bloque condicional que inserta la skill}}
@@ -71,16 +67,3 @@ Quedan **expresamente excluidas** del presente poder las siguientes facultades, 
 ## ACEPTACIÓN
 
 {{BLOQUE_ACEPTACION_APODERADOS: bloque condicional que inserta la skill}}
-
----
-
-> **Advertencias:**  
-> 1. Esta es una **minuta de contenido**, no una escritura. Corresponde al notario autorizante dar forma al instrumento público y completar las menciones legalmente exigidas.  
-> 2. **El poder especial se interpreta restrictivamente:** lo que no está expresamente conferido, no está conferido. Revisar que la relación de facultades cubra todo lo que la actuación va a necesitar, incluidas las incidencias previsibles.  
-> 3. **Verificar la relación vigente del artículo 25.2 de la Ley de Enjuiciamiento Civil** antes de utilizar el apartado correspondiente.  
-> 4. Los **límites cuantitativos** a la facultad de transigir —por ejemplo, transigir hasta un importe determinado sin necesidad de nueva autorización— son una técnica útil que da margen de actuación al despacho y control al cliente. Valorarla expresamente.  
-> 5. **Enumerar las facultades excluidas**, y no solo las conferidas, evita discusiones posteriores sobre el alcance del poder.  
-> 6. Si el otorgante es persona jurídica, llevar al otorgamiento la documentación acreditativa del cargo y de su inscripción, y comprobar si la representación orgánica es solidaria o mancomunada.  
-> 7. **Facultades de cobro:** confieren la disposición de fondos del cliente. Incluirlas solo si son necesarias y con régimen claro de rendición de cuentas.  
-> 8. **Duración:** en el poder especial para un asunto concreto, la vigencia se agota con el objeto. Hacerlo constar evita usos posteriores no queridos.  
-> 9. **Revocación:** debe comunicarse a los apoderados y al órgano para ser eficaz frente a ellos.

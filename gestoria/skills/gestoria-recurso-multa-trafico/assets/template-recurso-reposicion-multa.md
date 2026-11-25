@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # RECURSO DE REPOSICIÓN CONTRA RESOLUCIÓN SANCIONADORA DE TRÁFICO
 
 **AL ÓRGANO QUE DICTÓ LA RESOLUCIÓN:** {{ORGANO_RESOLUTORIO}}

@@ -69,9 +69,9 @@ inputs:
   - plazos_y_conservacion: plazos internos de tramitación y política de conservación de la información
   - representacion_legal: forma de consulta a la representación legal de las personas trabajadoras
 outputs:
-  - politica_sistema_informacion: política del sistema interno de información, DRAFT
-  - procedimiento_gestion_informaciones: procedimiento de gestión de informaciones con plazos y garantías, DRAFT
-  - designacion_responsable_sistema: acuerdo de designación del responsable del sistema y sus funciones, DRAFT
+  - politica_sistema_informacion: política del sistema interno de información
+  - procedimiento_gestion_informaciones: procedimiento de gestión de informaciones con plazos y garantías
+  - designacion_responsable_sistema: acuerdo de designación del responsable del sistema y sus funciones
   - checklist_implantacion: obligaciones exigibles, plazos y evidencias de implantación
 references:
   - references/ley-2-2023-sistema-interno-informacion.md
@@ -84,8 +84,6 @@ assets:
 ---
 
 # Sistema Interno de Información y Canal de Denuncias
-
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -257,13 +255,12 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el documento es un borrador preparatorio; debe ser revisado por un profesional antes de su aprobación y publicación.
-2. **Aprobación y consulta previa:** la política debe aprobarse por el órgano de administración previa consulta a la representación legal de las personas trabajadoras. Sin esa consulta, la implantación es impugnable.
-3. **Publicación y difusión:** el canal debe ser conocido y accesible. Un sistema aprobado y no difundido no cumple, y además impide que la empresa se beneficie de su existencia como prueba de diligencia.
-4. **Informaciones anónimas:** el sistema debe permitirlas. Excluirlas es contrario a la ley.
-5. **Prohibición de represalias:** cualquier medida desfavorable adoptada en los dos años siguientes a la comunicación se presume represalia, correspondiendo a la empresa acreditar que tuvo causa distinta y justificada. Es el punto de mayor riesgo práctico.
-6. **Plazos:** acuse de recibo en siete días naturales y plazo máximo de instrucción de tres meses, ampliable en supuestos de especial complejidad. Superarlos deja al informante habilitado para acudir al canal externo de la autoridad.
-7. **Canal externo y protección:** el informante puede acudir directamente a la autoridad independiente competente, y su protección no depende de haber usado antes el canal interno.
+1. **Aprobación y consulta previa:** la política debe aprobarse por el órgano de administración previa consulta a la representación legal de las personas trabajadoras. Sin esa consulta, la implantación es impugnable.
+2. **Publicación y difusión:** el canal debe ser conocido y accesible. Un sistema aprobado y no difundido no cumple, y además impide que la empresa se beneficie de su existencia como prueba de diligencia.
+3. **Informaciones anónimas:** el sistema debe permitirlas. Excluirlas es contrario a la ley.
+4. **Prohibición de represalias:** cualquier medida desfavorable adoptada en los dos años siguientes a la comunicación se presume represalia, correspondiendo a la empresa acreditar que tuvo causa distinta y justificada. Es el punto de mayor riesgo práctico.
+5. **Plazos:** acuse de recibo en siete días naturales y plazo máximo de instrucción de tres meses, ampliable en supuestos de especial complejidad. Superarlos deja al informante habilitado para acudir al canal externo de la autoridad.
+6. **Canal externo y protección:** el informante puede acudir directamente a la autoridad independiente competente, y su protección no depende de haber usado antes el canal interno.
 
 ---
 

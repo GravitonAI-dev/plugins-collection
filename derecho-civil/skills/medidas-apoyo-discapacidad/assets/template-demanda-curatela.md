@@ -1,12 +1,5 @@
 # SOLICITUD DE PROVISIÓN JUDICIAL DE MEDIDAS DE APOYO — CURATELA DE {{NOMBRE_PERSONA_APOYADA}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la normativa verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento: Arts. 249, 250, 268, 269 y concordantes del Código Civil, en la redacción de la Ley 8/2021, y arts. 42 bis a) y 42 bis b) de la Ley 15/2015, de Jurisdicción Voluntaria.  
-> Estructura basada en el modelo normalizado de solicitud de expediente de jurisdicción voluntaria del Consejo General del Poder Judicial (art. 14.3 de la Ley 15/2015).
-
----
-
 ## AL TRIBUNAL DE INSTANCIA DE {{PARTIDO_JUDICIAL}} — SECCIÓN {{SECCION_TRIBUNAL}}
 **Expediente de jurisdicción voluntaria de provisión de medidas judiciales de apoyo (Capítulo III bis del Título II de la Ley 15/2015)**
 
@@ -109,15 +102,3 @@ Documento nº 3 — {{DOCUMENTO_3}}
 ---
 
 Firma del solicitante: ___________________________
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la normativa verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. La curatela es **subsidiaria**: solo se constituye cuando no existe otra medida de apoyo suficiente (artículo 269 del Código Civil). La curatela **representativa** es excepcional y se limita a los actos en que resulte imprescindible.  
-> 4. **Sin dictamen pericial de profesionales especializados de los ámbitos social y sanitario no puede presentarse la solicitud** (artículo 42 bis b).1 de la Ley 15/2015), ni decidirse sobre las medidas en el proceso contencioso (artículo 759.1.3.º de la Ley de Enjuiciamiento Civil).  
-> 5. La oposición de la persona con discapacidad, del Ministerio Fiscal o de cualquier interesado **pone fin al expediente de jurisdicción voluntaria** y obliga a acudir al proceso contencioso de los artículos 756 y siguientes de la Ley de Enjuiciamiento Civil. **No** se considera oposición la relativa únicamente a la designación como curador de una persona concreta (artículo 42 bis b).5 de la Ley 15/2015).  
-> 6. Si, tras la información que le ofrezca el Tribunal, la persona con discapacidad opta por una medida alternativa de apoyo, el expediente termina sin constituir la curatela (artículo 42 bis b).4 de la Ley 15/2015).  
-> 7. Las medidas se revisaran periódicamente en un plazo máximo de tres años, ampliable de forma excepcional y motivada hasta seis, y en todo caso ante cualquier cambio en la situación de la persona (artículo 268 del Código Civil).  
-> 8. El curador con funciones de representación necesita autorización judicial para los actos del artículo 287 del Código Civil y debe rendir cuentas conforme a los artículos 292 y 293.  
-> 9. Si la persona tiene vecindad civil distinta de la común, puede resultar aplicable el derecho civil propio de su comunidad autónoma. Verificarlo antes de presentar.

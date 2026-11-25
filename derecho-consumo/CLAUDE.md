@@ -10,7 +10,7 @@ Este plugin cubre el **itinerario extrajudicial**. La reclamación judicial de c
 
 - Abogados y despachos que atienden reclamaciones de consumo de forma recurrente.
 - Asociaciones de consumidores y usuarios.
-- Particulares que reclaman frente a una empresa antes de acudir al juzgado.
+- Profesionales que reclaman, en nombre de un consumidor, frente a una empresa antes de acudir al juzgado.
 
 ## Contexto del Dominio / Entorno
 
@@ -21,8 +21,7 @@ España — texto refundido de la Ley General para la Defensa de los Consumidore
 
 - **Lenguaje:** claro y firme, comprensible para un consumidor sin formación jurídica, pero con la pretensión y su fundamento formulados con precisión técnica.
 - **Formato general:** hechos numerados y fechados, petición concreta y separada, y relación de documentos que se acompañan.
-- **Marca de Agua:** incluye obligatoriamente al inicio de todo documento generado:
-  `> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.`
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Tono y Estilo del Chat (Mandatorio para todo texto visible al cliente)
 

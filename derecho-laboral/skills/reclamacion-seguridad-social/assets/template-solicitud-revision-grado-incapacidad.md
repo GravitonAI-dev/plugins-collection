@@ -1,11 +1,5 @@
 # SOLICITUD DE REVISIÓN DEL GRADO DE INCAPACIDAD PERMANENTE
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Grado reconocido: {{GRADO_RECONOCIDO: grado de incapacidad reconocido}} — Resolución de {{FECHA_RESOLUCION_RECONOCIMIENTO: fecha (DD/MM/AAAA)}}  
-> Plazo de revisión fijado en la resolución: {{PLAZO_REVISION_FIJADO: plazo o número}}
-
----
-
 **A LA {{ORGANO_DESTINATARIO: denominación del órgano destinatario}}**  
 {{DIRECCION_PROVINCIAL: dirección provincial de la entidad gestora}}
 
@@ -104,15 +98,3 @@ DNI/NIE {{DNI_INTERESADO: DNI/NIE}}
 ## DOCUMENTACIÓN QUE SE ACOMPAÑA
 
 {{RELACION_DOCUMENTACION_APORTADA: lista, un elemento por línea}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **Comprobar el plazo de revisión fijado en la resolución de reconocimiento** antes de presentar: la solicitud anticipada puede ser inadmitida, salvo que se acredite una agravación o una mejoría que justifique la revisión antes de ese plazo. Verificar el régimen vigente de revisión en el texto consolidado.  
-> 3. **La revisión puede operar en ambas direcciones.** Solicitar la revisión abre la valoración completa de la situación, y la entidad gestora puede acordar una **reducción** del grado reconocido o su extinción si aprecia mejoría. Advertir de este riesgo al interesado **antes** de presentar la solicitud: es la advertencia más importante de este escrito.  
-> 4. **Lo que decide el grado son las limitaciones funcionales**, no los diagnósticos, y su incidencia sobre la profesión habitual. La solicitud debe acreditar la **evolución** respecto de lo valorado inicialmente, no repetir el cuadro clínico ya considerado.  
-> 5. Obtener antes de presentar los informes de especialista que acrediten la agravación, con pruebas objetivas y de fecha posterior al reconocimiento inicial.  
-> 6. **Los grados de incapacidad y sus definiciones deben verificarse en el texto vigente y en su régimen transitorio** antes de invocarlos.  
-> 7. Verificar las reglas de compatibilidad del grado solicitado con el trabajo y las consecuencias sobre la situación laboral actual del interesado.  
-> 8. Presentar por registro con justificante fechado o por la sede electrónica de la entidad, conservando el acuse.

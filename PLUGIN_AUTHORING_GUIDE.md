@@ -36,12 +36,12 @@ Cuando generes el `CLAUDE.md` de un nuevo plugin, debes apegarte a esta estructu
 ## Tono y Estilo (Mandatorio)
 - **Lenguaje:** [Ej. Técnico, jurídico formal, persuasivo, etc.]
 - **Formato general:** [Ej. Cláusulas numeradas, viñetas, tablas, etc.]
-- **Marca de Agua:** [Texto o disclaimer obligatorio que deba ir en los documentos generados, si aplica al dominio. Ej. > DRAFT - Para revisión...]
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Guardrails y Límites del Dominio
 1. **Regla Imperativa 1:** [Ej. Nunca redactar cláusulas nulas o código inseguro]
 2. **Cero Invenciones:** [Regla estricta sobre no inventar normativas, dependencias o datos críticos]
-3. **Roles:** [Limitación de la responsabilidad del asistente en este dominio específico]
+3. **Roles:** [Qué produce el plugin y qué actuaciones quedan fuera de su alcance en este dominio]
 
 ## Matriz de Escalación Universal
 En los siguientes escenarios, detén la generación y sugiere la escalación:
@@ -94,7 +94,7 @@ inputs:
   - [variable_esencial_2]: [descripción y formato]
   - [pactos_opcionales]: [descripción de cláusulas facultativas o parámetros variables]
 outputs:
-  - [archivo_generado]: [documento completo generado en markdown, DRAFT, conforme al marco legal/técnico]
+  - [archivo_generado]: [documento completo generado en markdown, conforme al marco legal/técnico]
 references:
   - references/[archivo_contexto_1].md
   - references/[archivo_contexto_2].md
@@ -124,8 +124,6 @@ data_sources:                         # opcional: fuentes de datos legibles por 
 
 ```markdown
 # [Nombre de la Acción Principal]
-
-> DRAFT — para revisión por un [perfil profesional: abogado / asesor / especialista] antes de su firma o presentación. No constituye [límite legal/técnico: asesoramiento jurídico definitivo / dictamen vinculante].
 
 ---
 
@@ -310,7 +308,6 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 Aplica las directivas globales `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones (1. Ajustar cláusula o sección existente, 2. Añadir estipulación adicional a medida, 3. Eliminar contenido opcional o corregir datos, 4. Revisar coherencia global y control de calidad, 5. Dar el documento por finalizado y cerrar la sesión).
 2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre:
-   - **Carácter DRAFT:** Borrador profesional para revisión por profesional colegiado antes de firma o presentación.
    - **Obligaciones Fiscales y Plazos:** Plazos de liquidación de tributos (ej. 30 días hábiles para ITP/AJD o Plusvalía) cuando proceda.
    - **Elevación a Instrumento Público:** Preceptivo ante Notario para eficacia registral y fuerza ejecutiva.
 
@@ -330,4 +327,4 @@ Aplica las directivas globales `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 
 Ninguna skill ni plugin entra en `develop` sin pasar el control de calidad descrito en la sección 10 del `README.md`: `scripts/control_calidad.sh` en verde, `/simplify` y `/code-review` sobre el diff, refresco de `origin/develop` y PR. GitHub no deja fusionar en rojo.
 
-El validador comprueba, entre otras cosas, que el `name` coincida con la carpeta, que existan los assets y references citados, que toda combinación de vectores tenga rama, que la Fase 2 tenga el formulario `origen_plantilla` y la Fase 5 el menú de cierre, que los assets sean render-safe (sin comentarios HTML, sin marcadores con corchete simple, prefijo `template-` si llevan `{{...}}`), la cabecera DRAFT, los bloques `i18n` y las secciones obligatorias del `CLAUDE.md` del plugin.
+El validador comprueba, entre otras cosas, que el `name` coincida con la carpeta, que existan los assets y references citados, que toda combinación de vectores tenga rama, que la Fase 2 tenga el formulario `origen_plantilla` y la Fase 5 el menú de cierre, que los assets sean render-safe (sin comentarios HTML, sin marcadores con corchete simple, prefijo `template-` si llevan `{{...}}`), que ningún material del modelo lleve avisos de borrador o de revisión (el usuario es el profesional y el documento sale listo para imprimir), los bloques `i18n` y las secciones obligatorias del `CLAUDE.md` del plugin.

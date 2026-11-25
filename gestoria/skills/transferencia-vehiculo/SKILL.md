@@ -41,14 +41,15 @@ inputs:
   - comunidad_autonoma: comunidad autónoma del comprador a efectos del ITP
   - estado_itv: si el vehículo tiene la ITV en vigor (sí / no / no aplica)
 outputs:
-  - contrato_compraventa: contrato de compraventa del vehículo en markdown, DRAFT
-  - solicitud_cambio_titularidad: hoja de datos + checklist + organismo + tasa para la solicitud DGT, DRAFT
-  - notificacion_venta: opcional, escrito de notificación de venta del vendedor a la DGT, DRAFT
+  - contrato_compraventa: contrato de compraventa del vehículo en markdown
+  - solicitud_cambio_titularidad: hoja de datos + checklist + organismo + tasa para la solicitud DGT
+  - notificacion_venta: opcional, escrito de notificación de venta del vendedor a la DGT
 references:
   - references/dgt-cambio-titularidad.md
   - references/itp-vehiculos-usados.md
   - references/fuentes-y-tasas.md
   - references/estilo-redaccion-escritos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-contrato-compraventa-vehiculo.md
   - assets/template-solicitud-cambio-titularidad-dgt.md
@@ -56,8 +57,6 @@ assets:
 ---
 
 # Preparar el Cambio de Titularidad de un Vehículo (DGT)
-
-> DRAFT — para revisión por un gestor administrativo o profesional habilitado antes de su presentación telemática o presencial. No constituye asesoramiento legal vinculante ni sustituye la tramitación oficial ante la DGT ni la Agencia Tributaria autonómica.
 
 ---
 
@@ -195,7 +194,10 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

@@ -1,9 +1,5 @@
 # SOLICITUD DE APODERAMIENTO APUD ACTA
 
-> **DRAFT — para revisión por el profesional responsable antes de su presentación. Verificar el trámite y la sede aplicables antes de utilizarlo.**
-
----
-
 **AL JUZGADO {{ORGANO_JUDICIAL: denominación del órgano judicial}}**  
 {{BLOQUE_IDENTIFICACION_AUTOS: bloque condicional que inserta la skill}}
 
@@ -70,15 +66,3 @@ Fdo.: {{NOMBRE_OTORGANTE: nombre y apellidos}}
 **LOS APODERADOS, que aceptan el poder**  
 Fdo.: {{NOMBRE_APODERADO_1: nombre y apellidos}}  
 Colegiado n.º {{COLEGIADO_APODERADO_1: número de colegiado}} — {{COLEGIO_APODERADO_1: denominación del colegio}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su presentación.  
-> 2. **Verificar el trámite y la sede aplicables antes de utilizarlo.** El apoderamiento apud acta puede realizarse por **comparecencia personal** ante el letrado de la Administración de Justicia o por **comparecencia electrónica** en la sede judicial correspondiente, y su constancia se produce en el registro electrónico de apoderamientos judiciales. Denominaciones, sedes, requisitos de identificación y el procedimiento concreto deben comprobarse: varían y no se escriben de memoria.  
-> 3. **Ventaja frente al poder notarial:** no tiene arancel. Es la opción recomendable cuando el cliente puede comparecer o dispone de medios de identificación electrónica.  
-> 4. **El otorgante debe comparecer o identificarse electrónicamente.** Este escrito documenta el contenido del apoderamiento, pero no sustituye la comparecencia ni la identificación exigida.  
-> 5. **Verificar la relación vigente del artículo 25.2 de la Ley de Enjuiciamiento Civil** antes de utilizar el apartado cuarto. Si el poder no contiene la facultad de transigir y de desistir, el despacho no podrá cerrar un acuerdo el día de la vista.  
-> 6. Si el otorgante es persona jurídica, quien comparezca debe acreditar su cargo y la suficiencia de sus facultades con la documentación correspondiente.  
-> 7. Comprobar si el ámbito exige **procurador** y, en tal caso, incluirle en el apoderamiento.  
-> 8. **Revocación:** debe comunicarse al órgano y a los apoderados, y hacerse constar en el registro de apoderamientos correspondiente.

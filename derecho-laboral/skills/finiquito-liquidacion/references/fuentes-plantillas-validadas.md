@@ -54,4 +54,4 @@ El convenio es la fuente que decide el resultado del cálculo. Antes de liquidar
 
 ## Estilo de redacción
 
-Principios aplicados en los assets: el recibo consigna importes en tabla de devengos y deducciones, con una columna dedicada al detalle del cálculo de cada concepto; la hoja de liquidación desarrolla cada fórmula y deja constancia de las comprobaciones realizadas y de su origen documental; la salvedad de firma y el derecho a la presencia de un representante legal figuran expresamente; el bloque final de advertencias distingue lo que debe saber la empresa de lo que debe saber la persona trabajadora.
+Principios aplicados en los assets: el recibo consigna importes en tabla de devengos y deducciones, con una columna dedicada al detalle del cálculo de cada concepto; la hoja de liquidación desarrolla cada fórmula y deja constancia de las comprobaciones realizadas y de su origen documental; la salvedad de firma y el derecho a la presencia de un representante legal figuran expresamente; las indicaciones de entrega, que se comunican en el chat, distinguen lo que debe saber la empresa de lo que debe saber la persona trabajadora.

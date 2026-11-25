@@ -70,9 +70,9 @@ inputs:
   - medidas_prevencion: acciones de formación, información y evaluación de riesgos psicosociales
   - vigencia_y_seguimiento: vigencia prevista, comisión de seguimiento y periodicidad de evaluación
 outputs:
-  - protocolo_acoso: protocolo de prevención y actuación frente al acoso, DRAFT
-  - plan_igualdad: plan de igualdad con diagnóstico, medidas e indicadores, DRAFT
-  - registro_retributivo: registro retributivo y estructura de la auditoría retributiva, DRAFT
+  - protocolo_acoso: protocolo de prevención y actuación frente al acoso
+  - plan_igualdad: plan de igualdad con diagnóstico, medidas e indicadores
+  - registro_retributivo: registro retributivo y estructura de la auditoría retributiva
   - checklist_obligaciones: obligaciones exigibles según plantilla, con plazos, negociación y registro
 references:
   - references/igualdad-plan-protocolo-y-umbrales.md
@@ -85,8 +85,6 @@ assets:
 ---
 
 # Igualdad y Prevención del Acoso en la Empresa (Protocolo, Plan y Registro Retributivo)
-
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -260,13 +258,12 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el documento es un borrador preparatorio; debe ser revisado por un profesional y, cuando la ley lo exige, **negociado** con la representación legal antes de su aprobación.
-2. **Obligaciones sin umbral:** el protocolo frente al acoso sexual y por razón de sexo y el registro retributivo son exigibles a **todas** las empresas, con independencia de su tamaño. Es el error más frecuente en pymes.
-3. **Negociación e inscripción del plan:** el plan de igualdad se negocia con la representación legal, tiene vigencia máxima de cuatro años y debe inscribirse en el registro de convenios y acuerdos colectivos. Un plan redactado unilateralmente y sin inscribir no cumple.
-4. **Deber de actuación inmediata:** ante una comunicación de acoso, la empresa debe actuar sin demora, con medidas cautelares de protección. La pasividad genera responsabilidad propia de la empresa, distinta de la del acosador.
-5. **Inversión de la carga de la prueba:** en los litigios por discriminación o acoso, si la persona aporta indicios, corresponde a la empresa acreditar la justificación objetiva y razonable de su actuación. La documentación implantada y aplicada es la prueba principal de la empresa.
-6. **Consecuencias añadidas del incumplimiento:** más allá de la sanción, el incumplimiento afecta al acceso a la contratación pública y a subvenciones, y puede determinar la nulidad de decisiones empresariales.
-7. **Convenio colectivo:** debe comprobarse siempre, porque puede imponer un protocolo o un procedimiento propio, plazos más breves o mejoras que prevalecen.
+1. **Obligaciones sin umbral:** el protocolo frente al acoso sexual y por razón de sexo y el registro retributivo son exigibles a **todas** las empresas, con independencia de su tamaño. Es el error más frecuente en pymes.
+2. **Negociación e inscripción del plan:** el plan de igualdad se negocia con la representación legal, tiene vigencia máxima de cuatro años y debe inscribirse en el registro de convenios y acuerdos colectivos. Un plan redactado unilateralmente y sin inscribir no cumple.
+3. **Deber de actuación inmediata:** ante una comunicación de acoso, la empresa debe actuar sin demora, con medidas cautelares de protección. La pasividad genera responsabilidad propia de la empresa, distinta de la del acosador.
+4. **Inversión de la carga de la prueba:** en los litigios por discriminación o acoso, si la persona aporta indicios, corresponde a la empresa acreditar la justificación objetiva y razonable de su actuación. La documentación implantada y aplicada es la prueba principal de la empresa.
+5. **Consecuencias añadidas del incumplimiento:** más allá de la sanción, el incumplimiento afecta al acceso a la contratación pública y a subvenciones, y puede determinar la nulidad de decisiones empresariales.
+6. **Convenio colectivo:** debe comprobarse siempre, porque puede imponer un protocolo o un procedimiento propio, plazos más breves o mejoras que prevalecen.
 
 ---
 

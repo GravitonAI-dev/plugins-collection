@@ -1,10 +1,5 @@
 # HOJA DE LIQUIDACIÓN DETALLADA — {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado. Documento de trabajo interno que acompaña al recibo de finiquito. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 ## 1. Datos de partida
 
 | Dato | Valor | Origen |
@@ -130,11 +125,3 @@
 - Comprobación de nóminas de los {{MESES_NOMINAS_REVISADAS: número de meses de nóminas revisadas}} meses anteriores para determinar el salario regulador.
 - Comprobación de vacaciones disfrutadas en el calendario laboral.
 - Respaldo documental de cada deducción practicada.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT y de uso interno. Debe ser revisado por un abogado o graduado social colegiado.  
-> 2. Los importes son estimados a partir de los datos aportados: el importe definitivo depende de las bases realmente cotizadas y del salario acreditado en nómina.  
-> 3. El periodo de devengo de las pagas extraordinarias es materia del convenio colectivo y cambia el resultado por completo. No se presume.  
-> 4. Esta hoja acompaña al recibo de finiquito y lo sostiene: en una reclamación posterior es el documento que acredita cómo se calculó cada concepto.

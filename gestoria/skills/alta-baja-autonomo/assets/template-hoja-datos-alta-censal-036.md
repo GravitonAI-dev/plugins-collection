@@ -1,11 +1,5 @@
 # HOJA DE DATOS — ALTA CENSAL (MODELO 036) — {{NOMBRE_INTERESADO}}
 
-> **DRAFT — para revisión por un gestor o asesor antes de su presentación. No constituye asesoramiento fiscal.**
-> Normativa y modelo verificados en la AEAT: {{FECHA_VERIFICACION}}
-> Trámite 1 de 2 del alta de autónomo (este precede al alta en el RETA).
-
----
-
 ## ORGANISMO Y TRÁMITE
 
 | Campo | Valor |
@@ -61,12 +55,3 @@
 - [ ] Régimen de IVA y método de IRPF elegidos.
 - [ ] Datos del local o lugar de la actividad, si procede.
 - [ ] Presentación del modelo en la Sede Electrónica de la AEAT ANTES del inicio de la actividad.
-
----
-
-> **Advertencias:**
-> 1. Esta hoja de datos es un DRAFT. Debe revisarse por un gestor o asesor antes de presentar el modelo.
-> 2. Normativa y modelo verificados: {{FECHA_VERIFICACION}}.
-> 3. El alta censal se presenta ANTES del inicio de la actividad; la presentación fuera de plazo puede conllevar sanción.
-> 4. Elegir mal el epígrafe IAE o el régimen de IVA/IRPF afecta a las obligaciones posteriores: confirmar con el profesional.
-> 5. Tras el alta censal debe tramitarse el alta en el RETA (ver hoja de datos del alta en el RETA).

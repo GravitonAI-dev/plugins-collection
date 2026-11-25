@@ -1,11 +1,5 @@
 # CONVENIO DE LIQUIDACIÓN DE LA SOCIEDAD DE GANANCIALES DE {{NOMBRE_CONYUGE_A}} Y {{NOMBRE_CONYUGE_B}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMAS}}  
-> Fundamento: Arts. 1392 y 1396 a 1410 del Código Civil, y Art. 806 de la Ley 1/2000, de Enjuiciamiento Civil.
-
----
-
 ## COMPARECEN
 
 En {{LUGAR_CONVENIO}}, a {{FECHA_CONVENIO}}, de una parte:
@@ -106,15 +100,3 @@ Y en prueba de conformidad con cuanto antecede, las partes firman el presente co
 {{NOMBRE_CONYUGE_A}}
 
 {{NOMBRE_CONYUGE_B}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil y de la LEC verificada: {{FECHA_VERIFICACION_NORMAS}}.  
-> 3. Si el inventario comprende bienes inmuebles, el convenio debe elevarse a escritura pública notarial para poder inscribir las adjudicaciones en el Registro de la Propiedad.  
-> 4. La adjudicación de un bien hipotecado a uno de los cónyuges NO libera al otro frente a la entidad acreedora: esa liberación exige el consentimiento de la entidad mediante novación subjetiva del préstamo, que el convenio no puede imponerle (artículos 1367 y 1401 del Código Civil).  
-> 5. El exceso de adjudicación compensado en metálico puede tener consecuencias fiscales, cuyo tratamiento depende de la normativa estatal y autonómica aplicable y de si el exceso resulta inevitable por la indivisibilidad del bien. Consultar con un asesor fiscal antes de la firma.  
-> 6. Si el inventario comprende bienes inmuebles urbanos y se produce transmisión más allá de la adjudicación de la propia cuota, valorar la posible sujeción al impuesto sobre el incremento del valor de los terrenos de naturaleza urbana.  
-> 7. Los valores de los bienes son los atribuidos de común acuerdo por las partes y no responden a tasación pericial, salvo que se indique lo contrario en la relación correspondiente.  
-> 8. Los importes de reintegros y reembolsos se expresan actualizados al tiempo de la liquidación (artículo 1358 del Código Civil), no por su valor nominal histórico.

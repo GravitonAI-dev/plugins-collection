@@ -1,11 +1,5 @@
 # HOJA DE DATOS — ALTA EN EL RETA (SEGURIDAD SOCIAL) — {{NOMBRE_INTERESADO}}
 
-> **DRAFT — para revisión por un gestor o asesor antes de su presentación. No constituye asesoramiento laboral.**
-> Cuotas y tarifa plana verificadas en la Seguridad Social: {{FECHA_VERIFICACION}}
-> Trámite 2 de 2 del alta de autónomo (posterior o simultáneo al alta censal en la AEAT).
-
----
-
 ## ORGANISMO Y TRÁMITE
 
 | Campo | Valor |
@@ -50,12 +44,3 @@
 - [ ] Elección de la base de cotización dentro del tramo.
 - [ ] Marcar la bonificación de tarifa plana si procede.
 - [ ] Presentación del alta en Import@ss en plazo.
-
----
-
-> **Advertencias:**
-> 1. Esta hoja de datos es un DRAFT. Debe revisarse por un gestor o asesor antes de tramitar el alta.
-> 2. Cuotas y tarifa plana verificadas: {{FECHA_VERIFICACION}}.
-> 3. La cuota indicada es ORIENTATIVA (según rendimientos previstos) y se regulariza al año siguiente según los rendimientos reales comunicados por la AEAT.
-> 4. La tarifa plana exige no haber estado de alta en el RETA en los 2 años anteriores (3 si ya se disfruto la bonificación), no ser autónomo colaborador y no tener deudas con la Seguridad Social ni con la AEAT.
-> 5. El alta en el RETA surte efecto desde la fecha de inicio real de la actividad.

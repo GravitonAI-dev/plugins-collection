@@ -1,9 +1,5 @@
 # BUROFAX DE RECLAMACIÓN EXTRAJUDICIAL DE CANTIDADES — {{NOMBRE_REMITENTE: nombre y apellidos}} a {{RAZON_SOCIAL_DESTINATARIO: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y envío. No constituye asesoramiento jurídico definitivo.**
-
----
-
 **REMITENTE**  
 {{NOMBRE_REMITENTE: nombre y apellidos}}  
 DNI/NIE {{DNI_REMITENTE: DNI/NIE}}  
@@ -60,14 +56,3 @@ Atentamente,
 
 Fdo.: {{NOMBRE_REMITENTE: nombre y apellidos}}  
 DNI/NIE {{DNI_REMITENTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y envío.  
-> 2. **Enviar por burofax con certificación de texto y acuse de recibo.** Sin certificación del contenido, la reclamación no acredita qué se reclamó, y sin acuse no acredita cuándo. Un correo electrónico ordinario no cumple esta función.  
-> 3. La reclamación extrajudicial fehaciente **interrumpe la prescripción** anual de las acciones para exigir percepciones económicas: el plazo vuelve a contar desde cero desde la recepción.  
-> 4. **Desglosar siempre por conceptos y periodos, con su cálculo.** Una reclamación global es difícil de sostener y facilita la oposición.  
-> 5. Revisar la prescripción de cada concepto por separado antes de reclamar: los devengados hace más de un año, sin interrupción previa, están prescritos.  
-> 6. Si la finalidad es preparar una acción de extinción del contrato por impago o retrasos continuados del salario (artículo 50.1.b del Estatuto de los Trabajadores), conviene documentar la reiteración con reclamaciones sucesivas: consúltese con un profesional antes de decidir la estrategia.  
-> 7. Conservar el justificante del burofax con su certificación de texto: es el documento que acredita la interrupción de la prescripción.

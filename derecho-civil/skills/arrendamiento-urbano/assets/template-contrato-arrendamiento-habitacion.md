@@ -1,10 +1,5 @@
 # CONTRATO DE ARRENDAMIENTO DE HABITACIÓN — {{NOMBRE_ARRENDADOR}} / {{NOMBRE_ARRENDATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su firma. No constituye asesoramiento jurídico.**  
-> Régimen legal verificado en el BOE: Código Civil, arts. 1542 y ss. ({{FECHA_VERIFICACION_NORMATIVA}})
-
----
-
 En {{MUNICIPIO}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -116,11 +111,3 @@ Fecha: {{FECHA_FIRMA_ARRENDADOR}}
 Nombre: {{NOMBRE_ARRENDATARIO}}  
 Firma: ___________________________  
 Fecha: {{FECHA_FIRMA_ARRENDATARIO}}
-
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. El arrendamiento de habitación se rige por el Código Civil (arts. 1542 y ss.), no por la LAU, conforme al criterio mayoritario de las Audiencias Provinciales: el contrato es la principal protección de las partes, por lo que conviene regular en el todos los extremos relevantes.  
-> 3. Si el uso real de la habitación cubriera de modo permanente y exclusivo la necesidad de vivienda del arrendatario, podría discutirse la aplicación de la LAU.  
-> 4. Verificar en la normativa de la comunidad autónoma ({{COMUNIDAD_AUTONOMA}}) si la fianza pactada debe depositarse ante el organismo autonómico.

@@ -1,9 +1,5 @@
 # ESCRITO DE ALEGACIONES FRENTE A LA IMPUGNACIÓN DE LA MINUTA DE HONORARIOS
 
-> **DRAFT — para revisión por el profesional responsable antes de su firma y presentación. Debe adaptarse a la normativa deontológica del colegio de adscripción.**
-
----
-
 **AL JUZGADO {{ORGANO_JUDICIAL: denominación del órgano judicial}}**  
 **Autos:** {{CLASE_PROCEDIMIENTO: clase de procedimiento judicial}} n.º {{NUMERO_AUTOS: referencia alfanumérica}}  
 **Pieza de reclamación de honorarios del artículo 35 de la Ley de Enjuiciamiento Civil**
@@ -87,15 +83,3 @@ Abogado — Colegiado n.º {{NUMERO_COLEGIADO: número de colegiado}} del {{COLE
 2. {{DOCUMENTO_2: documento aportado}}
 3. {{DOCUMENTO_3: documento aportado}}
 4. {{DOCUMENTO_4: documento aportado}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su firma y presentación.  
-> 2. **Identificar primero la naturaleza de la impugnación:** si el cliente impugna por honorarios **indebidos** discute el título o la realidad de las actuaciones, y el trámite es el previsto por remisión al artículo 34; si impugna por **excesivos** discute solo la cuantía, y procede previamente su tasación con arreglo al régimen de la tasación de costas. La estrategia es distinta en cada caso y el escrito debe centrarse en lo que realmente se discute.  
-> 3. **Frente a la impugnación por indebidos**, el eje es acreditar el **título del encargo** y la **realidad de las actuaciones**. Las actuaciones procesales constan en los propios autos: es la prueba más sólida y debe invocarse expresamente.  
-> 4. **Frente a la impugnación por excesivos**, el eje es la **adecuación de la cuantía**: alcance del encargo, complejidad, cuantía del asunto, dedicación acreditada y, a los efectos legalmente admitidos —entre ellos precisamente este—, los criterios orientativos del colegio de adscripción. Verificar que el colegio los tiene publicados y en qué versión antes de invocarlos.  
-> 5. **Secreto profesional:** el escrito se incorpora a las actuaciones y es accesible a las partes. Extremar el cuidado para no revelar contenidos amparados por el secreto, incluso cuando ayudarían a la posición del despacho. Si la defensa exigiera revelar información amparada, consultar al colegio de adscripción antes de hacerlo.  
-> 6. Verificar el **plazo de traslado** conferido y presentar dentro de él: el plazo es breve.  
-> 7. **El decreto que se dicte no es susceptible de recurso, pero no prejuzga la sentencia** que pudiera recaer en un juicio ordinario posterior, ni para el despacho ni para el cliente.  
-> 8. Si el cliente es persona física consumidora y su impugnación invoca la falta de transparencia o la abusividad de la cláusula de honorarios, verificar el estado actual de la cuestión antes de contestar: puede exigir una respuesta distinta de la puramente cuantitativa.

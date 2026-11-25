@@ -1,10 +1,5 @@
 # DEMANDA DE RECLAMACIÓN DE CANTIDAD — {{NOMBRE_DEMANDANTE: nombre y apellidos}} contra {{RAZON_SOCIAL_DEMANDADA: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Prescripción: 1 año por cada concepto desde su devengo — concepto más antiguo reclamado: {{CONCEPTO_MAS_ANTIGUO: concepto reclamado más antiguo}}, con fecha límite {{FECHA_LIMITE_PRESCRIPCION: fecha (DD/MM/AAAA)}}
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**
 
 {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}, {{CONDICION_REPRESENTANTE_PROCESAL: condición: abogado, procurador o graduado social}}, con número de colegiado {{NUMERO_COLEGIADO: número de colegiado}} y domicilio a efectos de notificaciones en {{DOMICILIO_NOTIFICACIONES: domicilio completo}}, en nombre y representación de **{{NOMBRE_DEMANDANTE: nombre y apellidos}}**, mayor de edad, con DNI/NIE {{DNI_DEMANDANTE: DNI/NIE}} y domicilio en {{DOMICILIO_DEMANDANTE: domicilio completo}}, según acredito mediante {{TITULO_REPRESENTACION: título que acredita la representación}}, ante el Juzgado comparezco y como mejor proceda en Derecho
@@ -104,15 +99,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}
 **ÚLTIMO OTROSÍ DIGO:** que esta parte designa como domicilio a efectos de notificaciones el indicado en el encabezamiento.
 
 **SUPLICO AL JUZGADO** que así lo acuerde.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **Prescripción anual por cada concepto** desde su devengo (artículo 59.1 y 59.2 del Estatuto de los Trabajadores). Revisar el desglose y excluir lo prescrito: reclamar conceptos prescritos debilita el conjunto y expone a la excepción.  
-> 3. La reclamación extrajudicial fehaciente previa y la papeleta de conciliación **interrumpen** la prescripción, reiniciando el cómputo anual. Consignar sus fechas y acompañar su acreditación.  
-> 4. **El desglose por conceptos, periodos y cálculo es esencial:** una cantidad global sin detalle es difícil de sostener y facilita la oposición.  
-> 5. **El registro de jornada es la prueba decisiva** en las reclamaciones de horas extraordinarias: su requerimiento a la demandada debe figurar siempre en los otrosíes, porque su ausencia o su irregularidad perjudica a la empresa.  
-> 6. Verificar si la cuantía litigiosa permite el recurso de suplicación conforme al régimen vigente del artículo 191 de la Ley 36/2011 antes de informar al cliente sobre las posibilidades de recurso.  
-> 7. Si hay indicios de insolvencia o concurso de la demandada, valorar la llamada al Fondo de Garantía Salarial y las especialidades del proceso concursal.  
-> 8. Acompañar tantas copias como partes demandadas y conservar el justificante de presentación.

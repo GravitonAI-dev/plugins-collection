@@ -46,15 +46,16 @@ inputs:
   - descripcion_actividad: hechos verificables (fechas, horarios, mediciones, denuncias) y medios de acreditación
   - requerimiento_previo: el presidente ha requerido ya fehacientemente la cesación (no / sí, sin acreditación / sí, acreditado)
 outputs:
-  - certificacion_deuda: certificación del acuerdo de liquidación de deuda en markdown, DRAFT
-  - peticion_monitorio_lph: petición inicial del monitorio especial de cuotas en markdown, DRAFT
-  - demanda_impugnacion: demanda de juicio ordinario de impugnación de acuerdos en markdown, DRAFT
-  - requerimiento_cesacion: requerimiento del presidente al infractor en markdown, DRAFT
+  - certificacion_deuda: certificación del acuerdo de liquidación de deuda en markdown
+  - peticion_monitorio_lph: petición inicial del monitorio especial de cuotas en markdown
+  - demanda_impugnacion: demanda de juicio ordinario de impugnación de acuerdos en markdown
+  - requerimiento_cesacion: requerimiento del presidente al infractor en markdown
 references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/lph-reclamacion-y-acuerdos.md
   - references/masc-y-requisitos-previos-lph.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-certificacion-deuda-comunidad.md
   - assets/template-demanda-impugnacion-acuerdos.md
@@ -63,8 +64,6 @@ assets:
 ---
 
 # Propiedad Horizontal
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -299,7 +298,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

@@ -1,10 +1,5 @@
 # SOLICITUD DE CAMBIO DE TITULARIDAD DE VEHÍCULO — {{MATRICULA}}
 
-> **DRAFT — para revisión por un gestor o profesional antes de su presentación. No constituye asesoramiento jurídico ni fiscal.**
-> Normativa y tasas verificadas: {{FECHA_VERIFICACION}} (RGV, RD 2822/1998; tasas Sede DGT).
-
----
-
 ## A LA JEFATURA PROVINCIAL DE TRÁFICO DE {{PROVINCIA_COMPRADOR}}
 
 ## 1. Hoja de datos para la solicitud
@@ -86,12 +81,3 @@ Firma del interesado / representante:
 
 ___________________________
 {{NOMBRE_COMPRADOR}}
-
----
-
-> **Advertencias:**
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un profesional antes de su presentación.
-> 2. Normativa y tasas verificadas: {{FECHA_VERIFICACION}}.
-> 3. El vehículo debe tener la ITV en vigor (cuando le sea exigible) y el IVTM del ejercicio pagado.
-> 4. Sin la autoliquidación del ITP (o su exención) la DGT no completa la transferencia.
-> 5. El importe del ITP indicado es una estimación; el definitivo se fija en la autoliquidación ante la Hacienda autonómica.

@@ -71,9 +71,9 @@ inputs:
   - prueba: documentos, fotografías, testigos o informes que se aportan
   - datos_conductor: identidad, NIF, domicilio y número de permiso del conductor responsable
 outputs:
-  - escrito_identificacion_conductor: escrito de identificación del conductor responsable, DRAFT
-  - escrito_alegaciones: escrito de alegaciones en el procedimiento sancionador, DRAFT
-  - recurso_reposicion: recurso de reposición contra la resolución sancionadora, DRAFT
+  - escrito_identificacion_conductor: escrito de identificación del conductor responsable
+  - escrito_alegaciones: escrito de alegaciones en el procedimiento sancionador
+  - recurso_reposicion: recurso de reposición contra la resolución sancionadora
   - checklist_plazos: cómputo de plazos de alegaciones, recurso, prescripción y caducidad
 references:
   - references/procedimiento-sancionador-trafico.md
@@ -86,8 +86,6 @@ assets:
 ---
 
 # Defensa frente a una Sanción de Tráfico (Identificación, Alegaciones y Reposición)
-
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
 
 ---
 
@@ -247,7 +245,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

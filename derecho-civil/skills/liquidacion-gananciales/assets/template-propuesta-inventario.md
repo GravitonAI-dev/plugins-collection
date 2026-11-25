@@ -1,11 +1,5 @@
 # PROPUESTA DE INVENTARIO DE LA SOCIEDAD DE GANANCIALES DE {{NOMBRE_CONYUGE_SOLICITANTE}} Y {{NOMBRE_CONYUGE_CONTRARIO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMAS}}  
-> Fundamento: Art. 808.2 de la Ley 1/2000, de Enjuiciamiento Civil, y Arts. 1397 y 1398 del Código Civil.
-
----
-
 ## I. IDENTIFICACIÓN DE LA SOCIEDAD
 
 **Cónyuges:**  
@@ -80,13 +74,3 @@ Se acompañan los siguientes documentos justificativos de las partidas incluidas
 Y para que conste, se formula la presente propuesta de inventario en {{LUGAR_PROPUESTA}}, a {{FECHA_PROPUESTA}}.
 
 {{FIRMA_PROPUESTA}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su presentación.  
-> 2. Versión del Código Civil y de la LEC verificada: {{FECHA_VERIFICACION_NORMAS}}.  
-> 3. Cada partida debe ir acompañada de su documento justificativo (artículo 808.2 de la Ley de Enjuiciamiento Civil). Una partida sin justificación documental es una posición débil ante la comparecencia de formación de inventario.  
-> 4. La incomparecencia injustificada de un cónyuge a la comparecencia del artículo 809 de la Ley de Enjuiciamiento Civil le tiene por conforme con la propuesta de inventario del cónyuge que si comparezca.  
-> 5. Los importes de reintegros y reembolsos deben expresarse actualizados al tiempo de la liquidación (artículo 1358 del Código Civil), no por su valor nominal histórico.  
-> 6. Los valores de los bienes son los aportados por la parte y no han sido objeto de tasación pericial, salvo que se indique lo contrario en la relación correspondiente.

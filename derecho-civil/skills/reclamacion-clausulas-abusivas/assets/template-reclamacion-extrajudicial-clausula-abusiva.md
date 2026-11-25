@@ -1,11 +1,5 @@
 # RECLAMACIÓN EXTRAJUDICIAL — Nulidad de cláusula abusiva y restitución de cantidades
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión del TRLGDCU/LCGC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Jurisprudencia del tipo de cláusula verificada el: {{FECHA_VERIFICACION_JURISPRUDENCIA}}
-
----
-
 ## DESTINATARIO
 
 A la atención del Servicio de Atención al Cliente de {{NOMBRE_PREDISPONENTE}}  
@@ -52,11 +46,3 @@ Se advierte que, de no atenderse esta reclamación en dicho plazo, el reclamante
 ---
 
 Fdo.: {{NOMBRE_RECLAMANTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su envío.  
-> 2. Versión del TRLGDCU/LCGC verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. La jurisprudencia en esta materia es cambiante; los criterios citados se verificaron el {{FECHA_VERIFICACION_JURISPRUDENCIA}} y deben confirmarse. Los claims marcados {{VERIFICAR}} no han sido confirmados.  
-> 4. Conservar el justificante de envío y acuse de recibo (recomendable burofax con certificación de contenido) como acreditación de la reclamación previa.

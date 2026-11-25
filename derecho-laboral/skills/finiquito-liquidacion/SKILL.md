@@ -51,13 +51,14 @@ inputs:
   - conceptos_adicionales: horas extraordinarias, comisiones, incentivos, anticipos, preaviso incumplido, bienes a devolver
   - indemnizacion_pactada: importe y concepto, solo en el acuerdo de extinción
 outputs:
-  - recibo_finiquito: recibo con la liquidación completa en markdown, DRAFT, con espacio de firma y salvedad
-  - hoja_liquidacion: desglose detallado por conceptos en markdown, DRAFT, con las fórmulas aplicadas
+  - recibo_finiquito: recibo con la liquidación completa en markdown, con espacio de firma y salvedad
+  - hoja_liquidacion: desglose detallado por conceptos en markdown, con las fórmulas aplicadas
 references:
   - references/fuentes-plantillas-validadas.md
   - references/conceptos-de-la-liquidacion-y-calculo.md
   - references/valor-liberatorio-del-finiquito.md
   - references/extincion-por-voluntad-del-trabajador.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-acuerdo-extincion-mutuo-acuerdo.md
   - assets/template-carta-baja-voluntaria.md
@@ -66,8 +67,6 @@ assets:
 ---
 
 # Generar el Finiquito y la Liquidación
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -219,11 +218,12 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de la firma y entrega.
 - **A la empresa:** el finiquito debe acompañarse de la propuesta de liquidación con el desglose de los conceptos (artículo 49.2), debe entregarse el certificado de empresa y debe tramitarse la baja en la Seguridad Social en plazo, teniendo en cuenta los días de vacaciones no disfrutadas que se liquidan.
 - **A la persona trabajadora:** no firmar sin comprobar el desglose; si discrepa o no ha podido comprobarlo, firmar añadiendo de puño y letra **"no conforme"** o "recibí la cantidad, no conforme con la liquidación", y conservar copia. La firma del finiquito no impide impugnar el despido dentro de los veinte días hábiles.
 - **Prescripción:** las cantidades adeudadas prescriben al año desde el día en que la acción pudiera ejercitarse (artículo 59.2), y el impago genera el interés por mora del artículo 29.3.
 - **Prestación por desempleo:** recuerda si la causa extintiva genera o no situación legal de desempleo, y el plazo para solicitar la prestación.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -238,4 +238,4 @@ Anuncios fijos:
 7. **Pagas prorrateadas:** si las pagas extraordinarias se abonan prorrateadas mes a mes, no procede su liquidación adicional. Comprobarlo siempre en la nómina antes de calcular, y hacerlo constar en el documento.
 8. **Mutuo acuerdo y baja voluntaria:** advertir siempre de que no generan derecho a prestación por desempleo ni a indemnización, salvo la pactada expresamente.
 9. **Fiscalidad:** verificar con `web_search` el límite vigente de exención de la indemnización por despido en el impuesto sobre la renta antes de informar de él. No consignar importes de memoria.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

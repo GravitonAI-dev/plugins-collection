@@ -67,9 +67,9 @@ inputs:
   - fundamento_cautelar: apariencia de buen derecho, peligro por la mora y proporcionalidad
   - caucion_ofrecida: tipo e importe de la caución que se ofrece
 outputs:
-  - recurso_apelacion: recurso de apelación contra sentencia civil, DRAFT
-  - oposicion_recurso_apelacion: escrito de oposición y, en su caso, de impugnación, DRAFT
-  - solicitud_medidas_cautelares: solicitud de medidas cautelares con ofrecimiento de caución, DRAFT
+  - recurso_apelacion: recurso de apelación contra sentencia civil
+  - oposicion_recurso_apelacion: escrito de oposición y, en su caso, de impugnación
+  - solicitud_medidas_cautelares: solicitud de medidas cautelares con ofrecimiento de caución
   - checklist_plazos_y_deposito: cómputo de plazos, depósito para recurrir y efectos de la ejecución provisional
 references:
   - references/lec-apelacion-motivos-y-plazos.md
@@ -82,8 +82,6 @@ assets:
 ---
 
 # Apelación Civil y Medidas Cautelares
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -249,7 +247,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

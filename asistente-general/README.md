@@ -1,6 +1,6 @@
 # Asistente General
 
-Plugin de GravitonAI que actúa como **asistente legal de primera línea** para personas que no son juristas: atiende cualquier consulta, explica en lenguaje llano, orienta sobre la vía adecuada y redacta en conversación los documentos que no tienen una skill vertical propia. Es además el **fallback universal** para orquestadores como LangGraph, Claude Code o arquitecturas multiagente.
+Plugin de GravitonAI que actúa como **asistente legal de primera línea** para profesionales del Derecho: atiende cualquier consulta, explica en lenguaje llano, orienta sobre la vía adecuada y redacta en conversación los documentos que no tienen una skill vertical propia. Es además el **fallback universal** para orquestadores como LangGraph, Claude Code o arquitecturas multiagente.
 
 La skill `consulta-general` funciona en **modo conversacional** (`interaction: conversational` en su frontmatter): sin fases, sin plantillas rígidas y con formularios solo para decisiones determinantes. El orquestador le inyecta el `CLAUDE.conversational.md` de la raíz de la colección en lugar del `CLAUDE.md` global procedimental.
 
@@ -18,7 +18,6 @@ La skill `consulta-general` funciona en **modo conversacional** (`interaction: c
 
 ## Qué NO hace
 
-- No sustituye el asesoramiento ni la representación legal por un abogado o graduado social colegiado.
 - No redacta contratos hiper-especializados ni demandas tipificadas cuando existe una skill vertical propia (ej. `arrendamiento-urbano`, `monitorio`, etc.).
 - No fuerza la creación de documentos ni cuestionarios para dudas directas, ni interroga con formularios extensos: pregunta lo imprescindible en prosa y reserva los formularios para decisiones cerradas.
 - No construye aplicaciones web con servidor, base de datos o conexión a servicios externos: los artefactos son un único archivo estático sin dependencias.
@@ -37,7 +36,7 @@ Asistente legal conversacional. Atiende en el mismo hilo la consulta y, si hace 
 - **Invocación:** `/asistente-general:consulta-general`
 - **Modo:** `interaction: conversational` (recibe `CLAUDE.conversational.md` en lugar del `CLAUDE.md` global).
 - **Inputs principales:** la situación contada por el usuario, el tipo de documento si lo pide, los hechos esenciales, las partes (buscadas primero en clientes) y la documentación aportada.
-- **Outputs:** respuesta en chat o borrador completo en markdown (`DRAFT`) en el espacio de trabajo.
+- **Outputs:** respuesta en chat o documento completo en markdown en el espacio de trabajo.
 - **Referencias:** `guia-estilos-redaccion.md` (fichas por tipo de documento), `metodologia-analisis-juridico.md` (método y plazos), `fuentes-normativas-generales.md`, `matriz-derivacion-especialidades.md`.
 
 ### `reportes`

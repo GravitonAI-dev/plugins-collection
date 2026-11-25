@@ -43,22 +43,21 @@ inputs:
   - datos_apoyo: medios económicos, seguro médico, tiempo de permanencia, familiar reagrupante, contrato u oferta de trabajo
   - representante: si actúa un representante (gestor, abogado, familiar) y sus datos
 outputs:
-  - hoja_datos_ex: hoja de datos para el formulario EX, checklist de documentos, organismo y tasa, en markdown, DRAFT
-  - escrito_solicitud: escrito formal de solicitud y alegaciones de residencia en markdown, DRAFT
+  - hoja_datos_ex: hoja de datos para el formulario EX, checklist de documentos, organismo y tasa, en markdown
+  - escrito_solicitud: escrito formal de solicitud y alegaciones de residencia en markdown
 references:
   - references/loex-y-reglamento.md
   - references/formularios-ex-y-tasas.md
   - references/documentacion-por-tramite.md
   - references/fuentes-y-plazos.md
   - references/estilo-redaccion-escritos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-hoja-datos-solicitud-ex.md
   - assets/template-escrito-solicitud-residencia.md
 ---
 
 # Preparar Solicitud de NIE o Autorización de Residencia (Extranjería)
-
-> DRAFT — para revisión por un gestor administrativo o abogado especialista en extranjería antes de su presentación oficial. No constituye dictamen vinculante ni garantiza la concesión de la autorización, cuya resolución es potestad reglada y discrecional de la Administración.
 
 ---
 
@@ -205,12 +204,13 @@ Seleccione una opción si desea realizar ajustes adicionales:
 
 ### Advertencias Preceptivas al Finalizar:
 Al concluir, emite siempre las siguientes advertencias:
-1. **Carácter DRAFT:** Los documentos son borradores técnicos preparatorios que deben ser revisados por un abogado de extranjería o gestor administrativo colegiado antes de su presentación oficial.
-2. **Potestad Discrecional de la Administración:** La concesión de autorizaciones de residencia es una potestad reglada pero sometida a valoración de la Oficina de Extranjería. El cumplimiento formal no garantiza automáticamente la resolución favorable.
-3. **Caducidad de Documentos Extranjeros:** Los certificados de antecedentes penales y actas del estado civil emitidos en el extranjero caducan habitualmente a los 3 o 6 meses de su expedición; deben presentarse debidamente apostillados (Convenio de La Haya) o legalizados por vía diplomática, y traducidos al castellano por traductor jurado oficial.
-4. **Vía de Presentación:**
+1. **Potestad Discrecional de la Administración:** La concesión de autorizaciones de residencia es una potestad reglada pero sometida a valoración de la Oficina de Extranjería. El cumplimiento formal no garantiza automáticamente la resolución favorable.
+2. **Caducidad de Documentos Extranjeros:** Los certificados de antecedentes penales y actas del estado civil emitidos en el extranjero caducan habitualmente a los 3 o 6 meses de su expedición; deben presentarse debidamente apostillados (Convenio de La Haya) o legalizados por vía diplomática, y traducidos al castellano por traductor jurado oficial.
+3. **Vía de Presentación:**
    - Presentación telemática oficial: A través de la plataforma MERCURIO de la Administración Pública (requiere certificado digital del interesado o de profesional habilitado).
    - Presentación presencial: Requiere cita previa en la Oficina de Extranjería correspondiente.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 

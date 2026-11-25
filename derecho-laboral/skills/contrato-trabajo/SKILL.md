@@ -55,14 +55,15 @@ inputs:
   - condiciones_temporales: fecha de inicio, duración, periodo de prueba, jornada anual y vacaciones
   - pactos_opcionales: confidencialidad, no concurrencia, permanencia, exclusividad, uso de medios
 outputs:
-  - contrato_trabajo: contrato completo en markdown, DRAFT, con las cláusulas del régimen legal y convencional aplicable
-  - acuerdo_trabajo_distancia: anexo de trabajo a distancia en markdown, DRAFT, cuando proceda
+  - contrato_trabajo: contrato completo en markdown, con las cláusulas del régimen legal y convencional aplicable
+  - acuerdo_trabajo_distancia: anexo de trabajo a distancia en markdown, cuando proceda
 references:
   - references/fuentes-plantillas-validadas.md
   - references/modalidades-contractuales-art15-y-16.md
   - references/contenido-minimo-y-pactos.md
   - references/trabajo-a-distancia-ley10-2021.md
   - references/formalizacion-registro-y-comunicacion.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-acuerdo-trabajo-a-distancia.md
   - assets/template-contrato-fijo-discontinuo.md
@@ -73,8 +74,6 @@ assets:
 ---
 
 # Generar el Contrato de Trabajo
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y formalización. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -239,7 +238,6 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de la firma.
 - **Alta previa en la Seguridad Social:** el alta debe solicitarse **con anterioridad al inicio de la prestación de servicios**. Recuérdalo siempre.
 - **Comunicación al servicio público de empleo:** el contenido del contrato debe comunicarse en el plazo de los diez días hábiles siguientes a su concertación.
 - **Copia básica a la representación legal de los trabajadores** en el plazo de diez días, cuando exista representación.
@@ -247,6 +245,8 @@ Anuncios fijos:
 - **Registro de jornada:** obligación diaria desde el primer día, conservando los registros durante cuatro años.
 - **Prevención de riesgos laborales:** evaluación del puesto, formación e información al trabajador y, en su caso, reconocimiento médico previo, antes del inicio efectivo.
 - **Protección de datos:** información al trabajador sobre el tratamiento de sus datos personales.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -262,4 +262,4 @@ Anuncios fijos:
 8. **Pactos con requisitos propios:** no concurrencia postcontractual sin compensación económica adecuada, permanencia sin especialización a cargo del empresario, o plena dedicación sin compensación expresa, son **nulos**. Advertirlo y no redactarlos sin sus requisitos.
 9. **Trabajo a distancia:** voluntario y reversible, con acuerdo escrito. No puede imponerse unilateralmente ni por la vía del artículo 41, y su negativa no es causa de despido ni de modificación de condiciones.
 10. **Cero invención:** no inventar convenios, artículos, tablas salariales, importes de salario mínimo ni datos de las partes. Los datos no aportados permanecen como marcador con su nombre propio de plantilla.
-11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

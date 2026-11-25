@@ -56,13 +56,14 @@ inputs:
   - plazo_escritura: fecha límite de otorgamiento, notario y quién lo designa
   - datos_incumplimiento: obligación incumplida, fecha de vencimiento, importe pendiente, requerimientos previos
 outputs:
-  - contrato_arras: contrato de arras o señal sobre bien inmueble en markdown, DRAFT
-  - contrato_compraventa_vivienda: contrato privado de compraventa de vivienda en markdown, DRAFT
-  - requerimiento_cumplimiento: requerimiento extrajudicial de cumplimiento en markdown, DRAFT
+  - contrato_arras: contrato de arras o señal sobre bien inmueble en markdown
+  - contrato_compraventa_vivienda: contrato privado de compraventa de vivienda en markdown
+  - requerimiento_cumplimiento: requerimiento extrajudicial de cumplimiento en markdown
 references:
   - references/arras-cargas-fiscalidad-y-retracto.md
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-contrato-arras.md
   - assets/template-contrato-compraventa-vivienda.md
@@ -70,8 +71,6 @@ assets:
 ---
 
 # Compraventa de Vivienda: Arras, Contrato Privado y Requerimiento
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -286,7 +285,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

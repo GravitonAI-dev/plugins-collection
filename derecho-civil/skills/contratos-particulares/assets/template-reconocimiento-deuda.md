@@ -1,10 +1,5 @@
 # RECONOCIMIENTO DE DEUDA Y COMPROMISO DE PAGO — {{NOMBRE_ACREEDOR}} / {{NOMBRE_DEUDOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}
-
----
-
 En {{MUNICIPIO_FIRMA}}, a {{FECHA_DOCUMENTO}}
 
 ## REUNIDOS
@@ -90,10 +85,3 @@ Firma: ___________________________
 
 Nombre: {{NOMBRE_DEUDOR}}  
 Firma: ___________________________
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Este reconocimiento no crea la deuda: la documenta. Conserve los justificantes del origen de la deuda (facturas, transferencias, comunicaciones), porque siguen siendo la prueba de la obligación originaria.  
-> 4. La firma de este documento interrumpe la prescripción (artículo 1.973 del Código Civil): el plazo vuelve a contarse desde cero a partir de hoy.

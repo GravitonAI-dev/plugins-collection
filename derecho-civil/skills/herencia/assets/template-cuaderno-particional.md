@@ -1,10 +1,5 @@
 # CUADERNO PARTICIONAL DE LA HERENCIA DE {{NOMBRE_CAUSANTE}}
 
-> **DRAFT — para revisión por un abogado y elevación a escritura pública notarial antes de su firma. No constituye asesoramiento jurídico ni fiscal.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_CC}}
-
----
-
 ## COMPARECEN
 
 En {{LUGAR}}, a {{FECHA_PARTICION}}, los herederos que a continuación se relacionan, con capacidad legal para otorgar el presente documento de aceptación y partición de la herencia causada por el fallecimiento de {{NOMBRE_CAUSANTE}}:
@@ -60,13 +55,3 @@ Y para que conste, firman los comparecientes en el lugar y fecha indicados.
 Firmas de los herederos:
 
 {{FIRMAS_HEREDEROS}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado y, si la herencia incluye inmuebles, elevado a escritura pública notarial para su inscripción en el Registro de la Propiedad.  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_CC}}.  
-> 3. Impuesto de Sucesiones y Donaciones: tributo AUTONÓMICO. Plazo general de autoliquidación de 6 meses desde el fallecimiento (prorrogable). Verificar las bonificaciones de la comunidad autónoma {{COMUNIDAD_AUTONOMA}} antes de liquidar.  
-> 4. Plusvalía municipal (IIVTNU): si hay inmuebles urbanos, liquidar en el ayuntamiento correspondiente, también en 6 meses.  
-> 5. La legítima de los herederos forzosos (Arts. 806-808 CC) es intangible: cualquier adjudicación que la perjudique es impugnable.  
-> 6. La partición requiere el acuerdo de todos los herederos; a falta de acuerdo, procede la partición judicial o el nombramiento de contador-partidor.

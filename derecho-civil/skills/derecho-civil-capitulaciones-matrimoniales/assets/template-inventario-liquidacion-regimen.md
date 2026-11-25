@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # INVENTARIO Y PROPUESTA DE LIQUIDACIÓN DEL RÉGIMEN ECONÓMICO MATRIMONIAL
 
 Documento preparatorio para incorporar a las capitulaciones matrimoniales que sustituyen el régimen vigente.

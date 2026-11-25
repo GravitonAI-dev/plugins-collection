@@ -1,11 +1,5 @@
 # CARTA DE DESPIDO DISCIPLINARIO — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Estatuto de los Trabajadores verificada en el BOE: {{FECHA_VERIFICACION_ET: fecha (DD/MM/AAAA)}}  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -69,13 +63,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. Dispone el trabajador de **20 días hábiles** desde la fecha de efectos para impugnar la decisión, mediante papeleta de conciliación ante el servicio administrativo competente y posterior demanda ante el Juzgado de lo Social (artículo 59.3 del Estatuto de los Trabajadores y artículo 103 de la Ley 36/2011). Sábados, domingos y festivos no computan.  
-> 3. En el proceso no podrán alegarse causas de despido distintas de las consignadas en esta carta (artículo 105.2 de la Ley 36/2011). Toda imputación genérica o no fechada determina la improcedencia.  
-> 4. Verificar antes de la entrega la prescripción de faltas del artículo 60.2 del Estatuto de los Trabajadores: 60 días desde que la empresa tuvo conocimiento del hecho y, en todo caso, 6 meses desde su comisión, en las faltas muy graves.  
-> 5. Si el trabajador es representante legal o sindical de los trabajadores, es preceptivo el expediente contradictorio previo del artículo 55.1 del Estatuto de los Trabajadores; su omisión determina la improcedencia.  
-> 6. Conservar el acuse de recibo firmado o, en caso de negativa, la acreditación de la entrega ante dos testigos, así como todos los medios de prueba de los hechos imputados.

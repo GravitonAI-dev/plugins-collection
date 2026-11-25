@@ -49,11 +49,11 @@ inputs:
   - masc_intentado: si se ha intentado un medio adecuado de solución de controversias (sí / no)
   - hechos_controvertidos: solo para audiencia previa, prueba y conclusiones; hechos discutidos por el demandado
 outputs:
-  - checklist_admisibilidad: comprobación de ámbito, cuantía, competencia, postulación y MASC, en markdown, DRAFT
-  - demanda_juicio_ordinario: demanda del Art. 399 LEC en markdown, DRAFT
-  - guion_audiencia_previa: guion / escrito de preparación de la audiencia previa en markdown, DRAFT
-  - proposicion_prueba: proposición de prueba ordenada por medios en markdown, DRAFT
-  - escrito_conclusiones: minuta de conclusiones (Art. 433) en markdown, DRAFT
+  - checklist_admisibilidad: comprobación de ámbito, cuantía, competencia, postulación y MASC, en markdown
+  - demanda_juicio_ordinario: demanda del Art. 399 LEC en markdown
+  - guion_audiencia_previa: guion / escrito de preparación de la audiencia previa en markdown
+  - proposicion_prueba: proposición de prueba ordenada por medios en markdown
+  - escrito_conclusiones: minuta de conclusiones (Art. 433) en markdown
 references:
   - references/admisibilidad-competencia-postulacion-masc.md
   - references/estilo-redaccion-escritos.md
@@ -62,6 +62,7 @@ references:
   - references/lec-audiencia-previa.md
   - references/lec-demanda-y-documentos.md
   - references/lec-prueba-y-conclusiones.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-checklist-admisibilidad.md
   - assets/template-demanda-juicio-ordinario.md
@@ -71,8 +72,6 @@ assets:
 ---
 
 # Preparar un Juicio Ordinario Civil (ciclo completo)
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -262,7 +261,10 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

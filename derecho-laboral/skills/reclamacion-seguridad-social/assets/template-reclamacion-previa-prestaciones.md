@@ -1,11 +1,5 @@
 # RECLAMACIÓN ADMINISTRATIVA PREVIA EN MATERIA DE PRESTACIONES DE SEGURIDAD SOCIAL
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Plazo: 30 días desde la notificación de la resolución, producida el {{FECHA_NOTIFICACION: fecha (DD/MM/AAAA)}} — fecha límite calculada: {{FECHA_LIMITE_RECLAMACION: fecha (DD/MM/AAAA)}}  
-> Requisito **inexcusable** para poder formular demanda ante el Juzgado de lo Social (artículo 71 de la Ley 36/2011)
-
----
-
 **A LA {{ORGANO_DESTINATARIO: denominación del órgano destinatario}}**  
 {{DIRECCION_PROVINCIAL: dirección provincial de la entidad gestora}}
 
@@ -101,15 +95,3 @@ DNI/NIE {{DNI_INTERESADO: DNI/NIE}}
 ## DOCUMENTACIÓN QUE SE ACOMPAÑA
 
 {{RELACION_DOCUMENTACION_APORTADA: lista, un elemento por línea}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **Plazo de treinta días desde la notificación** de la resolución (artículo 71.2 de la Ley 36/2011). El plazo se cuenta desde la notificación, no desde la fecha de la resolución. Verificar el plazo vigente antes de presentar.  
-> 3. **La reclamación previa es requisito inexcusable para demandar.** Sin ella la demanda no se admite. En esta materia **no procede papeleta de conciliación**, y presentarla no suspende ningún plazo.  
-> 4. **Silencio administrativo:** si la entidad no resuelve en el plazo legalmente previsto, la reclamación se entiende denegada, y desde ese momento se abre el plazo de treinta días para presentar demanda. **Anotar la fecha en que se produce el silencio:** esperar una respuesta que no llega es la causa más frecuente de pérdida del plazo judicial.  
-> 5. **Lo que decide el grado son las limitaciones funcionales, no los diagnósticos.** Un escrito que enumera diagnósticos sin describir limitaciones y sin ponerlas en relación con las tareas reales del puesto pierde su mejor argumento.  
-> 6. Obtener antes de presentar los informes de especialista que falten, con pruebas objetivas y descripción de limitaciones. Un informe que solo consigna diagnósticos tiene escaso valor probatorio.  
-> 7. Presentar por registro con **justificante fechado** o por la sede electrónica de la entidad, conservando el acuse: es la prueba del cumplimiento del plazo.  
-> 8. Solicitar siempre la aportación del expediente administrativo completo con el historial clínico y los dictámenes: es la fuente esencial de la impugnación posterior.

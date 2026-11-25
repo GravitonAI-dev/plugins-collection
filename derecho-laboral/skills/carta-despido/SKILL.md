@@ -55,13 +55,14 @@ inputs:
   - fecha_efectos: fecha en que la extinción produce efectos
   - indemnizacion: importe calculado y forma de puesta a disposición (solo objetivo y fin de contrato temporal)
 outputs:
-  - carta_extincion: comunicación escrita completa en markdown, DRAFT, con acuse de recibo y reserva de acciones
+  - carta_extincion: comunicación escrita completa en markdown, con acuse de recibo y reserva de acciones
 references:
   - references/fuentes-plantillas-validadas.md
   - references/et-despido-disciplinario-arts54-55.md
   - references/et-despido-objetivo-arts52-53.md
   - references/calculo-indemnizacion-y-salario-regulador.md
   - references/plazos-caducidad-y-calificacion.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-carta-despido-disciplinario.md
   - assets/template-carta-despido-objetivo.md
@@ -70,8 +71,6 @@ assets:
 ---
 
 # Generar la Comunicación de Extinción del Contrato de Trabajo
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -237,10 +236,11 @@ Una vez completadas todas las secciones, presenta el menú:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** el documento es un borrador profesional que debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.
 - **Plazo de impugnación:** el trabajador dispone de 20 días hábiles desde la fecha de efectos para presentar papeleta de conciliación; recuerda la fecha límite calculada.
 - **Obligaciones anexas a la extinción:** entrega del finiquito, certificado de empresa, baja en la Seguridad Social en plazo, y liquidación de la indemnización puesta a disposición.
 - **Conservación de la prueba:** conserva el acuse de recibo firmado o el justificante del burofax y todos los medios de acreditación de los hechos imputados, que serán la única base admisible de la defensa en juicio.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -256,4 +256,4 @@ Una vez completadas todas las secciones, presenta el menú:
 8. **Periodo de prueba:** no consignar causa ni imputación alguna en la carta de no superación. Verificar que el pacto conste por escrito y no haya expirado.
 9. **Cero invención:** no inventar hechos, fechas, advertencias previas, partes de incidencia, artículos de convenio ni jurisprudencia. Todos los datos no aportados permanecen como marcador con su nombre propio de plantilla (`{{FECHA_HECHO_1: fecha (DD/MM/AAAA)}}`), nunca sustituidos por un literal genérico repetido que rompería la precisión del `edit_file`.
 10. **Cita de jurisprudencia:** no citar sentencias ni doctrina jurisprudencial que no se haya verificado en esta misma sesión mediante `web_search` en una fuente oficial. Si no se puede verificar, no citarla.
-11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

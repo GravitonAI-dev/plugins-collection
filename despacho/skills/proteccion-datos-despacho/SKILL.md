@@ -53,13 +53,14 @@ inputs:
   - medidas_seguridad: medidas técnicas y organizativas implantadas
   - datos_brecha: naturaleza, momento de detección, datos e interesados afectados, causa y medidas adoptadas
 outputs:
-  - documento_cumplimiento: registro de actividades, contrato de encargado, cláusula informativa, compromiso de confidencialidad o registro de brecha, en markdown, DRAFT
+  - documento_cumplimiento: registro de actividades, contrato de encargado, cláusula informativa, compromiso de confidencialidad o registro de brecha, en markdown
 references:
   - references/fuentes-y-normativa-proteccion-datos.md
   - references/rol-del-despacho-responsable-o-encargado.md
   - references/registro-de-actividades-y-bases-juridicas.md
   - references/secreto-profesional-y-derechos-de-los-interesados.md
   - references/brechas-de-seguridad-y-notificacion.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-clausula-informativa-clientes.md
   - assets/template-compromiso-confidencialidad-personal.md
@@ -69,8 +70,6 @@ assets:
 ---
 
 # Generar la Documentación de Protección de Datos del Despacho
-
-> DRAFT — para revisión por el profesional responsable o por el delegado de protección de datos antes de su uso. No constituye dictamen de cumplimiento ni sustituye la evaluación de impacto cuando resulte exigible.
 
 ---
 
@@ -245,7 +244,6 @@ Anuncios fijos:
 ```
 
 ### Advertencias Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por el profesional responsable o por el delegado de protección de datos antes de su uso.
 - **El registro de actividades es un documento vivo:** debe actualizarse cuando cambien las actividades, los proveedores o los plazos. Fijar una revisión periódica.
 - **Contratos de encargado con todos los proveedores** que accedan a datos: es la omisión que la autoridad de control detecta con más facilidad, y afecta también a proveedores que el despacho no percibe como tales, como el servicio de correo electrónico o el de destrucción de papel.
 - **Evaluación de impacto:** verificar si alguna actividad la exige, señaladamente por el tratamiento a gran escala de categorías especiales de datos. Si procede, requiere trabajo específico que esta skill no realiza.
@@ -253,6 +251,8 @@ Anuncios fijos:
 - **Formación del personal** y constancia documental de su realización.
 - **Secreto profesional:** el deber es propio y anterior, y no queda absorbido por la normativa de protección de datos. Los dos regímenes conviven y el más protector prevalece.
 - **Este documento no es un dictamen de cumplimiento.** El diseño del sistema completo del despacho exige asesoramiento especializado.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -269,4 +269,4 @@ Anuncios fijos:
 9. **Medidas de seguridad reales:** prohibido consignar medidas que no estén implantadas. Un registro que declara cifrado inexistente agrava la posición del despacho ante una brecha.
 10. **Secreto profesional:** no redactar procedimientos de atención de derechos que comprometan el secreto profesional o el derecho de defensa del cliente. Ante una solicitud de la contraparte, analizar y responder motivadamente, con asesoramiento si es preciso.
 11. **Cero invención:** no inventar proveedores, medidas, plazos, garantías de transferencia, datos del delegado de protección de datos ni números de registro. Lo no aportado permanece como marcador con su nombre propio de plantilla.
-12. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+12. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
