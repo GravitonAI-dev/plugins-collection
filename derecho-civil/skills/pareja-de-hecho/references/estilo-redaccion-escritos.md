@@ -39,7 +39,7 @@ La extensión no la marca la ambición del redactor sino el número de bienes y 
 
 ## Reglas de estructura del pacto
 
-- Encabezamiento con el título del documento, el header DRAFT y las líneas de verificación normativa.
+- Encabezamiento con el título del documento.
 - Lugar y fecha de otorgamiento.
 - **REUNIDOS**: identificación completa de cada conviviente (nombre, mayoría de edad, documento de identidad y domicilio), y declaración de que intervienen en su propio nombre y se reconocen capacidad suficiente.
 - **EXPONEN**: los hechos que dan contexto y causa al pacto, numerados en ordinales (PRIMERO, SEGUNDO...). En esta skill son siempre, como mínimo: la convivencia y su fecha de inicio, la situación registral de la pareja, la inexistencia de régimen económico legal y la voluntad de regularlo al amparo del art. 1255 CC.

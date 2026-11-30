@@ -30,7 +30,6 @@ Plugin de GravitonAI para la generación de documentos de derecho civil español
 - No cubre arrendamientos de finca rustica, viviendas turísticas, viviendas militares ni porteros/guardas.
 - No tramita el depósito de fianza ante el organismo autonómico ni gestiona el pago de impuestos.
 - No cubre la ejecución hipotecaria ni la oposición de la parte ejecutada/demandada.
-- No da opinión jurídica concreta; el output siempre es un DRAFT para revisión por abogado colegiado.
 - No reemplaza la firma ante notario ni la inscripción en el Registro de la Propiedad.
 
 ---
@@ -43,7 +42,7 @@ Elige la vía de reclamación de una deuda dineraria (monitorio, verbal u ordina
 
 Invocación: `/derecho-civil:reclamacion-cantidad`
 
-Output: petición de monitorio, burofax, demanda de verbal u ordinario, u oposición al monitorio, en markdown, DRAFT.
+Output: petición de monitorio, burofax, demanda de verbal u ordinario, u oposición al monitorio, en markdown.
 
 ### `ejecucion-titulos`
 
@@ -51,7 +50,7 @@ Ejecuta forzosamente un título dinerario: judicial (sentencia, decreto, incluid
 
 Invocación: `/derecho-civil:ejecucion-titulos`
 
-Output: demanda de ejecución de título judicial, no judicial o de familia, o solicitud de embargo/averiguación patrimonial, en markdown, DRAFT.
+Output: demanda de ejecución de título judicial, no judicial o de familia, o solicitud de embargo/averiguación patrimonial, en markdown.
 
 Que NO hace: no cubre la ejecución hipotecaria, la ejecución provisional ni la oposición del ejecutado.
 
@@ -61,7 +60,7 @@ Genera un contrato de arrendamiento urbano (vivienda habitual, temporada, local 
 
 Invocación: `/derecho-civil:arrendamiento-urbano`
 
-Output: contrato de arrendamiento o comunicación (actualización de renta, no renovación, devolución de fianza), en markdown, DRAFT.
+Output: contrato de arrendamiento o comunicación (actualización de renta, no renovación, devolución de fianza), en markdown.
 
 ### `desahucio`
 
@@ -69,7 +68,7 @@ Genera la demanda de juicio verbal de desahucio (falta de pago con acumulación 
 
 Invocación: `/derecho-civil:desahucio`
 
-Output: demanda de desahucio según el supuesto, o acuerdo de condonación, en markdown, DRAFT.
+Output: demanda de desahucio según el supuesto, o acuerdo de condonación, en markdown.
 
 Que NO hace: no cubre la tutela sumaria frente a ocupación ilegal (Art. 250.1.4 LEC), finca rustica ni ejecución hipotecaria; no redacta la oposición del demandado.
 
@@ -79,7 +78,7 @@ Genera la certificación del acuerdo de liquidación de deuda y la petición de 
 
 Invocación: `/derecho-civil:propiedad-horizontal`
 
-Output: certificación + petición de monitorio, demanda de impugnación, o requerimiento de cesación, en markdown, DRAFT.
+Output: certificación + petición de monitorio, demanda de impugnación, o requerimiento de cesación, en markdown.
 
 ### `juicio-ordinario`
 
@@ -87,7 +86,7 @@ Prepara de principio a fin un juicio ordinario civil (cuantía superior a 15.000
 
 Invocación: `/derecho-civil:juicio-ordinario`
 
-Output: según la fase, checklist de admisibilidad, demanda, guion de audiencia previa, proposición de prueba y/o minuta de conclusiones, en markdown, DRAFT.
+Output: según la fase, checklist de admisibilidad, demanda, guion de audiencia previa, proposición de prueba y/o minuta de conclusiones, en markdown.
 
 ### `monitorio`
 
@@ -95,7 +94,7 @@ Genera la petición inicial de proceso monitorio para reclamar una deuda dinerar
 
 Invocación: `/derecho-civil:monitorio`
 
-Output: petición inicial de monitorio en markdown, DRAFT (y, opcionalmente, burofax de requerimiento previo).
+Output: petición inicial de monitorio en markdown (y, opcionalmente, burofax de requerimiento previo).
 
 ### `divorcio`
 
@@ -103,7 +102,7 @@ Genera el convenio regulador de separación o divorcio de mutuo acuerdo (Art. 90
 
 Invocación: `/derecho-civil:divorcio`
 
-Output: convenio regulador, demanda de mutuo acuerdo o demanda contenciosa, en markdown, DRAFT.
+Output: convenio regulador, demanda de mutuo acuerdo o demanda contenciosa, en markdown.
 
 ### `modificacion-medidas`
 
@@ -111,7 +110,7 @@ Genera la demanda de modificación de medidas definitivas ya fijadas (custodia, 
 
 Invocación: `/derecho-civil:modificacion-medidas`
 
-Output: demanda de modificación de medidas o solicitud de extinción de alimentos, en markdown, DRAFT.
+Output: demanda de modificación de medidas o solicitud de extinción de alimentos, en markdown.
 
 Que NO hace: no fija medidas por primera vez; no cubre la ejecución de pensiones impagadas.
 
@@ -121,7 +120,7 @@ Cubre el ciclo completo de la herencia, para sucesión testada o intestada: acep
 
 Invocación: `/derecho-civil:herencia`
 
-Output: según el caso, aceptación, renuncia, requerimiento del Art. 1005 CC, cuaderno particional o solicitud de división judicial, en markdown, DRAFT.
+Output: según el caso, aceptación, renuncia, requerimiento del Art. 1005 CC, cuaderno particional o solicitud de división judicial, en markdown.
 
 ### `reclamacion-clausulas-abusivas`
 
@@ -129,7 +128,7 @@ Genera la reclamación extrajudicial y/o la demanda de nulidad de cláusula abus
 
 Invocación: `/derecho-civil:reclamacion-clausulas-abusivas`
 
-Output: reclamación extrajudicial y/o demanda de nulidad con restitución, en markdown, DRAFT.
+Output: reclamación extrajudicial y/o demanda de nulidad con restitución, en markdown.
 
 ### `responsabilidad-civil`
 
@@ -137,7 +136,7 @@ Reclama los daños sufridos por culpa de otro, contractual o extracontractual: a
 
 Invocación: `/derecho-civil:responsabilidad-civil`
 
-Output: reclamación extrajudicial de daños, demanda de responsabilidad civil o respuesta a la oferta motivada de la aseguradora, en markdown, DRAFT.
+Output: reclamación extrajudicial de daños, demanda de responsabilidad civil o respuesta a la oferta motivada de la aseguradora, en markdown.
 
 ### `compraventa-inmueble`
 
@@ -145,7 +144,7 @@ Genera el contrato de arras o señal, el contrato privado de compraventa de vivi
 
 Invocación: `/derecho-civil:compraventa-inmueble`
 
-Output: contrato de arras, contrato de compraventa o requerimiento de cumplimiento, en markdown, DRAFT.
+Output: contrato de arras, contrato de compraventa o requerimiento de cumplimiento, en markdown.
 
 ### `liquidacion-gananciales`
 
@@ -153,7 +152,7 @@ Liquida la sociedad de gananciales, con acuerdo (convenio) o sin el (solicitud j
 
 Invocación: `/derecho-civil:liquidacion-gananciales`
 
-Output: propuesta de inventario, convenio de liquidación o solicitud de formación de inventario, en markdown, DRAFT.
+Output: propuesta de inventario, convenio de liquidación o solicitud de formación de inventario, en markdown.
 
 ### `medidas-hijos-no-matrimoniales`
 
@@ -161,7 +160,7 @@ Fija por primera vez la custodia, el régimen de estancias, los alimentos y el u
 
 Invocación: `/derecho-civil:medidas-hijos-no-matrimoniales`
 
-Output: pacto de relaciones familiares o demanda de medidas paternofiliales, en markdown, DRAFT.
+Output: pacto de relaciones familiares o demanda de medidas paternofiliales, en markdown.
 
 ### `pareja-de-hecho`
 
@@ -169,7 +168,7 @@ Constituye la pareja de hecho, pacta la convivencia o regula la ruptura. Como no
 
 Invocación: `/derecho-civil:pareja-de-hecho`
 
-Output: pacto de convivencia, pacto de ruptura o checklist de inscripción en el registro autonómico, en markdown, DRAFT.
+Output: pacto de convivencia, pacto de ruptura o checklist de inscripción en el registro autonómico, en markdown.
 
 ### `testamento-planificacion`
 
@@ -177,7 +176,7 @@ Prepara la minuta del testamento abierto y el checklist de planificación suceso
 
 Invocación: `/derecho-civil:testamento-planificacion`
 
-Output: minuta de testamento abierto para llevar al notario y/o checklist de planificación sucesoria, en markdown, DRAFT.
+Output: minuta de testamento abierto para llevar al notario y/o checklist de planificación sucesoria, en markdown.
 
 ### `contratos-particulares`
 
@@ -185,7 +184,7 @@ Redacta contratos entre particulares: préstamo de dinero, reconocimiento de deu
 
 Invocación: `/derecho-civil:contratos-particulares`
 
-Output: contrato de préstamo, reconocimiento de deuda, comodato o compraventa de mueble, en markdown, DRAFT.
+Output: contrato de préstamo, reconocimiento de deuda, comodato o compraventa de mueble, en markdown.
 
 ### `medidas-apoyo-discapacidad`
 
@@ -193,7 +192,7 @@ Prepara las medidas de apoyo de la Ley 8/2021: poder preventivo, autorización j
 
 Invocación: `/derecho-civil:medidas-apoyo-discapacidad`
 
-Output: minuta de poder preventivo, solicitud de autorización judicial en guarda de hecho o demanda de curatela, en markdown, DRAFT.
+Output: minuta de poder preventivo, solicitud de autorización judicial en guarda de hecho o demanda de curatela, en markdown.
 
 ---
 

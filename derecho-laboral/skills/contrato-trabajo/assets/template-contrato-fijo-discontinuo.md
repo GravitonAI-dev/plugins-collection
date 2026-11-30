@@ -1,8 +1,5 @@
 # CONTRATO DE TRABAJO FIJO-DISCONTINUO — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y formalización. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -108,14 +105,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y formalización.  
-> 2. El contrato fijo-discontinuo **debe formalizarse necesariamente por escrito** y reflejar la duración estimada de la actividad, la forma y el orden de llamamiento, y la jornada estimada con su distribución horaria orientativa.  
-> 3. **El incumplimiento del llamamiento habilita a la persona trabajadora para reclamar por despido**, con el plazo de caducidad computado desde el momento en que tuviera conocimiento de la falta de convocatoria. Documentar siempre el llamamiento por escrito y conservar su acuse.  
-> 4. La antigüedad se computa por todo el tiempo transcurrido desde el inicio de la relación, no solo por el trabajado, con las precisiones del convenio.  
-> 5. Debe trasladarse a la representación legal de las personas trabajadoras, al inicio de cada año natural, el calendario con las previsiones de llamamiento anual y los datos de las altas efectivas.  
-> 6. Verificar en el convenio colectivo sectorial la posible existencia de una bolsa sectorial de empleo y de reglas propias de llamamiento y de periodo mínimo de actividad.  
-> 7. El alta en la Seguridad Social debe solicitarse con anterioridad al inicio de cada periodo de actividad.

@@ -68,8 +68,8 @@ inputs:
   - clausula_penal: importe o fórmula de la penalización por incumplimiento
   - regimen_salida: arrastre, acompañamiento, derecho de adquisición preferente y valoración
 outputs:
-  - pacto_socios_fundadores: pacto entre socios fundadores completo por estipulaciones, DRAFT
-  - pacto_entrada_inversor: pacto de socios con entrada de inversor completo por estipulaciones, DRAFT
+  - pacto_socios_fundadores: pacto entre socios fundadores completo por estipulaciones
+  - pacto_entrada_inversor: pacto de socios con entrada de inversor completo por estipulaciones
   - cuadro_estatutos_vs_pacto: relación de cláusulas que conviene trasladar a estatutos y por qué
 references:
   - references/lsc-pactos-parasociales.md
@@ -81,8 +81,6 @@ assets:
 ---
 
 # Redactar el Pacto de Socios (Pacto Parasocial)
-
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -245,11 +243,10 @@ Seleccione una opción si desea realizar ajustes adicionales:
 ```
 
 ### Advertencias Preceptivas al Finalizar:
-1. **Carácter DRAFT:** el pacto es un borrador preparatorio; debe ser revisado por un abogado mercantilista antes de su firma.
-2. **No oponibilidad a la sociedad (Art. 29 LSC):** el pacto vincula únicamente a quienes lo firman. Un acuerdo social adoptado contra el pacto no es nulo por esa sola razón; la consecuencia es la indemnización o la cláusula penal entre los firmantes.
-3. **Cláusulas que conviene llevar a estatutos:** restricciones a la transmisión de participaciones, mayorías reforzadas, prestaciones accesorias y causas estatutarias de separación y exclusión, mediante acuerdo de junta, escritura pública e inscripción en el Registro Mercantil.
-4. **Límites de validez:** la permanencia sin plazo, la no competencia sin delimitación material, territorial y temporal, y la cláusula penal desproporcionada son susceptibles de nulidad o de moderación judicial. La prohibición estatutaria de transmitir solo es válida con derecho de separación o por plazo máximo de cinco años.
-5. **Fecha y prueba:** conviene dotar al pacto de fecha fehaciente, mediante firma electrónica cualificada o legitimación notarial de firmas, para evitar discusiones probatorias.
+1. **No oponibilidad a la sociedad (Art. 29 LSC):** el pacto vincula únicamente a quienes lo firman. Un acuerdo social adoptado contra el pacto no es nulo por esa sola razón; la consecuencia es la indemnización o la cláusula penal entre los firmantes.
+2. **Cláusulas que conviene llevar a estatutos:** restricciones a la transmisión de participaciones, mayorías reforzadas, prestaciones accesorias y causas estatutarias de separación y exclusión, mediante acuerdo de junta, escritura pública e inscripción en el Registro Mercantil.
+3. **Límites de validez:** la permanencia sin plazo, la no competencia sin delimitación material, territorial y temporal, y la cláusula penal desproporcionada son susceptibles de nulidad o de moderación judicial. La prohibición estatutaria de transmitir solo es válida con derecho de separación o por plazo máximo de cinco años.
+4. **Fecha y prueba:** conviene dotar al pacto de fecha fehaciente, mediante firma electrónica cualificada o legitimación notarial de firmas, para evitar discusiones probatorias.
 
 ---
 

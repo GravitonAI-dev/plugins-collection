@@ -1,10 +1,5 @@
 # DEMANDA DE IMPUGNACIÓN DE SANCIÓN — {{NOMBRE_DEMANDANTE: nombre y apellidos}} contra {{RAZON_SOCIAL_DEMANDADA: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Plazo de caducidad: 20 días hábiles desde el {{FECHA_NOTIFICACION_SANCION: fecha (DD/MM/AAAA)}}, suspendido por la papeleta presentada el {{FECHA_PAPELETA: fecha (DD/MM/AAAA)}} — fecha límite calculada: {{FECHA_LIMITE_DEMANDA: fecha (DD/MM/AAAA)}}
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**
 
 {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}, {{CONDICION_REPRESENTANTE_PROCESAL: condición: abogado, procurador o graduado social}}, con número de colegiado {{NUMERO_COLEGIADO: número de colegiado}} y domicilio a efectos de notificaciones en {{DOMICILIO_NOTIFICACIONES: domicilio completo}}, en nombre y representación de **{{NOMBRE_DEMANDANTE: nombre y apellidos}}**, mayor de edad, con DNI/NIE {{DNI_DEMANDANTE: DNI/NIE}} y domicilio en {{DOMICILIO_DEMANDANTE: domicilio completo}}, según acredito mediante {{TITULO_REPRESENTACION: título que acredita la representación}}, ante el Juzgado comparezco y como mejor proceda en Derecho
@@ -103,14 +98,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}
 **ÚLTIMO OTROSÍ DIGO:** que esta parte designa como domicilio a efectos de notificaciones el indicado en el encabezamiento.
 
 **SUPLICO AL JUZGADO** que así lo acuerde.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **Plazo de caducidad de veinte días hábiles** desde la notificación de la sanción, con la suspensión del artículo 65 de la Ley 36/2011.  
-> 3. Motivos de impugnación que deben revisarse antes de redactar: inexistencia de los hechos; hechos no constitutivos de falta; falta no tipificada en el convenio; calificación desproporcionada; prescripción del artículo 60.2; ausencia de comunicación escrita en faltas graves y muy graves; omisión del expediente contradictorio preceptivo; vulneración del principio *non bis in ídem*; sanción prohibida por el artículo 58.3; y móvil discriminatorio o de represalia.  
-> 4. **La impugnación no suspende la ejecución de la sanción.** Si se revoca, procede el reintegro de los salarios descontados: reclamarlo expresamente en la súplica.  
-> 5. **Régimen de recursos restringido:** contra las sentencias dictadas en estos procesos no siempre procede recurso de suplicación, señaladamente cuando la falta no es muy grave. Verificar el régimen vigente del artículo 191 de la Ley 36/2011 antes de informar al cliente.  
-> 6. Si se alega vulneración de derechos fundamentales, construir el panorama indiciario con hechos concretos y valorar la acumulación de la pretensión de tutela con su indemnización.  
-> 7. Conservar el justificante de presentación con su fecha.

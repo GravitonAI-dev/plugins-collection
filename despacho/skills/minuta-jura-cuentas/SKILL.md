@@ -49,13 +49,14 @@ inputs:
   - actuaciones: relación fechada de las actuaciones profesionales realizadas
   - importes: base de honorarios, impuestos, retenciones, suplidos, provisiones recibidas y cantidades abonadas
 outputs:
-  - minuta_honorarios: minuta detallada en markdown, DRAFT, con desglose de actuaciones e importes
-  - solicitud_jura_cuentas: escrito de reclamación del artículo 35 en markdown, DRAFT
+  - minuta_honorarios: minuta detallada en markdown, con desglose de actuaciones e importes
+  - solicitud_jura_cuentas: escrito de reclamación del artículo 35 en markdown
 references:
   - references/fuentes-y-normativa-colegial.md
   - references/jura-de-cuentas-y-procedimiento.md
   - references/contenido-de-la-minuta-y-secreto-profesional.md
   - references/vias-alternativas-de-reclamacion.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-alegaciones-impugnacion-honorarios.md
   - assets/template-minuta-honorarios.md
@@ -64,8 +65,6 @@ assets:
 ---
 
 # Generar la Minuta y la Reclamación de Honorarios
-
-> DRAFT — para revisión por el profesional responsable antes de su firma, entrega o presentación. Debe adaptarse a la normativa deontológica del colegio de adscripción.
 
 ---
 
@@ -241,13 +240,14 @@ Anuncios fijos:
 ```
 
 ### Advertencias Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por el profesional responsable antes de su firma, entrega o presentación.
 - **Entrega previa de la minuta:** no se reclama lo que no se ha minutado antes. Entregar la minuta detallada al cliente y acreditar su recepción es el paso previo a cualquier reclamación.
 - **Prescripción:** recordar la fecha límite calculada y que el requerimiento fehaciente la interrumpe.
 - **Secreto profesional:** revisar el documento antes de entregarlo o presentarlo para comprobar que no revela contenidos amparados por el secreto ni datos de terceros.
 - **Jura de cuentas:** el decreto que fije la cantidad debida no es susceptible de recurso, pero **no prejuzga** la sentencia que pudiera recaer en un juicio ordinario posterior. Es un procedimiento rápido, no definitivo en cuanto al fondo.
 - **Impugnación por el cliente:** si el cliente impugna, el trámite y el resultado difieren según impugne por indebidos o por excesivos. Verificar el trámite vigente antes de contestar.
 - **Relación con el cliente:** advertir de que la reclamación judicial de honorarios frente a un cliente tiene coste reputacional y, con clientes consumidores, riesgo de queja deontológica. Valorar la negociación o el fraccionamiento antes de litigar.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -263,4 +263,4 @@ Anuncios fijos:
 8. **Cliente consumidor:** advertir del control de transparencia y de abusividad de la cláusula de honorarios, y verificar el estado actual de la cuestión antes de afirmar su alcance en el procedimiento del artículo 35.
 9. **Cero invención:** no inventar actuaciones, fechas, números de autos, órganos judiciales, números de colegiado, importes de criterios orientativos ni tipos impositivos. Lo no aportado permanece como marcador con su nombre propio de plantilla.
 10. **Cita de jurisprudencia:** prohibido citar sentencias o doctrina no verificadas en la misma sesión en una fuente oficial.
-11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

@@ -1,10 +1,5 @@
 # CONTRATO DE ARRENDAMIENTO PARA USO DISTINTO DE VIVIENDA — {{NOMBRE_ARRENDADOR}} / {{NOMBRE_ARRENDATARIO}}
 
-> **DRAFT — para revisión por un abogado antes de su firma. No constituye asesoramiento jurídico.**  
-> Versión de la LAU verificada en el BOE: {{FECHA_VERIFICACION_LAU}}
-
----
-
 En {{MUNICIPIO}}, a {{FECHA_CONTRATO}}
 
 ## REUNIDOS
@@ -134,12 +129,3 @@ Fecha: {{FECHA_FIRMA_ARRENDADOR}}
 Nombre: {{NOMBRE_ARRENDATARIO}}  
 Firma: ___________________________  
 Fecha: {{FECHA_FIRMA_ARRENDATARIO}}
-
----
-
-> **Advertencias:**  
-> 1. Este contrato es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión de la LAU verificada: {{FECHA_VERIFICACION_LAU}}.  
-> 3. El ARRENDATARIO es responsable de obtener las licencias de actividad y apertura necesarias.  
-> 4. El depósito de fianza (2 mensualidades) ante {{ORGANISMO_DEPOSITO_FIANZA}} es obligatorio.  
-> 5. Verificar si la actividad prevista requiere licencia municipal de actividad o declaración responsable.

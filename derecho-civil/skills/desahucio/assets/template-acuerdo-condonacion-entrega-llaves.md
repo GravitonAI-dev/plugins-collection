@@ -1,11 +1,5 @@
 # ACUERDO DE CONDONACIÓN DE RENTAS Y ENTREGA DE LLAVES — {{NOMBRE_ARRENDADOR}} y {{NOMBRE_OCUPANTE}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC, de la LAU y del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Naturaleza: contrato de transacción (Art. 1809 del Código Civil), con condonación de deuda condicionada (Arts. 1156 y 1187 del Código Civil).
-
----
-
 ## REUNIDOS
 
 De una parte, **{{NOMBRE_ARRENDADOR}}**, con {{TIPO_DOCUMENTO_ARRENDADOR}} número {{DOCUMENTO_ARRENDADOR}} y domicilio a efectos de notificaciones en {{DOMICILIO_ARRENDADOR}}, en adelante la PARTE ARRENDADORA.  
@@ -70,14 +64,3 @@ Firma: ___________________________
 LA PARTE ARRENDATARIA  
 Firma: ___________________________  
 {{NOMBRE_OCUPANTE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su firma.  
-> 2. Versión de la LEC, de la LAU y del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. La condonación pactada es la contraprestación del desalojo dentro de una transacción (Art. 1809 del Código Civil). No firmar una condonación incondicionada antes de recibir la posesión: sin la condición de la cláusula tercera, la deuda quedaría extinguida aunque el inmueble no se entregase.  
-> 4. Este acuerdo, por si solo, no es título ejecutivo. Lo será si se homologa judicialmente (Art. 517.2.3 LEC) o si se eleva a escritura publica (Art. 517.2.2 LEC). Decidir esta cuestión antes de la firma.  
-> 5. La condonación de deuda puede tener efectos tributarios para ambas partes. Verificar con un asesor fiscal antes de la firma.  
-> 6. Si ya se ha presentado la demanda, existe una alternativa procesal a este acuerdo: anunciar en la propia demanda el compromiso de condonar la deuda condicionado al desalojo voluntario (Art. 437.3 LEC). Su aceptación por la parte demandada equivale a un allanamiento (Art. 438.5 LEC).  
-> 7. Levantar acta de la entrega con fotografías y lecturas de contadores. Sin acta, la reserva de daños de la cláusula séptima es difícil de acreditar.

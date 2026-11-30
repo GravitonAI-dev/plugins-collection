@@ -1,11 +1,5 @@
 # GUION DE LA AUDIENCIA PREVIA — JUICIO ORDINARIO — {{NOMBRE_ACTOR}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado antes de la vista. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Material de preparación interna para la audiencia previa (Arts. 414-430 LEC). No es un escrito para presentar.
-
----
-
 ## Datos del procedimiento
 
 | Campo | Dato |
@@ -55,11 +49,3 @@ Cuestiones que esta parte plantea o a las que debe responder:
 
 Medios de prueba que esta parte propondrá (detalle en el asset `proposicion-de-prueba.md`):  
 {{ANTICIPO_PRUEBA}}
-
----
-
-> **Advertencias:**  
-> 1. Este guion es un DRAFT de preparación interna. Debe ser revisado por el abogado que asista a la vista.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. En la audiencia previa no cabe alterar sustancialmente la pretensión (prohibición de mutatio libelli, Art. 412 LEC).  
-> 4. Las cuestiones procesales no resueltas o mal planteadas pueden precluir; revisar el orden legal de los Arts. 416-425 LEC.

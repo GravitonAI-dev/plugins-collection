@@ -1,11 +1,5 @@
 # DEMANDA CONTENCIOSA DE {{TIPO_RUPTURA}} — {{NOMBRE_DEMANDANTE}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión del Código Civil y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Procedimiento del artículo 770 de la Ley de Enjuiciamiento Civil (juicio verbal con reglas especiales).
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 {{NOMBRE_PROCURADOR}}, Procurador de los Tribunales, en nombre y representación de **{{NOMBRE_DEMANDANTE}}**, mayor de edad, con DNI {{DNI_DEMANDANTE}} y domicilio en {{DOMICILIO_DEMANDANTE}}, cuya representación acreditará mediante apoderamiento apud acta, bajo la dirección letrada de {{NOMBRE_LETRADO}}, ante el Juzgado comparece y como mejor proceda en Derecho DICE:
@@ -54,13 +48,3 @@ Es justicia que pido en {{LUGAR}}, a {{FECHA_DEMANDA}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión del Código Civil y de la LEC verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Sin acreditar el intento previo de un medio adecuado de solución de controversias (Art. 5 LO 1/2025 y Art. 264.4.º LEC), la demanda puede ser inadmitida.  
-> 4. Con hijos menores o con discapacidad dependientes interviene el Ministerio Fiscal (Art. 749.2 LEC) y los mayores de doce años serán oídos (Art. 770.4.ª LEC).  
-> 5. Si existe violencia de género, la competencia corresponde a la Sección de Violencia sobre la Mujer (Art. 89.7 LOPJ) y está vedado todo MASC (Art. 89.9 LOPJ): este modelo NO es aplicable.  
-> 6. Las partes pueden transformar el proceso en mutuo acuerdo en cualquier momento si concurren los requisitos del Art. 777 LEC (Art. 770.5.ª LEC).

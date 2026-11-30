@@ -53,13 +53,14 @@ inputs:
   - relato_hechos: descripción ordenada y fechada de lo ocurrido
   - pretension: qué se pide exactamente y su importe si es económica
 outputs:
-  - documento_reclamacion: documento completo en markdown, DRAFT, con hechos numerados, petición concreta y relación de documentos que se acompañan
+  - documento_reclamacion: documento completo en markdown, con hechos numerados, petición concreta y relación de documentos que se acompañan
 references:
   - references/fuentes-plantillas-validadas.md
   - references/vias-de-reclamacion-y-organismo-competente.md
   - references/plazos-de-garantia-y-reclamacion.md
   - references/arbitraje-de-consumo.md
   - references/condicion-de-consumidor.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-reclamacion-previa-empresa.md
   - assets/template-hoja-reclamaciones.md
@@ -68,8 +69,6 @@ assets:
 ---
 
 # Generar la Reclamación de Consumo
-
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -274,7 +273,6 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado colegiado antes de su presentación.
 - **Conservación de la prueba:** copia sellada o justificante de presentación, y todos los documentos aportados. Sin ellos, la reclamación no se acredita.
 - **Plazo de respuesta:** informar del plazo que tiene la empresa u organismo y de qué ocurre si transcurre sin respuesta.
 - **Siguiente escalón:** decir de antemano cuál es, para que el usuario no pierda tiempo si no le contestan.
@@ -282,6 +280,8 @@ Anuncios fijos:
 - **Eficacia del laudo:** el laudo arbitral obliga a las partes y es ejecutable, y solo cabe frente a él la acción de anulación en los supuestos tasados.
 - **Prescripción:** la reclamación extrajudicial no suspende indefinidamente el plazo de la acción judicial. Advertir de la fecha límite real.
 - **Vía judicial:** si se acude después al juzgado, recordar el requisito de procedibilidad del medio adecuado de solución de controversias.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # RECLAMACIÓN DE RESPONSABILIDAD PATRIMONIAL DE LA ADMINISTRACIÓN
 
 **AL {{ORGANO_DESTINATARIO}}**

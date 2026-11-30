@@ -43,22 +43,21 @@ inputs:
   - cantidades_reclamadas: importes cobrados en virtud de la cláusula y su desglose documental
   - comunidad_autonoma: para fuero y para servicios de consumo autonómicos
 outputs:
-  - reclamacion_extrajudicial: opcional, escrito de reclamación previa a la entidad o empresa en markdown, DRAFT
-  - demanda_nulidad: opcional, demanda de nulidad de cláusula abusiva con restitución de cantidades e intereses en markdown, DRAFT
+  - reclamacion_extrajudicial: opcional, escrito de reclamación previa a la entidad o empresa en markdown
+  - demanda_nulidad: opcional, demanda de nulidad de cláusula abusiva con restitución de cantidades e intereses en markdown
 references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/jurisprudencia-tjue-ts-clausulas.md
   - references/lcgc-condiciones-generales.md
   - references/trlgdcu-clausulas-abusivas.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-nulidad-clausula-abusiva.md
   - assets/template-reclamacion-extrajudicial-clausula-abusiva.md
 ---
 
 # Reclamación de Cláusulas Abusivas en Contratos con Consumidores
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -235,7 +234,10 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

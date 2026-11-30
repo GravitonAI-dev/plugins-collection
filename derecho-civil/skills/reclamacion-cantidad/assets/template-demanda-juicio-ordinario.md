@@ -1,11 +1,5 @@
 # DEMANDA DE JUICIO ORDINARIO (RECLAMACIÓN DE CANTIDAD) — {{NOMBRE_ACTOR}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Fundamento procesal: Art. 399 LEC. Clase de juicio: ordinario (Art. 249.2 LEC, cuantía superior a 15.000 euros).
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 {{NOMBRE_PROCURADOR}}, Procurador de los Tribunales, en nombre y representación de {{NOMBRE_ACTOR}}, según acredito con el poder que acompaño como Documento nº 1, bajo la dirección del Letrado {{NOMBRE_LETRADO}}, ante el Juzgado comparezco y, como mejor proceda en Derecho, DIGO:
@@ -70,13 +64,3 @@ SUPLICO AL JUZGADO que tenga por hecha la anterior designación.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. En el juicio ordinario son preceptivos abogado y procurador (Arts. 23 y 31 LEC).  
-> 4. Los documentos fundamentales de la acción y los dictámenes periciales deben acompañarse con esta demanda (Arts. 265, 336 LEC); rige la preclusion del Art. 269 LEC.  
-> 5. La LO 1/2025 exige acreditar el intento previo de un MASC como requisito de procedibilidad (Arts. 264 y 403.2 LEC), salvo el criterio aplicable a demandas que traen causa de un monitorio con oposición (Art. 818.2 LEC); confirmar con el juzgado.  
-> 6. Si la demanda se interpone tras la oposición en un monitorio, el plazo es de UN MES desde el traslado del escrito de oposición; su incumplimiento conlleva sobreseimiento y costas (Art. 818.2 LEC).

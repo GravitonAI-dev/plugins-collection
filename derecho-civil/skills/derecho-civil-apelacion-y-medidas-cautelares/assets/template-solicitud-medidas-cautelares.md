@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # SOLICITUD DE MEDIDAS CAUTELARES
 
 **AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}**

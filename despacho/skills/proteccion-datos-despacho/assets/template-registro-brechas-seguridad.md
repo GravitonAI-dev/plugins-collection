@@ -1,11 +1,5 @@
 # REGISTRO Y ANÁLISIS DE BRECHA DE SEGURIDAD
 
-> **DRAFT — para revisión por el profesional responsable o por el delegado de protección de datos. Documento de registro exigido por el Reglamento (UE) 2016/679, obligatorio con independencia de que la brecha se notifique o no.**
->
-> **EL PLAZO DE NOTIFICACIÓN A LA AUTORIDAD DE CONTROL SE CUENTA EN HORAS DESDE QUE SE TUVO CONSTANCIA DE LA BRECHA. VERIFICAR EL PLAZO VIGENTE Y CALCULAR LA HORA LÍMITE ANTES DE CONTINUAR.**
-
----
-
 **RESPONSABLE DEL TRATAMIENTO**  
 {{DENOMINACION_DESPACHO: razón social}} — NIF {{NIF_DESPACHO: CIF/NIF}}  
 Delegado de protección de datos: {{DATOS_DPD: nombre y contacto del delegado de protección de datos}}
@@ -141,17 +135,3 @@ Vía de detección: {{VIA_DETECCION: texto libre}}
 Elaborado por: {{NOMBRE_ELABORADOR: nombre y apellidos}} — {{CARGO_ELABORADOR: cargo de quien elabora}}  
 Visto por: {{NOMBRE_REVISOR: nombre y apellidos}} — {{CARGO_REVISOR: cargo de quien revisa}}  
 Fecha: {{FECHA_DOCUMENTO: fecha (DD/MM/AAAA)}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable o por el delegado de protección de datos.  
-> 2. **EL PLAZO SE CUENTA EN HORAS.** Verificar con la norma vigente el plazo máximo de notificación a la autoridad de control desde que se tuvo constancia de la brecha, calcular la hora límite y anotarla en la cabecera antes de cualquier otra cosa.  
-> 3. **Dos decisiones distintas con umbrales distintos:** la notificación a la autoridad procede salvo que sea improbable que la brecha suponga un riesgo para los derechos y libertades; la comunicación a los interesados procede cuando el riesgo sea **alto**. No confundirlas ni resolverlas juntas.  
-> 4. **Toda brecha se documenta**, se notifique o no. Este registro es obligatorio y es lo que acredita la diligencia del despacho ante la autoridad de control.  
-> 5. **Si no se dispone de toda la información**, la norma permite notificar por fases. Es preferible notificar en plazo con información parcial que fuera de plazo con información completa. Verificar el régimen.  
-> 6. **Preservar las evidencias** antes de restaurar sistemas: registros de acceso, trazas, correos. Su destrucción impide reconstruir el alcance y perjudica la posición del despacho.  
-> 7. **Dimensión de secreto profesional:** una brecha en un despacho afecta con frecuencia a información amparada por el secreto, lo que eleva el riesgo para los interesados y tiene consecuencias deontológicas propias. Valorar la comunicación al colegio de adscripción y a la aseguradora, y el deber de informar a los clientes afectados.  
-> 8. **Encargados de tratamiento:** si la brecha se produjo en un proveedor, comprobar que cumplió su obligación de notificación en plazo y documentarlo. La responsabilidad frente a la autoridad sigue siendo del despacho como responsable.  
-> 9. **Cero invención:** no consignar fechas, volúmenes ni medidas que no consten acreditados. Lo que falte permanece como marcador y se completa cuando se conozca, dejando constancia de la actualización.  
-> 10. **Cerrar el círculo:** las medidas correctoras y las lecciones aprendidas deben traducirse en cambios reales en los procedimientos y en el registro de actividades. Una brecha que no cambia nada se repite.

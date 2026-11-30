@@ -51,12 +51,13 @@ inputs:
   - fecha_conocimiento: fecha en que la empresa tuvo conocimiento del hecho, a efectos de prescripción
   - sancion_impuesta: tipo, duración y fechas de efectos
 outputs:
-  - documento_disciplinario: comunicación o escrito completo en markdown, DRAFT, con acuse de recibo
+  - documento_disciplinario: comunicación o escrito completo en markdown, con acuse de recibo
 references:
   - references/fuentes-plantillas-validadas.md
   - references/regimen-disciplinario-y-prescripcion.md
   - references/expediente-contradictorio-y-garantias.md
   - references/impugnacion-de-sanciones.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-carta-amonestacion.md
   - assets/template-carta-sancion-suspension-empleo-sueldo.md
@@ -65,8 +66,6 @@ assets:
 ---
 
 # Generar el Documento de Sanción Disciplinaria
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -215,10 +214,11 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de la firma y entrega.
 - **Plazo de impugnación:** 20 días hábiles desde la notificación, con conciliación previa (artículo 114 de la Ley 36/2011).
 - **Conservación de la prueba:** el acuse de recibo y los medios de acreditación de los hechos son la única base admisible de la defensa en juicio.
 - **Efecto de antecedente:** la sanción firme queda como antecedente disciplinario a efectos de reincidencia durante el plazo que fije el convenio; transcurrido ese plazo debe considerarse cancelada.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -233,4 +233,4 @@ Anuncios fijos:
 7. **Non bis in ídem:** un mismo hecho no puede sancionarse dos veces ni agravarse una sanción ya impuesta y notificada.
 8. **Proporcionalidad:** la sanción debe ajustarse a la gravedad tipificada. El juzgado puede revocarla o autorizar la imposición de una sanción adecuada a la falta de menor gravedad que resulte probada (artículo 115 de la Ley 36/2011).
 9. **Cero invención:** no inventar hechos, fechas, antecedentes disciplinarios, artículos de convenio ni jurisprudencia. Los datos no aportados permanecen como marcador con su nombre propio de plantilla.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

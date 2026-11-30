@@ -1,10 +1,5 @@
 # CARTA DE AMONESTACIÓN — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -57,12 +52,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. Dispone el trabajador de **20 días hábiles** desde la notificación para impugnar la sanción ante el Juzgado de lo Social, previa conciliación (artículo 114 de la Ley 36/2011).  
-> 3. Verificar la prescripción de la falta antes de la entrega (artículo 60.2 del Estatuto de los Trabajadores): 10 días para las leves desde que la empresa tuvo conocimiento, y 6 meses desde su comisión en todo caso.  
-> 4. Aunque el artículo 58.2 solo exige forma escrita para las faltas graves y muy graves, la amonestación se documenta siempre por escrito: sin constancia no hay antecedente disciplinario utilizable en una sanción posterior.  
-> 5. Conservar el acuse de recibo firmado o, en caso de negativa, la acreditación de la entrega ante dos testigos.

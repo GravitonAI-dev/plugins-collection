@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # SOLICITUD DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 **AL {{ORGANO_DESTINATARIO}}**

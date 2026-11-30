@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # RECLAMACIÓN DIRIGIDA A {{NOMBRE_EMPRESA: razón social o nombre comercial de la empresa}}
 
 Remitida por conducto que deja constancia de su contenido, de su fecha de envío y de su recepción.

@@ -19,7 +19,7 @@ Consecuencia operativa, sin excepciones:
 
 1. La comunidad autónoma es un **vector obligatorio** del árbol de decisión en todas las ramas de la skill.
 2. La normativa autonómica y su registro **se verifican con `web_search` en CADA lanzamiento**, contra el boletín oficial de la comunidad autónoma o el texto consolidado del BOE de esa ley autonómica y contra la sede electrónica del registro. **Esta reference NO almacena los requisitos de las 17 comunidades**: hacerlo invitaría a citarlos de memoria y quedarían obsoletos sin aviso.
-3. La fecha de la verificación se hace constar en el documento generado (`{{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}}`) junto con la denominación exacta de la ley y el enlace consultado.
+3. La fecha de la verificación se comunica en el chat al entregar el documento, junto con la denominación exacta de la ley y el enlace consultado.
 4. **Si la verificación falla**, la skill lo dice expresamente, no afirma ningún requisito autonómico y marca el punto como pendiente de comprobación en el propio documento. Prohibido rellenar el hueco con conocimiento previo del modelo.
 
 | Fuente | Qué se verifica | Cuándo |

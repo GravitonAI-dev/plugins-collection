@@ -1,11 +1,5 @@
 # DEMANDA DE JUICIO — Nulidad de cláusula abusiva y restitución de cantidades
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión del TRLGDCU/LCGC/LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Jurisprudencia del tipo de cláusula verificada el: {{FECHA_VERIFICACION_JURISPRUDENCIA}}
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_CONSUMIDOR}}
 
 Que por medio del presente escrito formulo DEMANDA DE JUICIO {{TIPO_JUICIO}} en ejercicio de acción de nulidad de condición general abusiva y de reclamación de cantidad, contra {{NOMBRE_DEMANDADO}}, con CIF {{CIF_DEMANDADO}} y domicilio en {{DOMICILIO_DEMANDADO}}, con base en los siguientes
@@ -48,15 +42,3 @@ Que teniendo por presentado este escrito con los documentos que se acompañan, a
 3. Condene en costas a la demandada.
 
 Es justicia que pido en {{LUGAR}}, a {{FECHA_DEMANDA}}.
-
----
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión del TRLGDCU/LCGC/LEC verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. La jurisprudencia del TJUE y del Tribunal Supremo en esta materia es cambiante; los criterios citados se verificaron el {{FECHA_VERIFICACION_JURISPRUDENCIA}} y deben confirmarse antes de presentar. Los claims marcados {{VERIFICAR}} no han sido confirmados.  
-> 4. La abusividad exige análisis caso por caso (incorporación, transparencia, contenido). No existe nulidad automática generalizada.  
-> 5. La acción de nulidad es imprescriptible; la acción de restitución tiene su propio régimen de prescripción, a confirmar con la jurisprudencia vigente.  
-> 6. Verificar la preceptividad de abogado y procurador según la cuantía y el tipo de juicio (arts. 23 y 31 LEC).

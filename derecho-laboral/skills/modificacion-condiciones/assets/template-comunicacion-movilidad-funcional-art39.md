@@ -1,10 +1,5 @@
 # COMUNICACIÓN DE MOVILIDAD FUNCIONAL — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -62,14 +57,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. La movilidad **dentro del grupo profesional** no requiere causa ni preaviso, con el único límite de las titulaciones académicas o profesionales exigidas y del respeto a la dignidad del trabajador (artículo 39.1).  
-> 3. La movilidad **fuera del grupo profesional** exige razones técnicas u organizativas que la justifiquen, se limita al **tiempo imprescindible** para su atención y debe comunicarse a los representantes de los trabajadores (artículo 39.2). En el caso de funciones inferiores, ha de estar justificada por necesidades perentorias o imprevisibles de la actividad productiva.  
-> 4. Retribución: la correspondiente a las funciones efectivamente realizadas. En la encomienda de **funciones inferiores** se mantiene la retribución de origen (artículo 39.3).  
-> 5. Si el trabajador desempeña funciones superiores a las de su grupo por un periodo superior a **seis meses durante un año** u **ocho durante dos años**, puede reclamar el ascenso o la cobertura de la vacante conforme al convenio, y en todo caso reclamar la diferencia salarial (artículo 39.4).  
-> 6. La encomienda de funciones que exceda de los límites del artículo 39 constituye una **modificación sustancial** y debe tramitarse por el artículo 41, con expresión de causa, preaviso de quince días y derecho de rescisión indemnizada.  
-> 7. Una encomienda indefinida de funciones inferiores no es movilidad funcional: es una modificación sustancial o, según su alcance, un incumplimiento empresarial susceptible de fundar la extinción del artículo 50.

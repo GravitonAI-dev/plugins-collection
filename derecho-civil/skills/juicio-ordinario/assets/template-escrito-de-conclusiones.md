@@ -1,11 +1,5 @@
 # MINUTA DE CONCLUSIONES — JUICIO ORDINARIO — {{NOMBRE_ACTOR}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado antes de la vista. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Minuta de apoyo para las conclusiones orales del juicio (Art. 433 LEC). No es un escrito para presentar.
-
----
-
 ## Datos del procedimiento
 
 | Campo | Dato |
@@ -40,11 +34,3 @@ Sin alterar la causa de pedir, esta parte sostiene:
 
 En coherencia con lo expuesto en la demanda
 , esta parte solicita que se dicte sentencia por la que {{PETICION_FINAL}}, con expresa imposición de costas a la parte contraria (Art. 394 LEC).
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT de preparación interna. Debe ser revisado por el abogado que intervenga en la vista.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. El artículo 433 de la LEC prevé conclusiones orales; esta minuta es material de apoyo, no un escrito a presentar.  
-> 4. En conclusiones no cabe alterar la causa de pedir ni introducir pretensiones nuevas.

@@ -1,12 +1,5 @@
 # CHECKLIST DE PLANIFICACIÓN SUCESORIA — {{NOMBRE_TESTADOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Documento de trabajo previo al otorgamiento del testamento. No es un testamento ni produce efecto sucesorio alguno.  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_CC}}  
-> Vecindad civil declarada por el testador: {{VECINDAD_CIVIL}}. Elaborado conforme al **Derecho civil común**.
-
----
-
 ## 1. Documentación a reunir antes de acudir a la notaría
 
 1. Documento nacional de identidad o NIE del testador, en vigor.
@@ -86,11 +79,3 @@ Este inventario es orientativo y sirve para dimensionar los tercios. No forma pa
 3. Otorgar el testamento ante Notario. El testador expresara su voluntad y el Notario redactara el instrumento con arreglo a ella, lo leerá y se firmara en el acto (artículo 695 del Código Civil).
 4. Conservar la copia autorizada. El otorgamiento se comunica al Registro General de Actos de Última Voluntad, lo que permite localizar el testamento tras el fallecimiento.
 5. Revisar el testamento cuando cambien las circunstancias familiares o patrimoniales. El testamento es esencialmente revocable (artículo 737 del Código Civil) y puede sustituirse por otro posterior en cualquier momento.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente y debe ser revisado por un abogado colegiado.  
-> 2. No es un testamento ni sustituye al otorgamiento ante Notario.  
-> 3. La skill que lo genera no calcula el Impuesto sobre Sucesiones y Donaciones ni valora la fiscalidad de las decisiones recogidas.  
-> 4. Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_CC}}.

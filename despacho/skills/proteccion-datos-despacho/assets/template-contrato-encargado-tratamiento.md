@@ -1,7 +1,5 @@
 # CONTRATO DE ENCARGADO DE TRATAMIENTO
 
-> **DRAFT — para revisión por el profesional responsable o por el delegado de protección de datos antes de su firma. Debe cumplir íntegramente el contenido mínimo exigido por el artículo 28 del Reglamento (UE) 2016/679, cuyo listado vigente debe verificarse.**
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -117,17 +115,3 @@ Fdo.: {{REPRESENTANTE_RESPONSABLE: nombre y cargo del representante}}
 
 **POR EL ENCARGADO DEL TRATAMIENTO**  
 Fdo.: {{REPRESENTANTE_ENCARGADO: nombre y cargo del representante}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable o por el delegado de protección de datos antes de su firma.  
-> 2. **Verificar el contenido mínimo vigente del artículo 28 del Reglamento (UE) 2016/679** y comprobar que el contrato lo cumple íntegramente. La omisión de cualquiera de sus elementos es un defecto que la autoridad de control detecta con facilidad.  
-> 3. **Comprobar la dirección del contrato:** si el despacho contrata a un proveedor que accederá a datos, el despacho es responsable y el proveedor encargado; si el despacho presta el servicio por cuenta de un cliente, es el despacho quien actúa como encargado. Determinar mal el rol invalida el documento entero.  
-> 4. **Contratos con todos los proveedores que accedan a datos**, incluidos los que no se perciben como tales: servicio de correo electrónico, almacenamiento en la nube, asesoría, informática, gestión documental, destrucción de papel, mensajería y transcripción.  
-> 5. **Transferencias internacionales:** si el tratamiento se ubica fuera del Espacio Económico Europeo, identificar el destino y la garantía aplicable, y verificar el régimen y las garantías vigentes antes de consignarlas.  
-> 6. **Subcontratación:** decidir expresamente si se autoriza, con qué régimen de información y de oposición, y con la obligación del encargado de imponer al subencargado las mismas obligaciones.  
-> 7. **Secreto profesional:** cuando el encargado accede a información de asuntos, el deber de confidencialidad debe reforzarse expresamente por su interacción con el secreto profesional del despacho, cuyo incumplimiento tiene consecuencias deontológicas propias.  
-> 8. **Plazos de notificación de brechas:** el plazo del encargado hacia el responsable debe ser sensiblemente **inferior** al que el responsable tiene frente a la autoridad de control; de lo contrario, el responsable no llega a tiempo.  
-> 9. **Auditoría:** un derecho de auditoría sin periodicidad ni procedimiento es papel mojado. Concretarlo.  
-> 10. **Acreditación de la supresión** a la terminación: exigir constancia documental, no una simple manifestación verbal.

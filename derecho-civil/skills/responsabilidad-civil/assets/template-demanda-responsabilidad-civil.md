@@ -1,12 +1,5 @@
 # DEMANDA DE RESPONSABILIDAD CIVIL — {{NOMBRE_DEMANDANTE}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de las normas verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento sustantivo: {{FUNDAMENTO_SUSTANTIVO_DEMANDA}}  
-> Fundamento procesal: Arts. 249 o 250, 253, 264.4.º y 399 de la Ley 1/2000, de Enjuiciamiento Civil.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 {{NOMBRE_PROCURADOR}}, Procurador de los Tribunales, en nombre y representación de {{NOMBRE_DEMANDANTE}}, mayor de edad, con {{TIPO_DOCUMENTO_DEMANDANTE}} {{DOCUMENTO_DEMANDANTE}} y domicilio en {{DOMICILIO_DEMANDANTE}}, según acredito con el poder que acompaño como Documento n.º 1, bajo la dirección del Letrado {{NOMBRE_LETRADO}}, ante el Juzgado comparezco y, como mejor proceda en Derecho, DIGO:
@@ -95,16 +88,3 @@ Documento n.º 2 — {{DOCUMENTO_2}}
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de las normas verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. **La demanda de responsabilidad civil está sujeta al requisito de procedibilidad del artículo 5 de la Ley Orgánica 1/2025:** la responsabilidad civil por daños no figura entre las materias exceptuadas de su apartado 2. Sin el documento que acredite el intento de negociación previa (artículo 264.4.º de la Ley de Enjuiciamiento Civil), la demanda no se admite.  
-> 4. **En un accidente de circulación se acumula un segundo requisito:** el artículo 7.8 del texto refundido de la Ley sobre responsabilidad civil y seguro en la circulación de vehículos a motor impide admitir a trámite las demandas que no acompañen los documentos que acrediten la oferta o la respuesta motivada o, si no se emitió, la reclamación previa al asegurador.  
-> 5. **La prescripción es la primera excepción que opondrá la parte demandada.** El plazo es de un año en la responsabilidad extracontractual del artículo 1902 del Código Civil (artículo 1968.2.º), de cinco años en la contractual (artículo 1964.2) y de dos años desde que se producen los daños en los vicios de la edificación (artículo 18.1 de la Ley 38/1999). Verifique el cómputo y la fehaciencia de cada acto interruptivo antes de presentar.  
-> 6. **Los daños personales de un hecho de la circulación se cuantifican obligatoriamente con el Anexo del citado texto refundido** (artículo 1.4), en las cuantías del ejercicio del accidente publicadas por Resolución de la Dirección General de Seguros y Fondos de Pensiones. Fuera de la circulación el sistema es solo orientativo y exige informe pericial propio.  
-> 7. **Los daños en los bienes no se cuantifican nunca con el baremo**, ni en circulación: se rigen por los artículos 1902 y siguientes del Código Civil.  
-> 8. Si el vehículo causante circulaba sin seguro obligatorio, no está identificado o su aseguradora está en liquidación, la reclamación se dirige al Consorcio de Compensación de Seguros por el procedimiento propio del artículo 11 del citado texto refundido, distinto del que sigue esta demanda.  
-> 9. Este documento no cubre la responsabilidad civil derivada de delito, la responsabilidad patrimonial de la Administración ni los daños de origen laboral, que se tramitan por vías distintas.

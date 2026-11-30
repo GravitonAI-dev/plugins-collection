@@ -1,10 +1,5 @@
 # COMUNICACIÓN DE MODIFICACIÓN SUSTANCIAL DE CONDICIONES DE TRABAJO — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -83,14 +78,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. Preaviso mínimo de **quince días** de antelación a la fecha de efectividad (artículo 41.3). El convenio colectivo puede ampliarlo. Una fecha de efectos anterior al vencimiento del preaviso vicia la medida.  
-> 3. La causa debe expresarse con datos concretos y conectarse con la medida adoptada. Una causa enunciada de forma genérica determina que la modificación se declare injustificada.  
-> 4. El derecho de rescisión indemnizada nace en las materias de las letras a), b), c), d) y f) del artículo 41.1. **No nace** en la letra e), sistema de trabajo y rendimiento.  
-> 5. Las condiciones establecidas en convenio colectivo estatutario **no** pueden modificarse por esta vía: su inaplicación exige el procedimiento del artículo 82.3.  
-> 6. Verificar el número de trabajadores afectados en los últimos noventa días: superados los umbrales del artículo 41.2, el cauce es el colectivo con periodo de consultas, y las medidas individuales que eludan el umbral son nulas.  
-> 7. La notificación simultánea a la representación legal de los trabajadores es preceptiva; su omisión es un defecto de la medida.

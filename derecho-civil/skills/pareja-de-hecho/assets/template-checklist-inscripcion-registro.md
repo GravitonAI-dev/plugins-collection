@@ -1,12 +1,5 @@
 # CHECKLIST DE INSCRIPCIÓN EN EL REGISTRO DE PAREJAS DE HECHO
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Normativa autonómica verificada: {{DENOMINACION_LEY_AUTONOMICA}} — {{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}}  
-> Normativa estatal verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Documento preparado para: {{NOMBRE_CONVIVIENTE_A}} y {{NOMBRE_CONVIVIENTE_B}}
-
----
-
 ## {{NUMERO_APARTADO_MARCO}}. Marco normativo aplicable
 
 **No existe ley estatal de parejas de hecho ni registro estatal.** La constitución de la pareja, sus requisitos y sus efectos dependen enteramente de la normativa de la comunidad autónoma de residencia.
@@ -80,13 +73,3 @@ La inscripción prueba que la pareja existe y desde cuando, pero **no regula nad
 Sin pacto, en caso de ruptura se aplican únicamente las reglas de la comunidad de bienes sobre lo que figure a nombre de ambos, y cualquier otra reclamación queda sujeta a prueba y a un resultado incierto.
 
 **Atención particular si uno de los dos aportó más dinero que el otro a un bien común.** El artículo 393 del Código Civil presume que las cuotas de los comuneros son iguales mientras no se pruebe lo contrario. Si la escritura atribuye el bien por mitades pero el dinero aportado no fue el mismo, **quien aportó de más soporta la carga de probarlo**, años después y con los justificantes que conserve. La forma de evitarlo es dejar constancia ahora, en un pacto de convivencia, de la cifra que aportó cada uno y del efecto que quieren darle: que genere un crédito exigible en la liquidación, que se ajuste la cuota de titularidad a la aportación real, o que se considere una liberalidad sin crédito alguno. Las tres opciones son válidas; lo que no lo es, y es la fuente habitual del litigio, es dejarlo sin decidir.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de actuar conforme a él.  
-> 2. La normativa autonómica se verificó el {{FECHA_VERIFICACION_NORMATIVA_AUTONOMICA}} en la fuente oficial enlazada en el primer apartado de este documento. Los requisitos de los registros autonómicos cambian con frecuencia: confirme la información en la sede del registro antes de presentar la solicitud.  
-> 3. Este checklist prepara la documentación y describe el trámite, pero **no tramita la inscripción**: la solicitud debe presentarla la propia pareja ante el registro competente.  
-> 4. La inscripción no equipara la pareja al matrimonio, no crea régimen económico y no atribuye por si sola derechos sucesorios ni prestaciones.  
-> 5. Los efectos fiscales de la inscripción dependen de la normativa autonómica y deben consultarse con un asesor fiscal.  
-> 6. Si los convivientes residen en comunidades autónomas distintas, si tienen vecindad civil distinta o si concurre algún elemento internacional, la determinación del registro competente y de la ley aplicable exige asesoramiento específico.

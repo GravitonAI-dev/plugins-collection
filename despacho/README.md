@@ -29,7 +29,6 @@ A diferencia del resto de plugins del catálogo, aquí el cliente del documento 
 - No sustituye el asesoramiento deontológico del colegio de adscripción.
 - No cubre poderes preventivos ni medidas de apoyo a personas con discapacidad, que corresponden a `derecho-civil:medidas-apoyo-discapacidad`, ni poderes mercantiles de representación orgánica.
 - No presenta ni comunica nada ante ninguna autoridad, colegio ni organismo.
-- No da opinión jurídica concreta: el output es siempre un DRAFT para revisión por el profesional responsable.
 
 ---
 
@@ -41,7 +40,7 @@ Formaliza el encargo antes de iniciar la actuación. Recorre las modalidades ret
 
 Invocación: `/despacho:hoja-encargo`
 
-Output: hoja de encargo profesional, presupuesto de honorarios, hoja de encargo con retribución vinculada al resultado, o comunicación de finalización del encargo, en markdown, DRAFT.
+Output: hoja de encargo profesional, presupuesto de honorarios, hoja de encargo con retribución vinculada al resultado, o comunicación de finalización del encargo, en markdown.
 
 Qué NO hace: no reclama honorarios impagados ni redacta documentos del asunto.
 
@@ -51,7 +50,7 @@ Factura y reclama. Comprueba primero la hoja de encargo, el ámbito del asunto y
 
 Invocación: `/despacho:minuta-jura-cuentas`
 
-Output: minuta de honorarios, requerimiento previo de pago, solicitud de jura de cuentas del artículo 35, o alegaciones frente a la impugnación de la minuta, en markdown, DRAFT.
+Output: minuta de honorarios, requerimiento previo de pago, solicitud de jura de cuentas del artículo 35, o alegaciones frente a la impugnación de la minuta, en markdown.
 
 Qué NO hace: no pacta los honorarios, ni insta la jura de cuentas por honorarios de asesoramiento extrajudicial, supuesto en que deriva a las vías civiles.
 
@@ -61,7 +60,7 @@ Genera los instrumentos de representación en los tres regímenes —civil, soci
 
 Invocación: `/despacho:poder-representacion`
 
-Output: minuta de poder general para pleitos, minuta de poder especial, solicitud de apoderamiento apud acta, designación de representación en el orden social, o autorización de representación administrativa, en markdown, DRAFT.
+Output: minuta de poder general para pleitos, minuta de poder especial, solicitud de apoderamiento apud acta, designación de representación en el orden social, o autorización de representación administrativa, en markdown.
 
 Qué NO hace: la minuta de poder no es la escritura; corresponde al notario autorizante la forma del instrumento y la valoración de la capacidad y de la suficiencia de facultades.
 
@@ -71,7 +70,7 @@ Documenta la diligencia debida. Su primera función es de delimitación: la suje
 
 Invocación: `/despacho:prevencion-blanqueo`
 
-Output: ficha de identificación del cliente, declaración de titularidad real, lista de comprobación de diligencia debida, o informe interno de examen especial, en markdown, DRAFT.
+Output: ficha de identificación del cliente, declaración de titularidad real, lista de comprobación de diligencia debida, o informe interno de examen especial, en markdown.
 
 Qué NO hace: no genera la comunicación por indicio, no diseña el sistema de prevención del despacho, y tiene prohibido sugerir formas de eludir las obligaciones de diligencia debida.
 
@@ -81,7 +80,7 @@ Genera el paquete de cumplimiento en protección de datos, atendiendo a las part
 
 Invocación: `/despacho:proteccion-datos-despacho`
 
-Output: registro de actividades de tratamiento, contrato de encargado de tratamiento, cláusula informativa, compromiso de confidencialidad del personal, o registro y análisis de brecha de seguridad, en markdown, DRAFT.
+Output: registro de actividades de tratamiento, contrato de encargado de tratamiento, cláusula informativa, compromiso de confidencialidad del personal, o registro y análisis de brecha de seguridad, en markdown.
 
 Qué NO hace: no realiza la evaluación de impacto, no decide sobre la notificación de una brecha —documenta el análisis y deriva— ni sustituye al delegado de protección de datos.
 

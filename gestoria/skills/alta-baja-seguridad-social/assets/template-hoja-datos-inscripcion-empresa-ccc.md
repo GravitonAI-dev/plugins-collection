@@ -1,11 +1,5 @@
 # HOJA DE DATOS — INSCRIPCIÓN DE EMPRESA Y CÓDIGO DE CUENTA DE COTIZACIÓN (MODELO TA.6) — {{NOMBRE_EMPLEADOR}}
 
-> **DRAFT — para revisión por un gestor o asesor laboral antes de su presentación. No constituye asesoramiento laboral.**
-> Modelo y plazos verificados en la TGSS: {{FECHA_VERIFICACION}}
-> Trámite previo: sin CCC no puede darse de alta a ningún trabajador.
-
----
-
 ## ORGANISMO Y TRÁMITE
 
 | Campo | Valor |
@@ -48,11 +42,3 @@
 - [ ] Actividad económica (CNAE) para determinar el epígrafe de cotización por accidentes.
 - [ ] Inscripción tramitada ANTES del alta del primer trabajador.
 - [ ] En baja del CCC: baja previa de todos los trabajadores en ese código.
-
----
-
-> **Advertencias:**
-> 1. Esta hoja de datos es un DRAFT. Debe revisarse por un gestor o asesor laboral antes de tramitar la inscripción.
-> 2. Modelo y plazos verificados: {{FECHA_VERIFICACION}}.
-> 3. La inscripción y la apertura del CCC son previas al alta de trabajadores: sin CCC no puede darse de alta a nadie.
-> 4. La baja del CCC exige haber tramitado antes la baja de todos los trabajadores de ese código.

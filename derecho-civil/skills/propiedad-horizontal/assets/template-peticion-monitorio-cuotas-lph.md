@@ -1,12 +1,5 @@
 # PETICIÓN INICIAL DE PROCESO MONITORIO (CUOTAS DE COMUNIDAD) — {{NOMBRE_COMUNIDAD}} contra {{NOMBRE_DEUDOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LPH y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento: artículo 21 de la Ley 49/1960, de 21 de julio, sobre propiedad horizontal, y artículos 812.2.2º y 813 de la Ley 1/2000, de Enjuiciamiento Civil.  
-> Basado en la estructura del Modelo Normalizado de Proceso Monitorio Civil del CGPJ, adaptada al monitorio especial de comunidades de propietarios.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 En {{LUGAR}}, a {{FECHA_PETICION}}
@@ -69,15 +62,3 @@ Firma del representante de la comunidad:
 
 ___________________________  
 {{NOMBRE_REPRESENTANTE_COMUNIDAD}}, {{CARGO_REPRESENTANTE_COMUNIDAD}}
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la normativa verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Deben acompañarse la certificación del acuerdo de liquidación y el documento que acredite su notificación al deudor (artículo 21.3 de la Ley de Propiedad Horizontal). Sin ellos la petición no se admite.  
-> 4. La competencia puede elegirse entre el domicilio del deudor y el lugar de la finca (artículo 813 de la Ley de Enjuiciamiento Civil). No cabe sumisión a otro fuero.  
-> 5. No son preceptivos abogado ni procurador para la petición inicial (artículos 23.2.1º y 31.2.1º de la Ley de Enjuiciamiento Civil), pero si se utilizan, sus honorarios y derechos son repercutibles al deudor (artículo 21.5 de la Ley de Propiedad Horizontal).  
-> 6. Si el deudor se opone: hasta 15.000 euros el asunto sigue por los trámites del juicio verbal; por encima, la comunidad debe presentar demanda de juicio ordinario en el plazo de UN MES desde el traslado de la oposición, so pena de sobreseimiento con costas (artículo 818 de la Ley de Enjuiciamiento Civil).  
-> 7. Formulada oposición, cabe pedir el embargo preventivo sin caución (artículo 21.4 de la Ley de Propiedad Horizontal).  
-> 8. Pueden acumularse las cuotas que venzan después de presentada la petición, previa nueva certificación del acuerdo aprobatorio de la liquidación.  
-> 9. La exigencia del intento previo de un medio adecuado de solución de controversias en el monitorio no está resuelta de forma unánime desde la Ley Orgánica 1/2025. Conservar la acreditación de la notificación de la deuda y de cualquier requerimiento previo, y confirmar el criterio del juzgado competente.

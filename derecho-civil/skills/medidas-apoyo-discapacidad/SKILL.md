@@ -56,14 +56,15 @@ inputs:
   - dictamen_pericial: autor, fecha y contenido del dictamen social y sanitario
   - interesados: cónyuge o pareja, descendientes, ascendientes y hermanos que deben ser citados
 outputs:
-  - minuta_poder_preventivo: minuta de escritura de medidas de apoyo voluntarias y poder preventivo en markdown, DRAFT
-  - solicitud_autorizacion_guarda_hecho: solicitud de autorización judicial al guardador de hecho en markdown, DRAFT
-  - demanda_curatela: solicitud de provisión judicial de medidas de apoyo con constitución de curatela en markdown, DRAFT
+  - minuta_poder_preventivo: minuta de escritura de medidas de apoyo voluntarias y poder preventivo en markdown
+  - solicitud_autorizacion_guarda_hecho: solicitud de autorización judicial al guardador de hecho en markdown
+  - demanda_curatela: solicitud de provisión judicial de medidas de apoyo con constitución de curatela en markdown
 references:
   - references/curatela-designacion-actos-y-control.md
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/sistema-apoyos-ley-8-2021.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-curatela.md
   - assets/template-minuta-poder-preventivo.md
@@ -71,8 +72,6 @@ assets:
 ---
 
 # Provisión de Medidas de Apoyo a Personas con Discapacidad
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -317,7 +316,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

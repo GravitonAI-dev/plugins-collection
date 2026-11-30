@@ -1,11 +1,5 @@
 # DEMANDA DE MODIFICACIÓN DE MEDIDAS — EXTINCIÓN DE LA PENSIÓN DE ALIMENTOS — {{NOMBRE_SOLICITANTE}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su presentación o firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Procedimiento del artículo 775 de la Ley de Enjuiciamiento Civil.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA {{NUMERO_JUZGADO_ORIGEN}} DE {{PARTIDO_JUDICIAL}}
 
 Procedimiento de origen: {{TIPO_PROCEDIMIENTO_ORIGEN}} nº {{NUMERO_PROCEDIMIENTO_ORIGEN}}
@@ -54,15 +48,3 @@ Es justicia que pido en {{LUGAR}}, a {{FECHA_ESCRITO}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su presentación.  
-> 2. Versión del Código Civil y de la LEC verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. **La pensión se sigue debiendo íntegramente hasta que la extinción sea acordada por resolución judicial.** Dejar de pagar por cuenta propia genera una deuda ejecutable (Art. 148 CC y Art. 776 LEC) y puede tener consecuencias penales. El requerimiento extrajudicial previo no autoriza a suspender el pago.  
-> 4. La mayoría de edad del hijo NO extingue por si sola la pensión: el hijo mayor que convive en el domicilio familiar y carece de ingresos propios conserva el derecho a alimentos (Art. 93, párrafo segundo, CC).  
-> 5. Por regla general la extinción no tiene efectos retroactivos a fechas anteriores a la interposición de la demanda (Art. 148 CC). La práctica de las Audiencias Provinciales no es uniforme sobre si rige desde la demanda o desde la sentencia: verificar el criterio de la Audiencia competente.  
-> 6. En la vía contenciosa, la parte demandada puede formular reconvención con la contestación (Art. 770, regla 2.ª, letra d) LEC).  
-> 7. Sin acreditar el intento previo de un medio adecuado de solución de controversias (Art. 5 LO 1/2025 y Art. 264.4.º LEC), la demanda contenciosa puede ser inadmitida.  
-> 8. Si existe violencia de género, la competencia corresponde a la Sección de Violencia sobre la Mujer (Art. 89.6.c) y 89.7 LOPJ; Art. 44 LO 1/2004) y está vedado todo MASC (Art. 89.9 LOPJ): este modelo NO es aplicable.

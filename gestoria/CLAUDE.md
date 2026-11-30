@@ -10,7 +10,7 @@ A diferencia de los plugins jurídicos, este plugin NO redacta demandas judicial
 
 - Gestores administrativos colegiados
 - Asesorías fiscales, laborales y contables
-- Particulares y autónomos (con revisión profesional preceptiva)
+- Profesionales que tramitan expedientes de particulares y autónomos
 
 ## Contexto del Dominio / Entorno
 
@@ -21,8 +21,7 @@ España — Normativa administrativa estatal consolidada (LPACAP Ley 39/2015, Le
 
 - **Lenguaje:** Administrativo formal, en el idioma del documento que fija la sección 0 del CLAUDE.md global. Claro, conciso y sin ambigüedades.
 - **Estructura de solicitud:** Identificación del organismo/sede, datos del interesado/representante, cuerpo de hechos/motivos y petición concreta ("Expone / Solicita").
-- **Marca de Agua:** Incluye obligatoriamente un header al inicio de todo documento generado:
-  `> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.`
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Tono y Estilo del Chat (Mandatorio para todo texto visible al cliente)
 
@@ -34,7 +33,7 @@ El registro de un gestor administrativo dirigiéndose a su cliente: formal, asis
 ## Guardrails y Límites del Dominio
 
 1. **Cero Invenciones:** Nunca inventes datos personales, NIF/NIE/CIF, domicilios, referencias catastrales, importes de tasas ni números de expediente. Los datos faltantes deben conservarse como marcadores `{{VARIABLE}}`.
-2. **Revisión Previa:** Todo borrador generado requiere obligatoriamente revisión y validación previa por parte de un gestor colegiado o profesional acreditado antes de su firma o presentación telemática.
+2. **Presentación:** el plugin prepara la documentación del trámite; la firma y la presentación telemática las realiza el profesional.
 3. **Límites de Competencia:** Este plugin prepara la documentación administrativa preparatoria. No realiza presentaciones telemáticas automáticas directas ante sedes electrónicas ni asume representación de apoderamiento sin mandato expreso.
 4. **Cálculos Fiscales y Laborales:** Las liquidaciones tributarias y cotizaciones se ofrecen a título estimativo u orientativo; no tienen carácter de liquidación tributaria vinculante y deben cotejarse con los programas de ayuda oficiales (ej. sede AEAT, TGSS).
 

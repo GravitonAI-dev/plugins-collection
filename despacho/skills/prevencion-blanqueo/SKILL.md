@@ -51,14 +51,15 @@ inputs:
   - origen_de_fondos: información sobre el origen de los fondos y del patrimonio, cuando resulte exigible
   - proposito_relacion: propósito e índole prevista de la relación de negocios y actividad del cliente
 outputs:
-  - ficha_identificacion: ficha de identificación formal en markdown, DRAFT, para su conservación en el expediente
-  - documentacion_diligencia_debida: declaración de titularidad real, lista de comprobación o informe de examen especial en markdown, DRAFT
+  - ficha_identificacion: ficha de identificación formal en markdown, para su conservación en el expediente
+  - documentacion_diligencia_debida: declaración de titularidad real, lista de comprobación o informe de examen especial en markdown
 references:
   - references/fuentes-y-normativa-blanqueo.md
   - references/sujecion-del-profesional-y-exencion-legal.md
   - references/diligencia-debida-y-titularidad-real.md
   - references/abstencion-comunicacion-y-prohibicion-de-revelacion.md
   - references/conservacion-y-control-interno.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/checklist-diligencia-debida.md
   - assets/template-declaracion-titularidad-real.md
@@ -67,8 +68,6 @@ assets:
 ---
 
 # Generar la Documentación de Diligencia Debida
-
-> DRAFT — para revisión por el profesional responsable o por el responsable de cumplimiento del despacho antes de su uso y conservación. No constituye asesoramiento en materia de cumplimiento normativo ni dictamen vinculante.
 
 ---
 
@@ -253,7 +252,6 @@ Anuncios fijos:
 ```
 
 ### Advertencias Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por el profesional responsable o por el responsable de cumplimiento antes de su uso y conservación.
 - **Momento de la identificación:** debe practicarse con carácter previo al establecimiento de la relación de negocios o a la ejecución de la operación, en los términos legalmente previstos.
 - **Imposibilidad de completar la diligencia debida:** si el cliente no facilita la información exigible, la ley prevé la abstención de establecer la relación o de ejecutar la operación, y en su caso la terminación de la relación. Verificar el régimen vigente y consultar al responsable de cumplimiento.
 - **Conservación:** durante el plazo legalmente establecido, con las medidas de seguridad aplicables. Verificar el plazo vigente.
@@ -261,6 +259,8 @@ Anuncios fijos:
 - **Protección de datos:** la documentación de diligencia debida contiene datos personales y su tratamiento debe reflejarse en el registro de actividades del despacho, con base jurídica en el cumplimiento de una obligación legal. Ofrecer la skill `proteccion-datos-despacho`.
 - **Formación y control interno:** las obligaciones de control interno, manual de prevención, designación de representante y formación tienen su propio régimen, con particularidades según el tamaño del sujeto obligado. Verificarlo y consultar a especialista.
 - **Este documento no es un dictamen de cumplimiento.** El despacho debe contar con asesoramiento especializado para el diseño de su sistema de prevención.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -275,4 +275,4 @@ Anuncios fijos:
 7. **Cero invención de identidades y estructuras:** no inventar titulares reales, porcentajes de participación, orígenes de fondos, números de documento ni datos registrales. Lo no aportado permanece como marcador con su nombre propio de plantilla, y se indica al usuario qué documentación debe obtener.
 8. **Cero asesoramiento de evasión:** está ESTRICTAMENTE PROHIBIDO sugerir formas de eludir las obligaciones de diligencia debida, de fraccionar operaciones, de opacar la titularidad real o de evitar la sujeción. Si la petición del usuario apunta en esa dirección, rechazarla, explicar la obligación legal y ofrecer el camino de cumplimiento.
 9. **No es un dictamen de cumplimiento:** hacer constar siempre que el diseño del sistema de prevención del despacho exige asesoramiento especializado.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

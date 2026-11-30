@@ -1,11 +1,5 @@
 # CONVENIO REGULADOR DE {{TIPO_RUPTURA}} DE MUTUO ACUERDO
 
-> **DRAFT — para revisión por un abogado antes de su presentación o firma. No constituye asesoramiento jurídico.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_CC}}  
-> Contenido conforme al artículo 90 del Código Civil.
-
----
-
 En {{LUGAR}}, a {{FECHA_CONVENIO}}
 
 ## REUNIDOS
@@ -43,11 +37,3 @@ ___________________________
 Firma de {{NOMBRE_CONYUGE_2}}:
 
 ___________________________
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación o firma.  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_CC}}.  
-> 3. El convenio no produce plenos efectos hasta su aprobación por sentencia (vía judicial) o su formalización ante notario o Letrado de la Administración de Justicia (vía extrajudicial).  
-> 4. Con hijos menores o con discapacidad dependientes, la vía es judicial y el Ministerio Fiscal informa sobre las medidas que les afectan (Art. 777 LEC).  
-> 5. No se aprobaran cláusulas dañinas para los hijos ni gravemente perjudiciales para un cónyuge (Art. 90.2 CC).

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # MINUTA DE ESCRITURA DE EXTINCIÓN DE CONDOMINIO
 
 Documento preparatorio dirigido a la notaría. El notario autorizante adaptará la redacción, practicará las advertencias legales y completará los datos de protocolo.

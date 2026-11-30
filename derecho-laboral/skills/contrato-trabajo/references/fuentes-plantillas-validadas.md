@@ -70,4 +70,4 @@ El Servicio Público de Empleo Estatal publica los modelos oficiales de contrato
 
 ## Estilo de redacción
 
-Principios aplicados en los assets: estructura clásica de contrato con REUNIDOS, EXPONEN y CLÁUSULAS numeradas en ordinales; causa de temporalidad expresada en el expositivo y reiterada en la cláusula de duración, de modo que no pueda desgajarse; cláusulas de confidencialidad, protección de datos y prevención de riesgos en todas las modalidades; bloque final de advertencias dirigido al profesional que revisa, con las obligaciones de formalización y sus plazos.
+Principios aplicados en los assets: estructura clásica de contrato con REUNIDOS, EXPONEN y CLÁUSULAS numeradas en ordinales; causa de temporalidad expresada en el expositivo y reiterada en la cláusula de duración, de modo que no pueda desgajarse; cláusulas de confidencialidad, protección de datos y prevención de riesgos en todas las modalidades; indicaciones de entrega dirigidas al profesional, que se comunican en el chat y no se escriben en el documento, con las obligaciones de formalización y sus plazos.

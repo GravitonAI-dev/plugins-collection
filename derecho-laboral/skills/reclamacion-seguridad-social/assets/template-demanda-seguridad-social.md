@@ -1,11 +1,5 @@
 # DEMANDA EN MATERIA DE PRESTACIONES DE SEGURIDAD SOCIAL — {{NOMBRE_DEMANDANTE: nombre y apellidos}} contra {{ENTIDAD_DEMANDADA: denominación de la entidad gestora demandada}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Plazo: 30 días desde la notificación de la resolución de la reclamación previa, o desde su desestimación por silencio — fecha límite calculada: {{FECHA_LIMITE_DEMANDA: fecha (DD/MM/AAAA)}}  
-> Proceso **exceptuado del intento de conciliación previa** (artículo 64 de la Ley 36/2011). Vía previa administrativa **agotada**.
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**
 
 {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}, {{CONDICION_REPRESENTANTE_PROCESAL: condición: abogado, procurador o graduado social}}, con número de colegiado {{NUMERO_COLEGIADO: número de colegiado}} y domicilio a efectos de notificaciones en {{DOMICILIO_NOTIFICACIONES: domicilio completo}}, en nombre y representación de **{{NOMBRE_DEMANDANTE: nombre y apellidos}}**, mayor de edad, con DNI/NIE {{DNI_DEMANDANTE: DNI/NIE}}, número de afiliación a la Seguridad Social {{NAF_DEMANDANTE: número de afiliación a la Seguridad Social}} y domicilio en {{DOMICILIO_DEMANDANTE: domicilio completo}}, según acredito mediante {{TITULO_REPRESENTACION: título que acredita la representación}}, ante el Juzgado comparezco y como mejor proceda en Derecho
@@ -120,17 +114,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}
 **ÚLTIMO OTROSÍ DIGO:** que esta parte designa como domicilio a efectos de notificaciones el indicado en el encabezamiento, y {{MENCION_JUSTICIA_GRATUITA: mención sobre el derecho a la asistencia jurídica gratuita}}.
 
 **SUPLICO AL JUZGADO** que así lo acuerde.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **La reclamación administrativa previa es requisito inexcusable:** debe acreditarse su resolución expresa o su desestimación por silencio. Sin ella la demanda no se admite.  
-> 3. **Plazo de treinta días** desde la notificación de la resolución de la reclamación previa o desde que deba entenderse denegada por silencio. Verificar el plazo vigente antes de presentar.  
-> 4. **No procede papeleta de conciliación** en esta materia, y presentarla no suspende ningún plazo.  
-> 5. **Codemandados:** valorar la llamada de la mutua colaboradora, de la empresa y de la Tesorería General de la Seguridad Social según la controversia —determinación de contingencia, responsabilidad empresarial por falta de cotización, recargo de prestaciones—. Una demanda dirigida solo contra la entidad gestora puede resultar insuficiente.  
-> 6. **La reclamación del expediente administrativo es esencial:** el informe médico de síntesis y el dictamen propuesta contienen la valoración que se combate, y sin ellos la impugnación es ciega.  
-> 7. **Los grados de incapacidad y sus definiciones deben verificarse en el texto vigente y en su régimen transitorio** antes de invocarlos: la regulación formalmente en vigor puede remitir a la anterior.  
-> 8. Verificar las magnitudes del ejercicio —base reguladora, porcentajes, topes, salario mínimo interprofesional, indicador público de renta de efectos múltiples— en la normativa del año, sin consignarlas de memoria.  
-> 9. **No citar jurisprudencia sin verificarla** en la misma sesión de redacción.  
-> 10. Acompañar tantas copias como partes demandadas y conservar el justificante de presentación con su fecha.

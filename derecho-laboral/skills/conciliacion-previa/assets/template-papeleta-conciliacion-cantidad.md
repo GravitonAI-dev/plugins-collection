@@ -1,11 +1,5 @@
 # PAPELETA DE CONCILIACIÓN POR RECLAMACIÓN DE CANTIDAD
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Organismo de presentación: {{ORGANISMO_CONCILIACION: denominación exacta del servicio de conciliación competente}}  
-> Plazo de prescripción: 1 año desde el devengo de cada concepto — fecha límite calculada para el concepto más antiguo: {{FECHA_LIMITE_PRESCRIPCION: fecha (DD/MM/AAAA)}}
-
----
-
 **AL {{ORGANISMO_CONCILIACION: denominación exacta del servicio de conciliación competente}}**
 
 ## DATOS DEL SOLICITANTE
@@ -67,14 +61,3 @@ En {{LUGAR_PRESENTACION: localidad}}, a {{FECHA_PRESENTACION: fecha (DD/MM/AAAA)
 
 Fdo.: {{NOMBRE_SOLICITANTE: nombre y apellidos}}  
 DNI/NIE {{DNI_SOLICITANTE: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su presentación.  
-> 2. **Prescripción de un año** desde el día en que la acción pudiera ejercitarse, para cada concepto por separado (artículo 59.1 y 59.2 del Estatuto de los Trabajadores). Los conceptos devengados hace más de un año están prescritos: revisar el desglose antes de presentar.  
-> 3. La presentación de esta papeleta **interrumpe** la prescripción. Una reclamación extrajudicial fehaciente previa —burofax con certificación de texto y acuse de recibo— también la interrumpe y es útil cuando el plazo aprieta.  
-> 4. **Desglosar siempre por conceptos y periodos, con su cálculo.** Una reclamación de cantidad global y sin desglose es difícil de sostener y facilita la oposición.  
-> 5. Acompañar al acto de conciliación las nóminas, el contrato, el convenio aplicable, los registros de jornada y cualquier otro documento acreditativo de las cantidades reclamadas.  
-> 6. Si concurre grupo de empresas, contrata, subcontrata, empresa de trabajo temporal o sucesión de empresa, dirigir la papeleta contra **todas** las posibles responsables solidarias.  
-> 7. Conservar copia sellada con su fecha de presentación y la certificación del acto: ambos documentos deben acompañarse a la demanda.

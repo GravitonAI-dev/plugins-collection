@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # DEMANDA DE DIVISIÓN DE LA COSA COMÚN
 
 **AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}**

@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # ACUERDO TRANSACCIONAL
 
 **Alcanzado en el marco de un medio adecuado de solución de controversias — Ley Orgánica 1/2025**

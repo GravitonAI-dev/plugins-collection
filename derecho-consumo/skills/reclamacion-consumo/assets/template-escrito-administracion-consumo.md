@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # ESCRITO ANTE LA ADMINISTRACIÓN DE CONSUMO
 
 **A la {{ORGANISMO_CONSUMO: denominación exacta del organismo competente, verificada: dirección general de consumo autonómica u oficina municipal de información al consumidor}}**
@@ -56,5 +54,3 @@ Fdo.: {{NOMBRE_INTERESADO: nombre y apellidos}}
 
 **Forma de presentación:** {{FORMA_PRESENTACION: registro electrónico, registro presencial, oficina de correos u otra vía verificada}}
 **Justificante conservado:** {{REFERENCIA_JUSTIFICANTE: número de registro de entrada o referencia del justificante}}
-
-> **Advertencia.** La reclamación ante la administración de consumo no sustituye a la reclamación judicial de la cantidad ni interrumpe indefinidamente el plazo de prescripción de la acción civil. Si el asunto no se resuelve, valore la vía judicial dentro de plazo.

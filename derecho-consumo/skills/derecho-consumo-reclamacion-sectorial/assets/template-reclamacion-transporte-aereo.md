@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # RECLAMACIÓN A COMPAÑÍA AÉREA
 
 **DESTINATARIO:** {{RAZON_SOCIAL_COMPANIA}}

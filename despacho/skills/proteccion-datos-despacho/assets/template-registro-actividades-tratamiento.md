@@ -1,9 +1,5 @@
 # REGISTRO DE ACTIVIDADES DE TRATAMIENTO
 
-> **DRAFT — para revisión por el profesional responsable o por el delegado de protección de datos antes de su uso. Documento exigido por el Reglamento (UE) 2016/679. No constituye dictamen de cumplimiento.**
-
----
-
 ## 1. Identificación del responsable del tratamiento
 
 | Dato | Contenido |
@@ -178,17 +174,3 @@
 Elaborado por: {{NOMBRE_ELABORADOR: nombre y apellidos}}  
 Revisado por: {{NOMBRE_REVISOR: nombre y apellidos}}  
 Fecha: {{FECHA_ELABORACION: fecha (DD/MM/AAAA)}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable o por el delegado de protección de datos antes de su uso.  
-> 2. **El despacho debe llevar registro de actividades.** Aunque el Reglamento exime a determinadas organizaciones por su tamaño, la excepción no alcanza a quien trata datos de forma no ocasional o trata categorías especiales de datos, circunstancias que concurren de ordinario en un despacho. **Verificar el alcance de la excepción en el texto vigente.**  
-> 3. **El consentimiento no es la base jurídica por defecto.** La relación con el cliente se funda en la ejecución del contrato y en el cumplimiento de obligaciones legales; los datos de terceros del asunto, en el interés legítimo o en la obligación legal; el personal, en el contrato y la obligación legal; la diligencia debida, en la obligación legal. Invocar el consentimiento donde no corresponde permite su retirada para un tratamiento que no dependía de la voluntad del interesado.  
-> 4. **La diligencia debida en prevención del blanqueo es una actividad diferenciada**, con finalidad, base jurídica, plazo y limitación de uso propios. No confundirla con la gestión ordinaria de clientes.  
-> 5. **Plazos de conservación concretos**, con su fundamento. "El tiempo necesario" no es un plazo.  
-> 6. **Categorías especiales y datos penales:** su tratamiento es cotidiano en un despacho. Verificar los preceptos aplicables, incluida la previsión específica de la Ley Orgánica 3/2018 sobre el tratamiento por abogados y procuradores de datos relativos a condenas e infracciones penales.  
-> 7. **Transferencias internacionales:** un servicio en la nube de proveedor no europeo es una transferencia internacional aunque no se perciba como tal. Identificar destino y garantía aplicable.  
-> 8. **Consignar solo medidas de seguridad realmente implantadas.** Declarar medidas inexistentes agrava la posición del despacho ante una brecha.  
-> 9. **Documento vivo:** actualizarlo cuando cambien actividades, proveedores o plazos, y fijar una revisión periódica.  
-> 10. Verificar si alguna actividad exige **evaluación de impacto** o la designación obligatoria de **delegado de protección de datos**.

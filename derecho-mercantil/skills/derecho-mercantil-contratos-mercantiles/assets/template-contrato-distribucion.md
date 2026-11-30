@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
-
 # CONTRATO DE DISTRIBUCIÓN
 
 En {{LUGAR_FIRMA}}, a {{FECHA_FIRMA}}.

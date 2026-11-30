@@ -73,9 +73,9 @@ inputs:
   - informacion_solicitada: información o documentación concreta que se solicita y formato preferido
   - prueba: documentos, fotografías, informes y testigos que se aportan
 outputs:
-  - recurso_administrativo: recurso de alzada o de reposición con solicitud de suspensión, DRAFT
-  - reclamacion_responsabilidad_patrimonial: reclamación de responsabilidad patrimonial con valoración del daño, DRAFT
-  - solicitud_acceso_informacion: solicitud de acceso a la información pública y su reclamación, DRAFT
+  - recurso_administrativo: recurso de alzada o de reposición con solicitud de suspensión
+  - reclamacion_responsabilidad_patrimonial: reclamación de responsabilidad patrimonial con valoración del daño
+  - solicitud_acceso_informacion: solicitud de acceso a la información pública y su reclamación
   - checklist_plazos: cómputo de plazos, efectos del silencio y vía posterior que queda abierta
 references:
   - references/lpacap-recursos-silencio-y-plazos.md
@@ -88,8 +88,6 @@ assets:
 ---
 
 # Recursos Administrativos, Responsabilidad Patrimonial y Acceso a la Información
-
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
 
 ---
 
@@ -254,7 +252,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

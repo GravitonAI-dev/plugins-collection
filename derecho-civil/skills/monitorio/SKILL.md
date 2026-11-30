@@ -39,14 +39,15 @@ inputs:
   - partido_judicial: domicilio del deudor a efectos de competencia (Art. 813)
   - masc_intentado: si se ha intentado un medio adecuado de solución de controversias (sí / no)
 outputs:
-  - peticion_monitorio: petición inicial de proceso monitorio en markdown, DRAFT
-  - burofax_requerimiento: opcional, burofax de requerimiento previo en markdown, DRAFT
+  - peticion_monitorio: petición inicial de proceso monitorio en markdown
+  - burofax_requerimiento: opcional, burofax de requerimiento previo en markdown
 references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/lec-documentos-acreditativos-deuda.md
   - references/lec-proceso-monitorio-812-818.md
   - references/masc-requisito-procedibilidad-lo1-2025.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-burofax-requerimiento-previo-masc.md
   - assets/template-peticion-inicial-monitorio-rentas.md
@@ -54,8 +55,6 @@ assets:
 ---
 
 # Generar Petición de Proceso Monitorio
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -226,7 +225,10 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

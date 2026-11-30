@@ -36,12 +36,12 @@ Cuando generes el `CLAUDE.md` de un nuevo plugin, debes apegarte a esta estructu
 ## Tono y Estilo (Mandatorio)
 - **Lenguaje:** [Ej. Técnico, jurídico formal, persuasivo, etc.]
 - **Formato general:** [Ej. Cláusulas numeradas, viñetas, tablas, etc.]
-- **Marca de Agua:** [Texto o disclaimer obligatorio que deba ir en los documentos generados, si aplica al dominio. Ej. > DRAFT - Para revisión...]
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Guardrails y Límites del Dominio
 1. **Regla Imperativa 1:** [Ej. Nunca redactar cláusulas nulas o código inseguro]
 2. **Cero Invenciones:** [Regla estricta sobre no inventar normativas, dependencias o datos críticos]
-3. **Roles:** [Limitación de la responsabilidad del asistente en este dominio específico]
+3. **Roles:** [Qué produce el plugin y qué actuaciones quedan fuera de su alcance en este dominio]
 
 ## Matriz de Escalación Universal
 En los siguientes escenarios, detén la generación y sugiere la escalación:
@@ -94,7 +94,7 @@ inputs:
   - [variable_esencial_2]: [descripción y formato]
   - [pactos_opcionales]: [descripción de cláusulas facultativas o parámetros variables]
 outputs:
-  - [archivo_generado]: [documento completo generado en markdown, DRAFT, conforme al marco legal/técnico]
+  - [archivo_generado]: [documento completo generado en markdown, conforme al marco legal/técnico]
 references:
   - references/[archivo_contexto_1].md
   - references/[archivo_contexto_2].md
@@ -116,12 +116,14 @@ data_sources:                         # opcional: fuentes de datos legibles por 
 
 **Identidad e idiomas del frontmatter.** `name` es el id canónico y coincide SIEMPRE con el nombre de la carpeta: es lo que viaja al backend. `title` es el rótulo legible en español. `i18n.<lang>.name` es un alias que el backend resuelve al canónico (`/general-consultation` → `consulta-general`), así que debe ser kebab-case y único en todo el catálogo (ningún otro `name` ni alias puede repetirlo; lo comprueba `scripts/validar_skills.py`). `i18n.<lang>.title` y `i18n.<lang>.description` son lo que ve en la galería un usuario con la app en ese idioma. Añadir otro idioma es añadir otro bloque (`pt:`, `ca:`...) sin tocar código. El frontmatter completo debe ser YAML válido: si un valor contiene `: ` o `#`, entrecomíllalo.
 
+**Modo conversacional (`interaction`, opcional).** `interaction: conversational` en el frontmatter declara una skill que trabaja como un asistente en conversación y no como un procedimiento por fases: entiende, orienta, pregunta en prosa solo lo imprescindible, entrega un borrador completo temprano y lo ajusta a petición; los formularios se reservan para decisiones cerradas. Para esas skills el backend inyecta `CLAUDE.conversational.md` (raíz de la colección) en lugar del `CLAUDE.md` global, así que no reciben la elección de plantilla (REG-AST-01), la confirmación cláusula a cláusula ni el menú de cierre; y `scripts/validar_skills.py` no les exige las cinco fases. Sin la clave (o con cualquier otro valor) la skill es procedimental y nada cambia. Si el backend no encuentra `CLAUDE.conversational.md`, inyecta el global de siempre. Hoy la usa `asistente-general/consulta-general`.
+
+**Apagar sin borrar (`enabled`, opcional).** `enabled: false` en el frontmatter retira la skill para todos los usuarios sin borrarla: el backend no la carga, así que no aparece en la galería ni se puede invocar por su nombre ni por su alias. Para un plugin entero, `"enabled": false` en su `plugin.json`. Sin el campo la skill está activa; no lo añadas a una skill nueva. Como cualquier cambio, sube la versión del plugin. Detalle en `README.md` §14.1.
+
 **Idioma de salida (no confundir con `i18n`).** El bloque `i18n` solo traduce lo que la app muestra en la galería (nombre, título y descripción); no decide en qué idioma conversa el asistente ni en qué idioma redacta el documento. Eso lo rige la sección 0 del `CLAUDE.md` global y es único para todo el catálogo: el chat y los formularios van siempre en el idioma del usuario, y el documento generado va en español salvo que la skill declare otra cosa con la clave opcional de primer nivel `document_language` (código ISO 639-1, p. ej. `document_language: en`), fuera del bloque `i18n`. Las skills actuales no la declaran porque todas producen instrumentos jurídicos españoles. No repitas la regla de idioma en el cuerpo de la skill: los textos fijos y los `label`/`question` de los formularios se escriben en español y el asistente los renderiza en el idioma del usuario.
 
 ```markdown
 # [Nombre de la Acción Principal]
-
-> DRAFT — para revisión por un [perfil profesional: abogado / asesor / especialista] antes de su firma o presentación. No constituye [límite legal/técnico: asesoramiento jurídico definitivo / dictamen vinculante].
 
 ---
 
@@ -306,7 +308,6 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 Aplica las directivas globales `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones (1. Ajustar cláusula o sección existente, 2. Añadir estipulación adicional a medida, 3. Eliminar contenido opcional o corregir datos, 4. Revisar coherencia global y control de calidad, 5. Dar el documento por finalizado y cerrar la sesión).
 2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre:
-   - **Carácter DRAFT:** Borrador profesional para revisión por profesional colegiado antes de firma o presentación.
    - **Obligaciones Fiscales y Plazos:** Plazos de liquidación de tributos (ej. 30 días hábiles para ITP/AJD o Plusvalía) cuando proceda.
    - **Elevación a Instrumento Público:** Preceptivo ante Notario para eficacia registral y fuerza ejecutiva.
 
@@ -326,4 +327,4 @@ Aplica las directivas globales `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 
 Ninguna skill ni plugin entra en `develop` sin pasar el control de calidad descrito en la sección 10 del `README.md`: `scripts/control_calidad.sh` en verde, `/simplify` y `/code-review` sobre el diff, refresco de `origin/develop` y PR. GitHub no deja fusionar en rojo.
 
-El validador comprueba, entre otras cosas, que el `name` coincida con la carpeta, que existan los assets y references citados, que toda combinación de vectores tenga rama, que la Fase 2 tenga el formulario `origen_plantilla` y la Fase 5 el menú de cierre, que los assets sean render-safe (sin comentarios HTML, sin marcadores con corchete simple, prefijo `template-` si llevan `{{...}}`), la cabecera DRAFT, los bloques `i18n` y las secciones obligatorias del `CLAUDE.md` del plugin.
+El validador comprueba, entre otras cosas, que el `name` coincida con la carpeta, que existan los assets y references citados, que toda combinación de vectores tenga rama, que la Fase 2 tenga el formulario `origen_plantilla` y la Fase 5 el menú de cierre, que los assets sean render-safe (sin comentarios HTML, sin marcadores con corchete simple, prefijo `template-` si llevan `{{...}}`), que ningún material del modelo lleve avisos de borrador o de revisión (el usuario es el profesional y el documento sale listo para imprimir), los bloques `i18n` y las secciones obligatorias del `CLAUDE.md` del plugin.

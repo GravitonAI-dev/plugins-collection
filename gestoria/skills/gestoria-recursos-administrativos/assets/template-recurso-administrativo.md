@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un gestor o asesor colegiado antes de su presentación. No constituye asesoramiento profesional vinculante.
-
 # RECURSO {{TIPO_RECURSO_MAYUSCULAS}}
 
 **AL {{ORGANO_DESTINATARIO}}**

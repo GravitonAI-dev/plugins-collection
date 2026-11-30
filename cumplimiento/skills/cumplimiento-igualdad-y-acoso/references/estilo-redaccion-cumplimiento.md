@@ -36,9 +36,10 @@ Todo lo que se redacta aquí puede acabar en manos de un inspector, de la autori
 - Sin emoticonos ni símbolos decorativos.
 - Un dato por línea, con saltos duros entre bloques, para que el documento se lea bien en el editor.
 
-## Advertencias que deben aparecer siempre
+## Advertencias que se comunican siempre en el chat
 
-- Cabecera DRAFT al inicio.
+Se dicen al entregar el documento; el archivo no las contiene.
+
 - Qué ocurre si la obligación no se cumple (sanción, nulidad, inversión de la carga de la prueba). Es lo que permite al cliente decidir.
 - Que el documento exige **implantación real**: publicación, formación, registro y revisión periódica.
 - Cuándo la obligación deja de ser documental y pasa a exigir intervención profesional (investigación en curso, brecha activa, caso de acoso actual, expediente sancionador).

@@ -1,12 +1,5 @@
 # MINUTA DE ESCRITURA DE MEDIDAS DE APOYO VOLUNTARIAS Y PODER PREVENTIVO — {{NOMBRE_OTORGANTE}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento: Arts. 249, 251, 255 a 262 y 271 a 274 del Código Civil, en la redacción de la Ley 8/2021.  
-> Naturaleza del documento: minuta de instrucciones para el Notario autorizante. **No produce efecto alguno hasta su otorgamiento en escritura pública** (art. 260 del Código Civil).
-
----
-
 ## I. OTORGANTE
 
 {{NOMBRE_OTORGANTE}}, mayor de edad, de estado civil {{ESTADO_CIVIL_OTORGANTE}}, con DNI/NIE {{DOCUMENTO_IDENTIDAD_OTORGANTE}}, vecino de {{DOMICILIO_OTORGANTE}}, con teléfono {{TELEFONO_OTORGANTE}} y correo electrónico {{EMAIL_OTORGANTE}}.  
@@ -83,13 +76,3 @@ En {{LUGAR}}, a {{FECHA_DOCUMENTO}}.
 Firma del otorgante: ___________________________
 
 Firma del Letrado que asesora: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su otorgamiento.  
-> 2. Versión del Código Civil verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Esta minuta **no es una escritura**: las medidas de apoyo voluntarias y los poderes preventivos solo producen efectos si se otorgan en escritura pública ante Notario (artículos 255 y 260 del Código Civil).  
-> 4. Si el poder comprende todos los negocios del otorgante, el apoderado quedará sujeto a las reglas de la curatela en lo no previsto expresamente (artículo 259 del Código Civil), incluidas las autorizaciones judiciales del artículo 287.  
-> 5. El otorgamiento de estas medidas exige que el otorgante comprenda su alcance en el momento de la firma. Corresponde al Notario emitir ese juicio; ni este documento ni quien lo prepara lo sustituyen.  
-> 6. Si el otorgante tiene vecindad civil distinta de la común, puede resultar aplicable el derecho civil propio de su comunidad autónoma, con instituciones de apoyo parcialmente distintas. Verificarlo antes del otorgamiento.

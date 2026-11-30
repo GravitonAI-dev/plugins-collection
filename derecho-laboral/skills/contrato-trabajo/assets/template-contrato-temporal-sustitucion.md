@@ -1,8 +1,5 @@
 # CONTRATO DE TRABAJO DE DURACIÓN DETERMINADA POR SUSTITUCIÓN — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y formalización. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -98,14 +95,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y formalización.  
-> 2. **Es obligatorio identificar a la persona sustituida y la causa de la sustitución** en el contrato. Su omisión determina la conversión en indefinido.  
-> 3. El contrato puede iniciarse antes de que se produzca la ausencia, para garantizar el solapamiento imprescindible, dentro del límite de días previsto en el artículo 15.3. Verificar el texto vigente antes de aplicarlo.  
-> 4. En la cobertura temporal de un puesto durante un **proceso de selección o promoción** para su cobertura definitiva, la duración máxima es de **tres meses**, sin que quepa celebrar un nuevo contrato con el mismo objeto una vez superada esa duración.  
-> 5. A la extinción por cese de la causa **no procede la indemnización de doce días** del artículo 49.1.c).  
-> 6. El alta en la Seguridad Social debe solicitarse con anterioridad al inicio de la prestación; el contenido del contrato debe comunicarse al servicio público de empleo en los diez días hábiles siguientes a su concertación.  
-> 7. Si la persona sustituida no se reincorpora y el contrato continúa, la relación deviene indefinida: controlar la fecha efectiva de reincorporación.

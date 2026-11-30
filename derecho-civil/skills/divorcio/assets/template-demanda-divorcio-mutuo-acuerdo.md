@@ -1,11 +1,5 @@
 # DEMANDA DE {{TIPO_RUPTURA}} DE MUTUO ACUERDO — {{NOMBRE_CONYUGE_1}} y {{NOMBRE_CONYUGE_2}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Procedimiento del artículo 777 de la Ley de Enjuiciamiento Civil.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 {{NOMBRE_PROCURADOR}}, Procurador de los Tribunales, en nombre y representación de **{{NOMBRE_CONYUGE_1}}** y de **{{NOMBRE_CONYUGE_2}}**, cuya representación acreditará mediante apoderamiento apud acta, bajo la dirección letrada de {{NOMBRE_LETRADO}}, ante el Juzgado comparece y como mejor proceda en Derecho DICE:
@@ -48,12 +42,3 @@ Firma del Letrado: ___________________________
 Firma de {{NOMBRE_CONYUGE_1}}: ___________________________
 
 Firma de {{NOMBRE_CONYUGE_2}}: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. Deben acompañarse el convenio regulador, la certificación de matrimonio y las certificaciones de nacimiento de los hijos (Art. 777.2 LEC).  
-> 4. Admitida la demanda, ambos cónyuges serán citados para ratificarse por separado; si uno no ratifica, se archivan las actuaciones (Art. 777.3 LEC).  
-> 5. Con hijos menores o con discapacidad dependientes, el Ministerio Fiscal informa sobre las medidas que les afectan (Art. 777.5 LEC).

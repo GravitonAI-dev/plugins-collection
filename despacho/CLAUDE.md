@@ -34,8 +34,7 @@ España. Marco de referencia:
 
 - **Lenguaje:** jurídico-profesional, claro y sin ambigüedad. En los documentos dirigidos al cliente del despacho, prima la **claridad comprensible**: una hoja de encargo que el cliente no entiende no cumple su función informativa y es la primera fuente de conflicto por honorarios.
 - **Formato general:** estipulaciones numeradas; importes siempre desglosados con base, impuestos y retenciones separados; alcance del encargo descrito por inclusión y por exclusión.
-- **Marca de Agua:** incluye obligatoriamente un header al inicio de todo documento generado:
-  `> DRAFT — para revisión por el profesional responsable antes de su firma, entrega o presentación. Debe adaptarse a la normativa deontológica del colegio de adscripción.`
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Tono y Estilo del Chat (Mandatorio para todo texto visible al usuario)
 

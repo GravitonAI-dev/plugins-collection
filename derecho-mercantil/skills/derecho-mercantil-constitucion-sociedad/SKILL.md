@@ -69,9 +69,9 @@ inputs:
   - administradores: identidad, cargo, duración y retribución del órgano de administración
   - aportaciones_no_dinerarias: descripción, título, valoración y participaciones que se asignan
 outputs:
-  - solicitud_certificacion_denominacion: solicitud de certificación negativa al Registro Mercantil Central, DRAFT
-  - estatutos_sociales: estatutos completos de la sociedad limitada por capítulos y artículos, DRAFT
-  - minuta_escritura_constitucion: minuta de escritura de constitución para el notario, DRAFT
+  - solicitud_certificacion_denominacion: solicitud de certificación negativa al Registro Mercantil Central
+  - estatutos_sociales: estatutos completos de la sociedad limitada por capítulos y artículos
+  - minuta_escritura_constitucion: minuta de escritura de constitución para el notario
   - checklist_tramites: relación de trámites, organismos, plazos y costes de la constitución
 references:
   - references/lsc-constitucion-sociedad-limitada.md
@@ -84,8 +84,6 @@ assets:
 ---
 
 # Constituir una Sociedad de Responsabilidad Limitada (Denominación, Estatutos y Escritura)
-
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
 
 ---
 
@@ -245,7 +243,7 @@ Recorre de forma secuencial las secciones del documento respetando rigurosamente
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

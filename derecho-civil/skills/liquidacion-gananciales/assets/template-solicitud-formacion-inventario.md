@@ -1,11 +1,5 @@
 # SOLICITUD DE FORMACIÓN DE INVENTARIO DE LA SOCIEDAD DE GANANCIALES — {{NOMBRE_CONYUGE_SOLICITANTE}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la LEC verificada en el BOE: {{FECHA_VERIFICACION_NORMAS}}  
-> Fundamento procesal: Arts. 806, 807 y 808 de la Ley 1/2000, de Enjuiciamiento Civil.
-
----
-
 ## AL {{DENOMINACION_JUZGADO}} DE {{PARTIDO_JUDICIAL}}
 
 **Procedimiento matrimonial de referencia:** {{CLASE_PROCEDIMIENTO_MATRIMONIAL}} nº {{NUMERO_AUTOS_MATRIMONIAL}}
@@ -64,13 +58,3 @@ Es Justicia que pido en {{LUGAR_ESCRITO}}, a {{FECHA_ESCRITO}}.
 Documento nº 1: poder de representación procesal.  
 Documento nº 2: certificación literal de matrimonio.  
 {{RELACION_RESTO_DOCUMENTOS}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su presentación.  
-> 2. Versión del Código Civil y de la LEC verificada: {{FECHA_VERIFICACION_NORMAS}}.  
-> 3. La propuesta de inventario y los documentos justificativos de cada partida son requisito del artículo 808.2 de la Ley de Enjuiciamiento Civil: sin ellos la solicitud es incompleta.  
-> 4. La incomparecencia injustificada a la comparecencia del artículo 809 de la Ley de Enjuiciamiento Civil determina que se tenga al ausente por conforme con la propuesta de inventario de quien si comparezca.  
-> 5. Si en la comparecencia se suscita controversia sobre la inclusión o exclusión de una partida o sobre su importe, el procedimiento continuara por los trámites del juicio verbal y se resolverá por sentencia (artículo 809.2 de la Ley de Enjuiciamiento Civil).  
-> 6. Concluido el inventario, la división del haber exige una segunda fase: la solicitud de liquidación del artículo 810 de la Ley de Enjuiciamiento Civil, con su propia propuesta de liquidación que incluya el pago de indemnizaciones y reintegros y la división del remanente.

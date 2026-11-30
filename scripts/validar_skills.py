@@ -3,7 +3,7 @@
 
 Comprueba, sobre cada `*/skills/*/SKILL.md`:
 
-  1. Estructura   — frontmatter con sus claves, cinco fases, formulario JSON valido.
+  1. Estructura   — frontmatter con sus claves, cinco fases (salvo skills con `interaction: conversational`), formulario JSON valido.
   2. Vectores     — todo identificador `Vn` usado esta declarado en el bloque de
                     correspondencia de la Fase 1.2, y todo `Vn = valor` usa un
                     identificador de opcion real de su campo.
@@ -117,7 +117,8 @@ for f in sorted(glob.glob('*/skills/*/SKILL.md')):
     fm=t.split('\n---\n')[0]
     if not CLAVES <= set(re.findall(r'^([a-z0-9_]+):', fm, re.M)):
         print(f"  FALLO frontmatter incompleto: {nombre}"); FALLOS+=1
-    if len(re.findall(r'^## FASE [1-5]', t, re.M))!=5:
+    conversacional=re.search(r'^interaction:\s*conversational\s*$', fm, re.M) is not None
+    if not conversacional and len(re.findall(r'^## FASE [1-5]', t, re.M))!=5:
         print(f"  FALLO no tiene cinco fases: {nombre}"); FALLOS+=1
     m=re.search(r'### 1\.2[^\n]*\n(.*?)(?=### 1\.3)', t, re.S)
     jb=re.search(r'```json\n(.*?)\n```', m.group(1), re.S) if m else None
@@ -205,8 +206,8 @@ for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
             print(f"  AVISO description sin ley base identificable: {_n}")
         elif not re.search(r'\*\*[^*\n]*(?:'+_LEY.pattern+r')[^*\n]*\*\*', _dd):
             print(f"  FALLO ley base citada pero no en negrita (la tarjeta SI renderiza Markdown): {_n}"); FALLOS+=1
-    if _plug!='gestion-plantillas':
-        if 'DRAFT' not in _t: print(f"  FALLO SKILL.md sin header DRAFT: {_n}"); FALLOS+=1
+    _conv=re.search(r'^interaction:\s*conversational\s*$', _fm, re.M) is not None
+    if _plug!='gestion-plantillas' and not _conv:
         if 'origen_plantilla' not in _t: print(f"  FALLO Fase 2 sin formulario origen_plantilla (REG-AST-01): {_n}"); FALLOS+=1
         _f5=_t.split('\n## FASE 5',1)[1].split('\n## ',1)[0] if '\n## FASE 5' in _t else ''
         if 'REG-FDB-01' not in _f5 and not re.search(r'^\s*5\.\s', _f5, re.M):
@@ -219,7 +220,6 @@ _PRIV=re.compile(r'\[(?:PERSON|ORGANIZATION|DATE|LOCATION|EMAIL|PHONE|ID|ADDRESS
 for _a in sorted(glob.glob('*/skills/*/assets/*.md')):
     if 'gestion-plantillas' in _a: continue
     _t=open(_a,encoding='utf-8').read()
-    if 'DRAFT' not in _t: print(f"  FALLO asset sin header DRAFT: {_a}"); FALLOS+=1
     if '{{' in _t and not _os.path.basename(_a).startswith('template-'): print(f"  FALLO asset con marcadores sin prefijo template-: {_a}"); FALLOS+=1
     if 'mailto:' in _t: print(f"  FALLO enlace mailto en asset: {_a}"); FALLOS+=1
     if re.search(r'<!doctype html', _t, re.I): continue
@@ -227,6 +227,16 @@ for _a in sorted(glob.glob('*/skills/*/assets/*.md')):
     if re.search(r'\\[.\-()+\[\]]', _t): print(f"  FALLO escape con barra invertida en asset: {_a}"); FALLOS+=1
     _corch=re.findall(r'\[[^\]\n]{2,60}\]', re.sub(r'\[[^\]]*\]\([^)]*\)|\[[ xX]\]', '', _PRIV.sub('', _t)))
     if _corch: print(f"  FALLO marcador con corchete simple en asset (usar {{{{...}}}}): {_a} {_corch[:3]}"); FALLOS+=1
+
+# Documentos limpios (guia, seccion 1): lo que lee el modelo no lleva avisos de borrador ni de revision.
+# El documento generado es el instrumento, listo para imprimir; las indicaciones van en el chat
+# (references/indicaciones-entrega.md). Reportes HTML y la copia de respaldo quedan fuera.
+_AVISO=re.compile(r'DRAFT|^>.*(?:revisi[oó]n por|No constituye)|^> \*\*Advertencias', re.M)
+_SIN_AVISO=[_f for _g in ('*/skills/*/SKILL.md','*/skills/*/assets/*.md','*/skills/*/references/*.md','*/CLAUDE.md','CLAUDE*.md')
+            for _f in sorted(glob.glob(_g)) if not _f.startswith('asistente-general-backup/') and '/skills/reportes/' not in _f]
+for _f in _SIN_AVISO:
+    _m=_AVISO.search(open(_f,encoding='utf-8').read())
+    if _m: print(f"  FALLO aviso de borrador o revision en material del modelo: {_f} ({_m.group(0)[:40]})"); FALLOS+=1
 
 # ---------------------------------------------------------------- i18n: title + i18n.<lang> en SKILL.md y plugin.json
 # El id canonico de una skill es su carpeta; `i18n.<lang>.name` es un alias que el backend
@@ -243,6 +253,16 @@ def _reclamar(tabla, ident, duenio, tipo):
     if ident in tabla and tabla[ident]!=duenio:
         print(f"  FALLO {tipo} duplicado: '{ident}' lo reclaman {duenio} y {tabla[ident]}"); FALLOS+=1
     tabla.setdefault(ident, duenio)
+# `enabled` (opcional) apaga un plugin o una skill sin borrarlo (README §14.1). Sin el campo esta
+# activo, asi que solo se acepta un booleano: un valor raro o una clave mal escrita lo dejarian
+# encendido sin que nadie lo note.
+_ENABLED_TYPOS={'enable','enabeld','enabed','disabled','disable','active','activo','habilitado'}
+def _comprobar_enabled(datos, duenio):
+    global FALLOS
+    if 'enabled' in datos and not isinstance(datos['enabled'], bool):
+        print(f"  FALLO enabled no es true/false: {duenio} ({datos['enabled']!r})"); FALLOS+=1
+    _mal=sorted(k for k in datos if str(k).lower() in _ENABLED_TYPOS)
+    if _mal: print(f"  FALLO clave {_mal} parece 'enabled' mal escrita: {duenio}"); FALLOS+=1
 _SIDS={}
 for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
     _n=_s.split('/skills/')[1][:-9]
@@ -253,6 +273,7 @@ for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
     _reclamar(_SIDS,_n,_n,'id de skill')
     if _y.get('name')!=_s.split('/')[2]: print(f"  FALLO name del frontmatter distinto de la carpeta: {_s.split('/')[2]} (name: {_y.get('name')})"); FALLOS+=1
     if not str(_y.get('title') or '').strip(): print(f"  FALLO skill sin title: {_n}"); FALLOS+=1
+    _comprobar_enabled(_y,_n)
     _dl=_y.get('document_language')
     if _dl is not None and not re.fullmatch(r'[a-z]{2}', str(_dl)):
         print(f"  FALLO document_language no es un codigo ISO 639-1 (ej. 'es', 'en'): {_n} ({_dl!r})"); FALLOS+=1
@@ -272,6 +293,7 @@ _PIDS={}
 for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
     _p=_pj.split('/')[0]; _d=json.load(open(_pj,encoding='utf-8'))
     _reclamar(_PIDS,_d.get('name'),_p,'id de plugin')
+    _comprobar_enabled(_d,_p)
     if not str(_d.get('displayName') or '').strip(): print(f"  FALLO plugin sin displayName: {_p}"); FALLOS+=1
     _i=_d.get('i18n')
     if not isinstance(_i,dict) or not isinstance(_i.get('en'),dict):

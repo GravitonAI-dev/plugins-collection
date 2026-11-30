@@ -1,11 +1,5 @@
 # CHECKLIST DE DOCUMENTACIÓN — IMPUESTO DE SUCESIONES (MODELO 650)
 
-> **DRAFT — para revisión por un gestor o asesor fiscal antes de su presentación. No constituye asesoramiento fiscal ni jurídico.**
-> Comunidad autónoma competente: {{COMUNIDAD_AUTONOMA}}
-> Organismo: Hacienda autonómica de {{COMUNIDAD_AUTONOMA}} — Plazo: 6 meses desde el fallecimiento (prorrogable)
-
----
-
 ## 1. Documentos del fallecimiento y de la sucesión
 
 - [ ] Certificado de defunción (Registro Civil).
@@ -43,12 +37,3 @@
 - [ ] Liquidación de la plusvalía municipal en el ayuntamiento de {{MUNICIPIO_INMUEBLE}}.
 - [ ] Plazo de 6 meses desde el fallecimiento (prorrogable) (a verificar según ordenanza municipal).
 - [ ] Comprobar el método de cálculo (objetivo o real) más favorable tras el RDL 26/2021.
-
----
-
-> **Advertencias:**
-> 1. Documento DRAFT. Debe revisarlo un gestor o asesor fiscal antes de la presentación.
-> 2. La lista de documentos y el modelo pueden variar según la Hacienda autonómica de {{COMUNIDAD_AUTONOMA}} (a verificar).
-> 3. Plazo general de presentación: 6 meses desde el fallecimiento, prorrogable por otros 6.
-> 4. Si hay inmuebles urbanos, la plusvalía municipal se presenta aparte, en el ayuntamiento.
-

@@ -1,11 +1,5 @@
 # INFORME INTERNO DE EXAMEN ESPECIAL
 
-> **DOCUMENTO DE USO ESTRICTAMENTE INTERNO. NO SE ENTREGA AL CLIENTE NI A TERCEROS.**
->
-> **DRAFT — para revisión por el responsable de cumplimiento del despacho. Documenta el examen especial de una operación conforme a la Ley 10/2010, de prevención del blanqueo de capitales y de la financiación del terrorismo. No constituye ni sustituye la comunicación por indicio al órgano competente, que se formaliza en los modelos oficiales por el representante del sujeto obligado.**
-
----
-
 **SUJETO OBLIGADO**  
 {{DENOMINACION_DESPACHO: razón social}} — NIF {{NIF_DESPACHO: CIF/NIF}}
 
@@ -133,16 +127,3 @@ Fecha: {{FECHA_INFORME: fecha (DD/MM/AAAA)}}
 **Visto por el responsable de cumplimiento**  
 Fdo.: {{NOMBRE_RESPONSABLE_CUMPLIMIENTO: nombre y apellidos}}  
 Fecha: {{FECHA_VISTO: fecha (DD/MM/AAAA)}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT y de **uso estrictamente interno**. Debe ser revisado por el responsable de cumplimiento del despacho.  
-> 2. **NO SE ENTREGA AL CLIENTE NI A TERCEROS.** La prohibición de revelación de la Ley 10/2010 alcanza tanto a la comunicación como al hecho mismo de que se esté examinando una operación. Su incumplimiento tiene consecuencias sancionadoras.  
-> 3. **Este informe no es la comunicación por indicio.** La comunicación al órgano competente se formaliza en los **modelos oficiales**, la efectúa el **representante del sujeto obligado** y exige asesoramiento especializado. Si el examen concluye en indicio, derivar de inmediato.  
-> 4. **Verificar el alcance de la exención legal** relativa a la información recibida en el marco de la determinación de la posición jurídica del cliente o de su defensa o representación, antes de adoptar cualquier decisión. El error en este punto tiene consecuencias graves en ambas direcciones.  
-> 5. **Verificar el deber de abstención** de ejecutar la operación y sus excepciones en el texto vigente antes de describirlo o aplicarlo.  
-> 6. El examen especial debe **documentarse por escrito y conservarse**, con independencia de cuál sea su conclusión. Un examen realizado y no documentado equivale, a efectos de acreditación, a no haberlo realizado.  
-> 7. **Redacción objetiva:** describir hechos y circunstancias verificables, no juicios ni calificaciones sobre la conducta del cliente. Este documento puede ser requerido por la autoridad supervisora.  
-> 8. **Cero invención:** no consignar datos, importes, intervinientes ni jurisdicciones que no consten acreditados. Lo que falte permanece como marcador.  
-> 9. Restringir el acceso al informe y conservarlo con separación del resto del expediente del asunto.

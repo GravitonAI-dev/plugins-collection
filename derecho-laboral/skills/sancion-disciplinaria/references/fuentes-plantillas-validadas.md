@@ -51,4 +51,4 @@ Esta skill **no cita jurisprudencia de memoria**. Cuando la valoración de la pr
 
 ## Estilo de redacción
 
-Principios aplicados en los assets: identificación completa de ambas partes; hechos en párrafos separados y numerados, uno por hecho, con fecha y conducta objetiva; calificación citando artículo legal y artículo de convenio; sanción con tipo, duración y fechas de inicio, fin y reincorporación; advertencia de reiteración; pie de firma con recibí del trabajador y salvedad de que la firma acredita recepción y no conformidad; bloque final de advertencias dirigido al profesional que revisa, nunca al trabajador.
+Principios aplicados en los assets: identificación completa de ambas partes; hechos en párrafos separados y numerados, uno por hecho, con fecha y conducta objetiva; calificación citando artículo legal y artículo de convenio; sanción con tipo, duración y fechas de inicio, fin y reincorporación; advertencia de reiteración; pie de firma con recibí del trabajador y salvedad de que la firma acredita recepción y no conformidad; indicaciones de entrega dirigidas al profesional, que se comunican en el chat y no se escriben en el documento, nunca al trabajador.

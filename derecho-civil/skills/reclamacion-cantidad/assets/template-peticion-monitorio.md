@@ -1,11 +1,5 @@
 # PETICIÓN INICIAL DE PROCESO MONITORIO — {{NOMBRE_ACREEDOR}} contra {{NOMBRE_DEUDOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LEC verificada en el BOE: {{FECHA_VERIFICACION_LEC}}  
-> Basado en el Modelo Normalizado de Proceso Monitorio Civil del CGPJ (BOE-A-2016-783).
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_DEUDOR}}
 
 En {{LUGAR}}, a {{FECHA_PETICION}}
@@ -65,13 +59,3 @@ Firma del peticionario / representante:
 
 ___________________________  
 {{NOMBRE_ACREEDOR}}  
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC verificada: {{FECHA_VERIFICACION_LEC}}.  
-> 3. Deben acompañarse físicamente los documentos relacionados en el hecho cuarto (Art. 812 LEC).  
-> 4. Competencia exclusiva del Juzgado de Primera Instancia del domicilio del deudor (Art. 813 LEC).  
-> 5. Si el deudor se opone en plazo, el asunto pasa a juicio verbal (hasta 15.000 euros) u ordinario (superior), Art. 818 LEC.  
-> 6. El intento de MASC (LO 1/2025) puede ser exigido por el juzgado. Conservar el justificante del burofax de requerimiento previo.  
-> 7. Si la deuda se funda en un contrato entre un empresario y un consumidor, el juez examinara de oficio la posible abusividad de las cláusulas que fundan la petición o determinan la cantidad (Art. 815.4 LEC).

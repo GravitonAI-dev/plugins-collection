@@ -77,4 +77,3 @@ Formuladas las conclusiones, el tribunal declara el juicio visto para sentencia 
 
 - En la fase 5, la skill prepara la **proposición de prueba** ordenada por medios (Art. 299), justificando la pertinencia y utilidad de cada uno respecto de los hechos controvertidos fijados en la audiencia previa.
 - En la fase 6, prepara la **minuta de conclusiones** que enlaza cada hecho controvertido con la prueba practicada y con la regla de carga de la prueba (Art. 217), y recuerda que no cabe alterar la causa de pedir.
-- Todo como DRAFT para revisión del abogado que interviene en la vista.

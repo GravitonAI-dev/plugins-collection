@@ -50,13 +50,14 @@ inputs:
   - honorarios: importe o tarifa, hitos de facturación, provisión de fondos, impuestos y retenciones
   - gastos_y_suplidos: gastos previsibles, tasas, provisión de fondos para terceros profesionales
 outputs:
-  - hoja_encargo: hoja de encargo profesional completa en markdown, DRAFT, con espacio de firma de ambas partes
-  - presupuesto_honorarios: presupuesto detallado en markdown, DRAFT, con su plazo de validez
+  - hoja_encargo: hoja de encargo profesional completa en markdown, con espacio de firma de ambas partes
+  - presupuesto_honorarios: presupuesto detallado en markdown, con su plazo de validez
 references:
   - references/fuentes-y-normativa-colegial.md
   - references/honorarios-modalidades-y-transparencia.md
   - references/alcance-del-encargo-y-exclusiones.md
   - references/deberes-del-profesional-y-conflicto-de-intereses.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-comunicacion-fin-encargo.md
   - assets/template-hoja-encargo-profesional.md
@@ -65,8 +66,6 @@ assets:
 ---
 
 # Generar la Hoja de Encargo Profesional
-
-> DRAFT — para revisión por el profesional responsable antes de su firma y entrega. Debe adaptarse a la normativa deontológica del colegio de adscripción.
 
 ---
 
@@ -237,12 +236,13 @@ Anuncios fijos:
 ```
 
 ### Advertencias Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por el profesional responsable y adaptación a la normativa deontológica del colegio de adscripción antes de la firma.
 - **Firma previa al inicio de la actuación:** la hoja de encargo debe estar firmada **antes** de empezar. Un encargo iniciado sin documento escrito deja al despacho sin base para reclamar y sin defensa frente a una discrepancia sobre el alcance.
 - **Entrega de ejemplar al cliente** y conservación del firmado en el expediente.
 - **Comprobaciones previas cumplidas:** ausencia de conflicto de intereses, competencia profesional para el objeto, y cobertura del seguro de responsabilidad civil.
 - **Diligencia debida:** si el asunto entra en el ámbito de la normativa de prevención del blanqueo de capitales, recuerda la obligación de identificación y de expediente de diligencia debida, y ofrece la skill `prevencion-blanqueo`.
 - **Protección de datos:** si el encargo implica acceso a datos personales de terceros por cuenta del cliente, valorar la necesidad de contrato de encargado de tratamiento, y ofrecer la skill `proteccion-datos-despacho`.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -257,4 +257,4 @@ Anuncios fijos:
 7. **Separación de fondos de terceros:** los fondos del cliente destinados a pagos a terceros no se confunden con los propios del despacho, y su régimen de rendición de cuentas debe constar.
 8. **Cero invención:** no inventar números de colegiado, denominaciones de colegio, datos de seguro, tipos impositivos, importes de tasas ni criterios de honorarios. Lo no aportado permanece como marcador con su nombre propio de plantilla.
 9. **Renuncia al encargo:** no redactar una renuncia sin haber comprobado los plazos vivos del asunto y sin preaviso suficiente para evitar la indefensión del cliente.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

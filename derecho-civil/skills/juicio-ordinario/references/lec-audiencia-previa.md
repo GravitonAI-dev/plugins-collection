@@ -71,4 +71,4 @@ La audiencia previa se documenta y, con carácter general, se registra en soport
 
 ## Aplicación en la skill
 
-La skill no comparece por el letrado: prepara un **guion / escrito de preparación** de la audiencia previa que ordena, en el orden legal, (i) la posición sobre un eventual acuerdo, (ii) las cuestiones procesales a plantear o a las que responder, (iii) las alegaciones complementarias y la fijación de hechos controvertidos y (iv) el anticipo de la prueba a proponer. Todo como DRAFT para revisión por el abogado que asistirá a la vista.
+La skill no comparece por el letrado: prepara un **guion / escrito de preparación** de la audiencia previa que ordena, en el orden legal, (i) la posición sobre un eventual acuerdo, (ii) las cuestiones procesales a plantear o a las que responder, (iii) las alegaciones complementarias y la fijación de hechos controvertidos y (iv) el anticipo de la prueba a proponer.

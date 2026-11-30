@@ -1,12 +1,5 @@
 # REQUERIMIENTO DE CESACIÓN DE ACTIVIDAD — {{NOMBRE_COMUNIDAD}} a {{NOMBRE_INFRACTOR}}
 
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión de la LPH verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Requerimiento previo del presidente exigido por el artículo 7.2 de la Ley 49/1960, de 21 de julio, sobre propiedad horizontal, como presupuesto de la acción de cesación.  
-> Enviar por burofax con acuse de recibo y certificación de texto, o por conducto notarial: su acreditación debe acompañarse a la demanda.
-
----
-
 Remitente: {{NOMBRE_COMUNIDAD}}, con NIF {{NIF_COMUNIDAD}} y domicilio en {{DIRECCION_FINCA}}, representada por su presidente {{NOMBRE_PRESIDENTE}}, con NIF {{NIF_PRESIDENTE}}.
 
 Destinatario: {{NOMBRE_INFRACTOR}}, con NIF/CIF {{NIF_INFRACTOR}}, en su condición de {{CONDICION_INFRACTOR}} del elemento privativo {{DESCRIPCION_ELEMENTO_PRIVATIVO}}, con domicilio a efectos de notificaciones en {{DOMICILIO_INFRACTOR}}.
@@ -47,14 +40,3 @@ Atentamente,
 ___________________________  
 {{NOMBRE_PRESIDENTE}}  
 Presidente de {{NOMBRE_COMUNIDAD}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su envío.  
-> 2. Versión de la normativa verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. El requerimiento debe ser FEHACIENTE: su acreditación se acompaña a la demanda de cesación (artículo 7.2 de la Ley de Propiedad Horizontal). Enviar por burofax con acuse de recibo y certificación de texto, o por conducto notarial, y conservar todos los justificantes.  
-> 4. Este requerimiento no autoriza por si solo a demandar. Si el infractor persiste, hace falta además el acuerdo de la junta de propietarios, debidamente convocada al efecto, autorizando al presidente a ejercitar la acción, y su certificación se acompaña a la demanda.  
-> 5. La demanda de cesación debe dirigirse contra el propietario y, en su caso, contra el ocupante.  
-> 6. Describir la actividad con hechos verificables (fechas, horarios, mediciones, denuncias, actas de la policía local o del servicio municipal competente), no con calificativos. La prueba del carácter molesto o prohibido corresponde a la comunidad.  
-> 7. Si la actividad requiere licencia municipal o está sujeta a normativa sectorial (ruido, hostelería, uso turístico), comprobar antes su situación administrativa: es un elemento probatorio de primer orden y puede abrir una vía administrativa paralela.

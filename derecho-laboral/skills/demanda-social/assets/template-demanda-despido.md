@@ -1,10 +1,5 @@
 # DEMANDA POR DESPIDO — {{NOMBRE_DEMANDANTE: nombre y apellidos}} contra {{RAZON_SOCIAL_DEMANDADA: razón social}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.**  
-> Plazo de caducidad: 20 días hábiles desde el {{FECHA_EFECTOS_DESPIDO: fecha (DD/MM/AAAA)}}, suspendido por la papeleta presentada el {{FECHA_PAPELETA: fecha (DD/MM/AAAA)}} — fecha límite calculada: {{FECHA_LIMITE_DEMANDA: fecha (DD/MM/AAAA)}}
-
----
-
 **AL JUZGADO DE LO SOCIAL DE {{PARTIDO_JUDICIAL: localidad del juzgado}}**
 
 {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}, {{CONDICION_REPRESENTANTE_PROCESAL: condición: abogado, procurador o graduado social}}, con número de colegiado {{NUMERO_COLEGIADO: número de colegiado}} y domicilio a efectos de notificaciones en {{DOMICILIO_NOTIFICACIONES: domicilio completo}}, en nombre y representación de **{{NOMBRE_DEMANDANTE: nombre y apellidos}}**, mayor de edad, con DNI/NIE {{DNI_DEMANDANTE: DNI/NIE}} y domicilio en {{DOMICILIO_DEMANDANTE: domicilio completo}}, según acredito mediante {{TITULO_REPRESENTACION: título que acredita la representación}}, ante el Juzgado comparezco y como mejor proceda en Derecho
@@ -134,15 +129,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE_PROCESAL: nombre y apellidos}}
 **ÚLTIMO OTROSÍ DIGO:** que esta parte designa como domicilio a efectos de notificaciones el indicado en el encabezamiento, y solicita que se entiendan con esta representación todas las diligencias del procedimiento.
 
 **SUPLICO AL JUZGADO** que así lo acuerde.
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y presentación.  
-> 2. **Los datos del hecho primero son requisitos de la demanda** exigidos por el artículo 104 de la Ley 36/2011: su omisión da lugar a requerimiento de subsanación, con archivo si no se subsana. Revisar que estén todos antes de presentar.  
-> 3. **Plazo de caducidad de veinte días hábiles** desde la fecha de efectos, con la suspensión del artículo 65. Verificar el cómputo con el calendario laboral del partido judicial: sábados, domingos y festivos nacionales, autonómicos y locales no computan; el mes de agosto sí es hábil en el orden social a estos efectos.  
-> 4. **Congruencia con la papeleta:** la demanda debe ser sustancialmente coincidente con la conciliación previa. No introducir pretensiones ni hechos esencialmente nuevos.  
-> 5. **Si se pretende la nulidad**, el hecho correspondiente debe construir un panorama indiciario con hechos concretos: derecho ejercitado o situación protegida, conocimiento por la empresa, proximidad temporal y trato diferenciado. Sin indicios no se desplaza la carga de la prueba (artículo 181.2 de la Ley 36/2011).  
-> 6. **Codemandadas:** comprobar que todas fueron citadas en conciliación. Quien no lo fue no puede ser demandado sin subsanar el trámite. Valorar la llamada al Fondo de Garantía Salarial si hay indicios de insolvencia.  
-> 7. **No citar jurisprudencia sin verificarla** en el CENDOJ en la misma sesión de redacción.  
-> 8. Acompañar tantas copias de la demanda y de los documentos como partes demandadas, y conservar el justificante de presentación con su fecha.

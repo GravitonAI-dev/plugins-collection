@@ -1,9 +1,5 @@
 # MINUTA DE PODER GENERAL PARA PLEITOS
 
-> **DRAFT — minuta de contenido para su otorgamiento ante notario. Corresponde al notario autorizante dar forma al instrumento público y valorar la capacidad y la suficiencia de facultades del otorgante. No constituye escritura ni asesoramiento jurídico definitivo.**
-
----
-
 ## OTORGANTE
 
 {{BLOQUE_IDENTIFICACION_OTORGANTE: bloque condicional que inserta la skill}}
@@ -75,16 +71,3 @@ El otorgante se pronuncia expresamente sobre cada una de las siguientes facultad
 ## ACEPTACIÓN
 
 {{BLOQUE_ACEPTACION_APODERADOS: bloque condicional que inserta la skill}}
-
----
-
-> **Advertencias:**  
-> 1. Esta es una **minuta de contenido**, no una escritura. Corresponde al notario autorizante dar forma al instrumento público, valorar la capacidad del otorgante y la suficiencia de las facultades de quien apodera, y completar las menciones que la legislación notarial exija.  
-> 2. **Verificar la relación vigente del artículo 25.2 de la Ley de Enjuiciamiento Civil** antes de utilizar el apartado II: es el precepto que determina qué facultades exigen mención especial.  
-> 3. **El apartado II es el que decide los asuntos.** Si el poder no contiene la facultad de transigir y de desistir, el despacho no podrá cerrar un acuerdo el día de la vista, que es cuando suelen decidirse los asuntos. Revisar antes de la primera comparecencia que el poder contiene lo que pueda necesitarse.  
-> 4. **Si el otorgante es persona jurídica**, llevar al otorgamiento la escritura de constitución y estatutos vigentes, la escritura o certificación del nombramiento del cargo con su inscripción, y en su caso certificación registral actualizada. Un poder otorgado por quien carece de facultades bastantes es ineficaz y puede provocar la nulidad de las actuaciones. Comprobar si la representación orgánica es solidaria o mancomunada.  
-> 5. **Apoderar a más de un profesional** del despacho evita que una baja, una incompatibilidad o una incidencia paralice la actuación.  
-> 6. **Facultades de cobro:** confieren la disposición de fondos del cliente. Incluirlas solo si son necesarias, y con un régimen claro de rendición de cuentas.  
-> 7. **Alternativa sin coste:** el apoderamiento apud acta, por comparecencia ante el letrado de la Administración de Justicia o por comparecencia electrónica, evita el arancel notarial. Valorarla con el cliente.  
-> 8. **Revocación:** el poder es revocable en cualquier momento. Para ser eficaz frente a los apoderados y al órgano, la revocación debe comunicarse; conviene pactar el modo.  
-> 9. Comprobar si el ámbito del asunto exige **procurador** y, en tal caso, apoderarle también, informando al cliente de su coste independiente.

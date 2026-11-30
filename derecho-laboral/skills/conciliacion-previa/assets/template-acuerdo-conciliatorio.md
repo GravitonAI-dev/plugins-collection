@@ -1,11 +1,5 @@
 # PROPUESTA DE ACUERDO CONCILIATORIO — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su elevación al acta de conciliación. No constituye asesoramiento jurídico definitivo.**  
-> Expediente de conciliación: {{NUMERO_EXPEDIENTE: referencia alfanumérica}} — {{ORGANISMO_CONCILIACION: denominación exacta del servicio de conciliación competente}}  
-> Acto señalado para el {{FECHA_ACTO_CONCILIACION: fecha (DD/MM/AAAA)}}
-
----
-
 ## COMPARECIENTES
 
 **PARTE SOLICITANTE:** {{NOMBRE_TRABAJADOR: nombre y apellidos}}, con DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}} y domicilio en {{DOMICILIO_TRABAJADOR: domicilio completo}}, {{ASISTENCIA_LETRADA_TRABAJADOR: asistencia letrada, si comparece con letrado}}.
@@ -78,14 +72,3 @@ DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
 **POR LA EMPRESA**  
 Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}  
 {{CARGO_REPRESENTANTE: cargo del firmante}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su elevación al acta.  
-> 2. **La avenencia en conciliación tiene fuerza ejecutiva sin necesidad de ratificación judicial** (artículo 68 de la Ley 36/2011): si la empresa incumple el pago, cabe instar directamente la ejecución ante el Juzgado de lo Social, sin nuevo pleito declarativo. Es la principal ventaja de documentar el acuerdo en el acto.  
-> 3. **Calificación de la extinción:** el reconocimiento de la improcedencia del despido preserva el derecho a la prestación por desempleo y el régimen fiscal de la indemnización. Calificar el acuerdo como extinción por mutuo acuerdo priva de ambos: revisarlo antes de firmar.  
-> 4. **Fiscalidad:** la indemnización por despido está exenta en el IRPF hasta el límite de la cuantía obligatoria legalmente establecida, con su tope máximo. El exceso pactado tributa. Verificar los límites vigentes antes de fijar el desglose.  
-> 5. **Delimitar el alcance del finiquito:** relacionar expresamente los conceptos saldados. Una fórmula genérica de renuncia total a acciones es contraria al artículo 3.5 del Estatuto de los Trabajadores en cuanto a derechos indisponibles.  
-> 6. Si el pago se fracciona, incluir cláusula de vencimiento anticipado por impago de cualquier plazo, para poder ejecutar la totalidad.  
-> 7. Comprobar que la persona que comparece por la empresa tiene poder suficiente: un acuerdo firmado por quien carece de representación bastante es inejecutable.

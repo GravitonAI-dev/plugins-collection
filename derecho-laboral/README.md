@@ -27,7 +27,6 @@ Plugin de GravitonAI para la generación de documentos del ciclo completo de la 
 - No presenta escritos ante ningún organismo ni juzgado, ni firma por el profesional.
 - No practica cálculos actuariales de prestaciones ni valoraciones médicas: no inventa ni interpreta datos clínicos.
 - No cita jurisprudencia que no haya verificado en la propia sesión en una fuente oficial.
-- No da opinión jurídica concreta: el output es siempre un DRAFT para revisión por abogado o graduado social colegiado.
 
 ---
 
@@ -39,7 +38,7 @@ Genera el contrato de trabajo en las modalidades vigentes tras la reforma de 202
 
 Invocación: `/derecho-laboral:contrato-trabajo`
 
-Output: contrato indefinido, fijo-discontinuo, temporal por circunstancias de la producción, temporal por sustitución o formativo, y acuerdo de trabajo a distancia, en markdown, DRAFT.
+Output: contrato indefinido, fijo-discontinuo, temporal por circunstancias de la producción, temporal por sustitución o formativo, y acuerdo de trabajo a distancia, en markdown.
 
 Qué NO hace: no cubre relaciones laborales especiales, contrato de relevo ni contratos mercantiles de prestación de servicios.
 
@@ -49,7 +48,7 @@ Comunica la alteración unilateral de condiciones de trabajo y redacta la respue
 
 Invocación: `/derecho-laboral:modificacion-condiciones`
 
-Output: comunicación de modificación sustancial (artículo 41), de traslado o desplazamiento (artículo 40), de movilidad funcional (artículo 39), o escrito del trabajador optando por la extinción, en markdown, DRAFT.
+Output: comunicación de modificación sustancial (artículo 41), de traslado o desplazamiento (artículo 40), de movilidad funcional (artículo 39), o escrito del trabajador optando por la extinción, en markdown.
 
 Qué NO hace: no cubre las medidas colectivas que superan los umbrales del artículo 41.2 y exigen periodo de consultas.
 
@@ -59,7 +58,7 @@ Ejerce la potestad disciplinaria distinta del despido, con la tipificación y el
 
 Invocación: `/derecho-laboral:sancion-disciplinaria`
 
-Output: carta de amonestación, carta de sanción con suspensión de empleo y sueldo, pliego de cargos o resolución de expediente contradictorio, en markdown, DRAFT.
+Output: carta de amonestación, carta de sanción con suspensión de empleo y sueldo, pliego de cargos o resolución de expediente contradictorio, en markdown.
 
 Qué NO hace: no redacta el despido disciplinario, que corresponde a `carta-despido`, ni sanciones a personal estatutario o funcionario.
 
@@ -69,7 +68,7 @@ Redacta la comunicación extintiva por decisión del empresario en sus cuatro mo
 
 Invocación: `/derecho-laboral:carta-despido`
 
-Output: carta de despido disciplinario, carta de despido objetivo, comunicación de no superación del periodo de prueba o comunicación de finalización de contrato temporal, en markdown, DRAFT.
+Output: carta de despido disciplinario, carta de despido objetivo, comunicación de no superación del periodo de prueba o comunicación de finalización de contrato temporal, en markdown.
 
 Qué NO hace: no cubre el despido colectivo, la extinción por voluntad del trabajador ni el mutuo acuerdo.
 
@@ -79,7 +78,7 @@ Cierra la relación en el plano económico, con el desglose y la fórmula de cad
 
 Invocación: `/derecho-laboral:finiquito-liquidacion`
 
-Output: recibo de finiquito, hoja de liquidación detallada, acuerdo de extinción por mutuo acuerdo o carta de baja voluntaria, en markdown, DRAFT.
+Output: recibo de finiquito, hoja de liquidación detallada, acuerdo de extinción por mutuo acuerdo o carta de baja voluntaria, en markdown.
 
 Qué NO hace: no redacta la comunicación extintiva ni reclama judicialmente las cantidades impagadas.
 
@@ -89,7 +88,7 @@ Prepara la vía previa al proceso. Su primera función es de control: comprueba 
 
 Invocación: `/derecho-laboral:conciliacion-previa`
 
-Output: burofax de reclamación de cantidades, papeleta de conciliación por despido, por cantidad o por sanción, o acuerdo conciliatorio, en markdown, DRAFT.
+Output: burofax de reclamación de cantidades, papeleta de conciliación por despido, por cantidad o por sanción, o acuerdo conciliatorio, en markdown.
 
 Qué NO hace: no cubre las reclamaciones en materia de Seguridad Social ni redacta la demanda.
 
@@ -99,7 +98,7 @@ Redacta la demanda ante el Juzgado de lo Social en cinco modalidades procesales.
 
 Invocación: `/derecho-laboral:demanda-social`
 
-Output: demanda por despido, de reclamación de cantidad, de impugnación de sanción, de impugnación de modificación sustancial o de tutela de derechos fundamentales, en markdown, DRAFT.
+Output: demanda por despido, de reclamación de cantidad, de impugnación de sanción, de impugnación de modificación sustancial o de tutela de derechos fundamentales, en markdown.
 
 Qué NO hace: no cubre procesos colectivos, despido colectivo, impugnación de convenios ni prestaciones de Seguridad Social.
 
@@ -109,7 +108,7 @@ Impugna resoluciones en materia de prestaciones. Controla la vía —en esta mat
 
 Invocación: `/derecho-laboral:reclamacion-seguridad-social`
 
-Output: reclamación administrativa previa, escrito de disconformidad con el alta médica, solicitud de revisión del grado de incapacidad o demanda en materia de prestaciones, en markdown, DRAFT.
+Output: reclamación administrativa previa, escrito de disconformidad con el alta médica, solicitud de revisión del grado de incapacidad o demanda en materia de prestaciones, en markdown.
 
 Qué NO hace: no cubre afiliación, cotización, recaudación ni sanciones administrativas, que siguen la vía administrativa común.
 

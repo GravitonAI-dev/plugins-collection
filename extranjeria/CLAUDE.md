@@ -22,8 +22,7 @@ España — Ley Orgánica 4/2000 sobre derechos y libertades de los extranjeros 
 
 - **Lenguaje:** administrativo formal, claro y sin ambigüedad. Cada requisito alegado se acompaña del documento que lo acredita.
 - **Formato general:** expone y solicita numerados, con relación de documentos que se acompañan, numerada y coincidente con las citas del cuerpo.
-- **Marca de Agua:** incluye obligatoriamente al inicio de todo documento generado:
-  `> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.`
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Tono y Estilo del Chat (Mandatorio para todo texto visible al cliente)
 

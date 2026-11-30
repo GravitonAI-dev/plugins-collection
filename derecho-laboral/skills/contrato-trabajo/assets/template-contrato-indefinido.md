@@ -1,8 +1,5 @@
 # CONTRATO DE TRABAJO INDEFINIDO — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y formalización. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_FIRMA: fecha (DD/MM/AAAA)}}
 
 ---
@@ -98,14 +95,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y formalización.  
-> 2. **El alta en la Seguridad Social debe solicitarse con anterioridad al inicio de la prestación de servicios.** El alta posterior constituye infracción grave.  
-> 3. El contenido del contrato debe comunicarse al servicio público de empleo en el plazo de los diez días hábiles siguientes a su concertación.  
-> 4. Debe entregarse copia básica del contrato a la representación legal de los trabajadores en el plazo de diez días, cuando exista representación.  
-> 5. Verificar que el salario pactado no es inferior al de la tabla del convenio para el grupo y nivel asignados, ni al salario mínimo interprofesional vigente.  
-> 6. El periodo de prueba es **nulo** si la persona trabajadora ya ha desempeñado las mismas funciones con anterioridad en la empresa, bajo cualquier modalidad de contratación.  
-> 7. La obligación de registro diario de jornada rige desde el primer día, con conservación de los registros durante cuatro años.

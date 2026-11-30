@@ -1,11 +1,5 @@
 # HOJA DE DATOS — Solicitud de {{TIPO_TRAMITE: NIE / residencia no lucrativa / residencia por arraigo / reagrupacion familiar}}
 
-> **DRAFT — para revisión por un gestor colegiado o profesional antes de su presentación. No constituye asesoramiento jurídico ni garantiza la concesión del trámite.**
-> Normativa verificada en el BOE: LOEX (BOE-A-2000-544) y Reglamento RD 1155/2024 (BOE-A-2024-24099).
-> Fecha de verificación normativa: {{FECHA_VERIFICACION}}
-
----
-
 ## 1. Trámite y formulario
 
 | Campo | Valor |
@@ -64,13 +58,3 @@ El importe definitivo lo calcula el propio modelo 790 oficial al seleccionar el 
 | Sede de presentación | {{SEDE}} |
 | Cita previa | {{CITA_PREVIA: obligatoria / no aplica}} |
 | Plazo de resolución orientativo | {{PLAZO_RESOLUCION}} |
-
----
-
-> **Advertencias:**
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un gestor o profesional antes de su presentación.
-> 2. Normativa verificada (LOEX y RD 1155/2024): {{FECHA_VERIFICACION}}.
-> 3. La resolución de la autorización de residencia es DISCRECIONAL de la Administración; puede ser denegada o resolverse por silencio.
-> 4. Verificar el importe de la tasa en el modelo 790 oficial antes de pagar.
-> 5. Pedir cita previa en la Oficina de Extranjería o consulado antes de presentar.
-> 6. Los documentos públicos extranjeros deben ir legalizados o apostillados y traducidos al español.

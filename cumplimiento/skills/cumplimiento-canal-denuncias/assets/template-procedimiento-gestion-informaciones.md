@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado o consultor de cumplimiento antes de su aprobación y publicación. No constituye asesoramiento jurídico vinculante.
-
 # PROCEDIMIENTO DE GESTIÓN DE LAS INFORMACIONES DEL SISTEMA INTERNO DE INFORMACIÓN
 
 **Entidad:** {{RAZON_SOCIAL}} — CIF {{CIF}}

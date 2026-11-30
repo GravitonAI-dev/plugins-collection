@@ -53,15 +53,16 @@ inputs:
   - destinatarios_averiguacion: entidades u organismos a los que se pide oficio, y razón de cada uno
   - datos_familia: concepto (alimentos / compensatoria / mixto), relación de mensualidades impagadas, si hay gastos extraordinarios no previstos
 outputs:
-  - demanda_ejecucion_titulo_judicial: demanda ejecutiva de título judicial o de familia en markdown, DRAFT
-  - demanda_ejecucion_titulo_no_judicial: demanda ejecutiva de título no judicial en markdown, DRAFT
-  - solicitud_embargo_averiguacion: escrito de designación de bienes y averiguación patrimonial en markdown, DRAFT
+  - demanda_ejecucion_titulo_judicial: demanda ejecutiva de título judicial o de familia en markdown
+  - demanda_ejecucion_titulo_no_judicial: demanda ejecutiva de título no judicial en markdown
+  - solicitud_embargo_averiguacion: escrito de designación de bienes y averiguación patrimonial en markdown
 references:
   - references/embargo-averiguacion-inembargabilidad.md
   - references/especialidades-familia-776.md
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/lec-titulos-ejecutivos-y-plazos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-ejecucion-titulo-judicial.md
   - assets/template-demanda-ejecucion-titulo-no-judicial.md
@@ -69,8 +70,6 @@ assets:
 ---
 
 # Ejecución Forzosa de Títulos Dinerarios
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -261,7 +260,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

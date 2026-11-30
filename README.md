@@ -99,7 +99,7 @@ Cómo viaja una solicitud del usuario a través del sistema, end to end:
    │     - Fase 2: Plan de acción y marco BOE │
    │     - Fase 3: Creación documento base    │
    │     - Fase 4: Edición incremental        │
-   │     - Fase 5: Feedback y cierre DRAFT    │
+   │     - Fase 5: Feedback y cierre          │
    │  8. Si la skill lo requiere:             │
    │     - Invoca tools (create_file, etc.)   │
    │     - Conecta MCP servers o web_search   │
@@ -109,7 +109,7 @@ Cómo viaja una solicitud del usuario a través del sistema, end to end:
                ▼
    ┌──────────────────────────────────────────┐
    │              Output                      │
-   │  10. Contrato / documento DRAFT en       │
+   │  10. Contrato / documento final en       │
    │      el workspace del usuario            │
    │  11. Advertencias legales preceptivas    │
    └──────────────────────────────────────────┘
@@ -217,7 +217,7 @@ plugins-collection/                       ← raíz del marketplace
 
 ### 6.4 `CLAUDE.md` (raíz)
 
-**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (DRAFT header, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id).
+**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (documento limpio e imprimible, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id).
 
 **Regla clave**: las reglas de un plugin solo pueden **estrechar** las reglas globales, nunca ampliarlas.
 
@@ -260,7 +260,7 @@ Un plugin es una unidad de **dominio vertical** (legal comercial, privacidad, pr
 }
 ```
 
-`name` es el id canónico (coincide con la carpeta) y `displayName`/`description` son los textos en español. `i18n.<lang>` aporta el alias (`name`, kebab-case y único entre plugins), el `displayName` y la `description` en otro idioma; la app muestra el bloque del idioma del usuario y el backend acepta el alias como sinónimo del id. Los arrays `agents` y `hooks` están **vacíos** en este punto (no implementados). Quedan reservados para la fase 2.
+`name` es el id canónico (coincide con la carpeta) y `displayName`/`description` son los textos en español. `i18n.<lang>` aporta el alias (`name`, kebab-case y único entre plugins), el `displayName` y la `description` en otro idioma; la app muestra el bloque del idioma del usuario y el backend acepta el alias como sinónimo del id. Los arrays `agents` y `hooks` están **vacíos** en este punto (no implementados). Quedan reservados para la fase 2. El campo opcional `"enabled": false` apaga el plugin sin borrarlo (§14.1).
 
 ### 7.2 `.mcp.json`
 
@@ -473,7 +473,7 @@ Regla de oro: **definir una vez, referenciar por id**.
 - **Tono**: profesional, claro, sin jerga innecesaria. Cero emojis salvo que el usuario los pida.
 - **Nombres**: kebab-case para archivos y skills (`nda-review`, `nda-clause-checklist.md`).
 - **Sin secretos en el repo**: nunca. `.env`, `*.local.md`, `drafts/`, `private/`.
-- **DRAFT por defecto**: cualquier output que toque temas legales / regulatorios / fiscales / privacidad lleva el header `> DRAFT — para revisión por un abogado. No constituye asesoría legal.`
+- **Documento limpio por defecto**: el usuario es un profesional del Derecho. Los documentos generados contienen solo el instrumento, listo para imprimir y firmar, sin avisos de borrador ni de revisión; las indicaciones prácticas se comunican en el chat.
 
 ---
 
@@ -507,6 +507,23 @@ Regla de oro: **definir una vez, referenciar por id**.
 8. **Validar** que el nombre de la skill es kebab-case y único dentro del plugin.
 9. **Pasar el control de calidad** de §10 y subir la versión del plugin (§15). Sin eso el PR no se puede fusionar.
 
+### 14.1 Deshabilitar un plugin o una skill
+
+Para apagar algo para todos los usuarios sin borrarlo del catálogo:
+
+- **Plugin**: `"enabled": false` en `<plugin>/.claude-plugin/plugin.json`.
+- **Skill**: `enabled: false` en el frontmatter de su `SKILL.md`.
+
+Sin el campo, o con `true`, se carga como siempre. El backend de ConfAI salta lo
+apagado al cargar el catálogo: no aparece en la app, el clasificador no lo ve y
+no se puede invocar por nombre ni por alias. Llega a las apps en la siguiente
+sincronización con Updates-Manager, sin publicar versión de la app. Cada rama es
+un catálogo: se prueba en `develop` antes de llevarlo a `main`.
+
+Como cualquier cambio, sube la versión del plugin (PATCH) en `plugin.json` y en
+`marketplace.json` (§15). Para volver a encenderlo, se quita el campo. Para ver
+qué está apagado: `grep -rnE '"enabled": *false|^enabled: *false' */`.
+
 ---
 
 ## 15. Versionado
@@ -530,7 +547,7 @@ Cuando un catálogo global cambia de manera incompatible, **todos** los plugins 
 
 Aplican a **todos** los plugins y skills. Viven en `CLAUDE.md` raíz y se resumen aquí:
 
-1. **Borrador, no consejo.** Output jurídico / regulatorio / fiscal / privacidad lleva header `DRAFT — para revisión por un abogado`.
+1. **Documento limpio, criterio profesional.** El usuario es el abogado: los documentos salen listos para imprimir, sin avisos de borrador, y el asistente no se excusa ni remite a «consultar a un abogado».
 2. **Atribución.** Toda cita a jurisprudencia, regulación o doctrina lleva fuente enlazada. Sin research tool conectado → `[verificar]`.
 3. **Defaults conservadores.** En llamadas subjetivas, elegir la posición más conservadora. Marcar asunción de jurisdicción.
 4. **Gates.** Nada de `file`, `send`, `commit`, `delete`, `escalate` sin confirmación explícita.
@@ -552,9 +569,9 @@ Generación de solicitudes y checklists para trámites administrativos en Españ
 Creación, parametrización, actualización y registro de plantillas personalizadas (assets) para skills del sistema o globales de usuario mediante `set_skill_template`, `update_user_template` y `save_user_template`.
 **Skills**: `registrar-plantillas`.
 
-### `asistente-general` (v0.1.0)
+### `asistente-general` (v2.0.0)
 Asistente universal de primera línea y fallback para consultas no catalogadas, orientación multidisciplinar, búsquedas web e informes bajo demanda.
-**Skills**: `consulta-general`.
+**Skills**: `consulta-general` (modo conversacional, `interaction: conversational`), `reportes`.
 
 ---
 

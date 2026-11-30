@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # ACTA ACREDITATIVA DEL INTENTO DE SOLUCIÓN DE LA CONTROVERSIA
 
 **Documento a acompañar a la demanda — Ley Orgánica 1/2025**

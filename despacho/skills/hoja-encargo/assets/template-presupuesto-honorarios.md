@@ -1,9 +1,5 @@
 # PRESUPUESTO DE HONORARIOS PROFESIONALES
 
-> **DRAFT — para revisión por el profesional responsable antes de su emisión. Debe adaptarse a la normativa deontológica del colegio de adscripción.**
-
----
-
 **DESPACHO**  
 {{DENOMINACION_DESPACHO: razón social}}  
 NIF {{NIF_DESPACHO: CIF/NIF}}  
@@ -109,14 +105,3 @@ Acepto el presupuesto que antecede en todos sus términos y solicito la formaliz
 Fdo.: {{NOMBRE_CLIENTE: nombre y apellidos}}  
 {{TIPO_DOCUMENTO_CLIENTE: tipo de documento: DNI, NIE o CIF}} {{DOCUMENTO_CLIENTE: DNI/NIE}}  
 Fecha: {{FECHA_ACEPTACION: fecha (DD/MM/AAAA)}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por el profesional responsable antes de su emisión.  
-> 2. **El presupuesto no es la hoja de encargo.** Aceptado el presupuesto, hay que formalizar la hoja de encargo antes de iniciar la actuación: el presupuesto no contiene el régimen de obligaciones, terminación, documentación y protección de datos.  
-> 3. Hacer constar siempre el **plazo de validez** y la **base informativa** sobre la que se ha elaborado: sin ellos, el presupuesto queda expuesto a una reclamación por sobrecoste cuando el asunto se revela más complejo.  
-> 4. Verificar los tipos vigentes de impuesto sobre el valor añadido y de retención a cuenta del IRPF antes de emitirlo, y si el destinatario está obligado a practicar retención.  
-> 5. Separar con claridad **honorarios** de **gastos y suplidos**: es la confusión que más reclamaciones genera.  
-> 6. En retribución por horas, incluir una **estimación máxima orientativa** con compromiso de aviso antes de superarla: sin ella el cliente no puede controlar el gasto.  
-> 7. No emitir presupuesto sin haber comprobado la ausencia de conflicto de intereses.

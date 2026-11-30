@@ -1,11 +1,5 @@
 # DEMANDA DE JUICIO VERBAL DE DESAHUCIO POR FALTA DE PAGO — {{NOMBRE_DEMANDANTE}} contra {{NOMBRE_DEMANDADO}}
 
-> **DRAFT — para revisión por un abogado antes de su presentación. No constituye asesoramiento jurídico.**  
-> Versión de la LEC y de la LAU verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Fundamento procesal: Art. 250.1.1 LEC. Fundamento sustantivo: Art. 27.2.a) LAU.
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL_INMUEBLE}}
 
 En {{LUGAR}}, a {{FECHA_DEMANDA}}
@@ -83,14 +77,3 @@ Es justicia que pido en {{LUGAR}}, a {{FECHA_DEMANDA}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado antes de su presentación.  
-> 2. Versión de la LEC y de la LAU verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Competencia del tribunal del lugar donde esté sita la finca (Art. 52.1.7 LEC).  
-> 4. La LO 1/2025 exige acreditar el intento previo de un MASC (Art. 403.2 LEC). Conservar el justificante.  
-> 5. El demandado puede enervar la acción pagando o consignando (Art. 22.4 LEC), salvo requerimiento fehaciente de pago con 30 días de antelación sin resultado.  
-> 6. En desahucios de vivienda pueden aplicar suspensiones extraordinarias del lanzamiento por vulnerabilidad y traslado a servicios sociales. Verificar la normativa vigente.  
-> 7. En el juicio verbal reformado por la LO 1/2025, la proposición de prueba y las alegaciones sobre excepciones procesales se realizan por escrito.

@@ -21,8 +21,7 @@ España — Código Civil (CC), Ley de Enjuiciamiento Civil (LEC), Ley de Arrend
 
 - **Lenguaje:** Jurídico formal, en el idioma del documento que fija la sección 0 del CLAUDE.md global. Sin ambigüedad: cada obligación debe tener sujeto, verbo y consecuencia jurídica clara.
 - **Formato general:** Cláusulas y fundamentos numerados ordenadamente.
-- **Marca de Agua:** Incluye obligatoriamente un header al inicio de todo documento generado:
-  `> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.`
+- **Documento limpio:** el archivo generado contiene solo el instrumento, listo para imprimir y firmar, sin avisos ni notas. Las indicaciones prácticas se comunican en el chat.
 
 ## Tono y Estilo del Chat (Mandatorio para todo texto visible al cliente)
 

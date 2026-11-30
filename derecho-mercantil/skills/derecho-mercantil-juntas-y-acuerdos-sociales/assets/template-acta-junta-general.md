@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado mercantilista o notario antes de su firma, elevación a público o inscripción. No constituye asesoramiento jurídico vinculante.
-
 # ACTA DE LA JUNTA GENERAL {{CARACTER_JUNTA_MAYUSCULAS}} DE SOCIOS DE {{DENOMINACION_SOCIAL}}
 
 ## I. DATOS DE LA REUNIÓN

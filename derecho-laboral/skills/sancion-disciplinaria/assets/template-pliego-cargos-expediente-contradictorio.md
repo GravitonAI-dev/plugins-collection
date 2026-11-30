@@ -1,10 +1,5 @@
 # PLIEGO DE CARGOS — APERTURA DE EXPEDIENTE CONTRADICTORIO
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA INSTRUCTORA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -76,12 +71,3 @@ Recibo copia del presente pliego de cargos en fecha {{FECHA_RECIBI: fecha (DD/MM
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. El expediente contradictorio es **preceptivo** para sancionar por falta grave o muy grave a representantes legales de los trabajadores y delegados sindicales (artículo 68.a del Estatuto de los Trabajadores y artículo 10.3 de la Ley Orgánica 11/1985 de Libertad Sindical), y siempre que lo exija el convenio colectivo. Su omisión determina la nulidad de la sanción.  
-> 3. La apertura del expediente **no interrumpe por sí sola** todos los plazos de prescripción de faltas en todos los convenios: verificar el artículo 60.2 del Estatuto de los Trabajadores y la regulación convencional antes de dilatar la instrucción.  
-> 4. La sanción que finalmente se imponga no podrá fundarse en hechos distintos de los imputados en este pliego.  
-> 5. Conservar el acuse de recibo del trabajador y de la representación legal, así como constancia de todas las actuaciones del expediente.

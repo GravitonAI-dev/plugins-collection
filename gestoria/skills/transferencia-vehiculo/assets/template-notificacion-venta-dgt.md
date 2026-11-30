@@ -1,10 +1,5 @@
 # NOTIFICACIÓN DE VENTA DE VEHÍCULO — {{MATRICULA}}
 
-> **DRAFT — para revisión por un gestor o profesional antes de su presentación. No constituye asesoramiento jurídico ni fiscal.**
-> Normativa y tasas verificadas: {{FECHA_VERIFICACION}} (RGV, RD 2822/1998; tasas Sede DGT).
-
----
-
 ## A LA JEFATURA PROVINCIAL DE TRÁFICO DE {{PROVINCIA_VENDEDOR}}
 
 ## 1. Hoja de datos
@@ -68,10 +63,3 @@ Firma del interesado:
 
 ___________________________
 {{NOMBRE_VENDEDOR}}
-
----
-
-> **Advertencias:**
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un profesional antes de su presentación.
-> 2. La notificación de venta permite al vendedor dejar de figurar como titular, pero no sustituye al cambio de titularidad, que corresponde al comprador.
-> 3. Conservar el justificante de la notificación como prueba de la fecha de la transmisión.

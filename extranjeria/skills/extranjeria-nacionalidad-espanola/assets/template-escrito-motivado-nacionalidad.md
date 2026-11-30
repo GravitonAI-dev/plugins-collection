@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # ESCRITO DE SOLICITUD DE NACIONALIDAD ESPAÑOLA POR RESIDENCIA
 
 **A la {{ORGANO_COMPETENTE: denominación exacta del órgano competente, verificada}}**

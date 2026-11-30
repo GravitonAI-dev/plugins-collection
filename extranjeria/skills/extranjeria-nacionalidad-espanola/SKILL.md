@@ -49,13 +49,14 @@ inputs:
   - historial_residencia: fecha de entrada en España, autorizaciones sucesivas y periodos de ausencia del territorio
   - documentacion_disponible: documentos de que ya dispone y su estado de legalización y traducción
 outputs:
-  - expediente_nacionalidad: documento completo en markdown, DRAFT, con la relación documental numerada y el régimen de legalización de cada documento extranjero
+  - expediente_nacionalidad: documento completo en markdown, con la relación documental numerada y el régimen de legalización de cada documento extranjero
 references:
   - references/fuentes-plantillas-validadas.md
   - references/plazos-de-residencia-y-computo.md
   - references/pruebas-ccse-y-dele.md
   - references/documentacion-legalizacion-y-traduccion.md
   - references/tramitacion-plazos-y-recursos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-hoja-datos-solicitud-nacionalidad.md
   - assets/template-escrito-motivado-nacionalidad.md
@@ -65,8 +66,6 @@ assets:
 ---
 
 # Preparar el Expediente de Nacionalidad Española por Residencia
-
-> DRAFT — para revisión por un abogado colegiado antes de su presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -261,13 +260,14 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado colegiado antes de su presentación.
 - **Plazo de resolución y silencio:** informar del plazo legal de resolución y del sentido del silencio transcurrido, con el precepto verificado, y de que el silencio no impide que el expediente se resuelva después.
 - **Juramento o promesa:** tras la concesión hay un plazo para comparecer a jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes. Advertir de ese plazo y de la consecuencia de dejarlo pasar.
 - **Vigencia de los certificados:** las certificaciones registrales extranjeras, los antecedentes penales y los certificados de las pruebas tienen vigencia propia. Comprobarla antes de presentar.
 - **Conservación:** copia sellada o justificante de presentación y número de expediente.
 - **Renuncia a la nacionalidad anterior:** advertir de que el régimen de doble nacionalidad depende del país de origen y de los convenios aplicables, y remitir su comprobación al caso concreto.
 - **Cambios de domicilio:** comunicarlos durante la tramitación, porque las notificaciones se dirigen al domicilio declarado y un requerimiento no recibido se tiene por notificado.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 

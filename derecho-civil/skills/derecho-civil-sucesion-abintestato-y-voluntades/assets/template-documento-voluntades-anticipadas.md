@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
-
 # DOCUMENTO DE VOLUNTADES ANTICIPADAS (INSTRUCCIONES PREVIAS)
 
 ## I. OTORGANTE

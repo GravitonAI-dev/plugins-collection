@@ -1,13 +1,4 @@
-> DRAFT — para revisión por el responsable de cumplimiento del despacho antes de incorporarlo al expediente. No constituye asesoramiento jurídico definitivo.
-
 # Lista de Comprobación de Diligencia Debida por Expediente
-
-> Asset de apoyo para la skill `prevencion-blanqueo`. Documento de uso interno del despacho.
->
-> **Este documento no contiene marcadores de plantilla:** es una lista de verificación que el
-> profesional recorre expediente por expediente. Los umbrales, plazos y relaciones de medidas que
-> aparecen enunciados de forma genérica **deben verificarse en el texto vigente de la Ley 10/2010 y
-> de su reglamento** antes de aplicarlos a un caso concreto.
 
 ---
 

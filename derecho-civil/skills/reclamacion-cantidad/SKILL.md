@@ -49,16 +49,17 @@ inputs:
   - datos_monitorio_previo: juzgado, número de autos y cuantía (solo oposición o demanda del Art. 818.2)
   - motivos_oposicion: alcance (total / parcial) y razones fundadas (solo oposición)
 outputs:
-  - peticion_monitorio: petición inicial de proceso monitorio en markdown, DRAFT
-  - demanda_juicio_verbal: demanda de juicio verbal de reclamación de cantidad en markdown, DRAFT
-  - demanda_juicio_ordinario: demanda de juicio ordinario de reclamación de cantidad en markdown, DRAFT
-  - oposicion_monitorio: escrito de oposición a proceso monitorio en markdown, DRAFT
-  - burofax_masc: opcional, burofax de requerimiento previo de pago en markdown, DRAFT
+  - peticion_monitorio: petición inicial de proceso monitorio en markdown
+  - demanda_juicio_verbal: demanda de juicio verbal de reclamación de cantidad en markdown
+  - demanda_juicio_ordinario: demanda de juicio ordinario de reclamación de cantidad en markdown
+  - oposicion_monitorio: escrito de oposición a proceso monitorio en markdown
+  - burofax_masc: opcional, burofax de requerimiento previo de pago en markdown
 references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/lec-vias-reclamacion-cantidad.md
   - references/masc-requisito-procedibilidad-lo1-2025.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-burofax-masc-reclamacion.md
   - assets/template-demanda-juicio-ordinario.md
@@ -68,8 +69,6 @@ assets:
 ---
 
 # Reclamación de Cantidad
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -278,7 +277,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

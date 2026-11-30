@@ -66,22 +66,21 @@ inputs:
   - medidas_provisionales: en la vía contenciosa, si se interesan
   - partido_judicial: competencia del art. 769.3 LEC
 outputs:
-  - pacto_relaciones_familiares: pacto de relaciones familiares en markdown, DRAFT
+  - pacto_relaciones_familiares: pacto de relaciones familiares en markdown
   - demanda_medidas_paternofiliales: >
-      demanda conjunta de mutuo acuerdo o demanda contenciosa de medidas paternofiliales en markdown, DRAFT (un mismo asset con dos variantes condicionales)
+      demanda conjunta de mutuo acuerdo o demanda contenciosa de medidas paternofiliales en markdown (un mismo asset con dos variantes condicionales)
 references:
   - references/cc-medidas-hijos-no-matrimoniales.md
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/lec-proceso-medidas-paternofiliales.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-medidas-paternofiliales.md
   - assets/template-pacto-relaciones-familiares.md
 ---
 
 # Fijar las Medidas Relativas a los Hijos de Progenitores no Casados
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -311,7 +310,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

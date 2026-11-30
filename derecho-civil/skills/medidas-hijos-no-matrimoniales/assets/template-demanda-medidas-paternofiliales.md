@@ -1,11 +1,3 @@
-
-
-> **DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Código Civil y de la Ley de Enjuiciamiento Civil verificada en el BOE: {{FECHA_VERIFICACION_NORMATIVA}}  
-> Proceso sobre guarda, custodia y alimentos de hijos menores del artículo 748.4.º de la Ley de Enjuiciamiento Civil.  
-
----
-
 ## AL JUZGADO DE PRIMERA INSTANCIA DE {{PARTIDO_JUDICIAL}}
 
 ## HECHOS
@@ -57,14 +49,3 @@ Es justicia que pido en {{LUGAR_DEMANDA}}, a {{FECHA_DEMANDA}}.
 Firma del Procurador: ___________________________
 
 Firma del Letrado: ___________________________
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT generado automáticamente. Debe ser revisado por un abogado colegiado antes de su presentación.  
-> 2. Versión del Código Civil y de la Ley de Enjuiciamiento Civil verificada: {{FECHA_VERIFICACION_NORMATIVA}}.  
-> 3. Al ser los interesados menores de edad, la intervención del Ministerio Fiscal es preceptiva (artículo 749.2 de la Ley de Enjuiciamiento Civil).  
-> 4. La pensión de alimentos no se abona sino desde la fecha de interposición de la demanda (artículo 148 del Código Civil): no cabe reclamar por esta vía mensualidades anteriores.  
-> 5. Este procedimiento no permite pretensiones ajenas a la guarda, la custodia y los alimentos de los hijos menores. No cabe en el la liquidación de bienes comunes ni la pensión compensatoria del artículo 97 del Código Civil.  
-
-> {{NUMERO_ADVERTENCIA_VIOLENCIA}}. Si existe violencia de género o doméstica, la competencia corresponde a la Sección de Violencia sobre la Mujer (artículo 89, apartados 6 y 7, de la Ley Orgánica del Poder Judicial, y artículo 44 de la Ley Orgánica 1/2004), está vedada la utilización de los medios adecuados de solución de controversias y de la mediación (artículo 89.9 de la Ley Orgánica del Poder Judicial) y no procede la guarda conjunta (artículo 92.7 del Código Civil): este modelo NO es aplicable.

@@ -52,14 +52,15 @@ inputs:
   - cuadro_clinico: dolencias, limitaciones funcionales e informes médicos disponibles con su fecha y facultativo
   - fundamentos: motivos de la impugnación
 outputs:
-  - reclamacion_previa: escrito de reclamación administrativa previa en markdown, DRAFT, listo para su presentación
-  - demanda_seguridad_social: demanda ante el Juzgado de lo Social en markdown, DRAFT
+  - reclamacion_previa: escrito de reclamación administrativa previa en markdown, listo para su presentación
+  - demanda_seguridad_social: demanda ante el Juzgado de lo Social en markdown
 references:
   - references/fuentes-plantillas-validadas.md
   - references/reclamacion-previa-y-plazos.md
   - references/grados-de-incapacidad-permanente.md
   - references/alta-medica-y-disconformidad.md
   - references/prueba-medica-y-expediente.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-demanda-seguridad-social.md
   - assets/template-escrito-disconformidad-alta-medica.md
@@ -68,8 +69,6 @@ assets:
 ---
 
 # Generar los Escritos de Impugnación en Materia de Seguridad Social
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -242,13 +241,14 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de su firma y presentación.
 - **Plazo:** recordar la fecha límite calculada y que el plazo es de caducidad. Presentar por registro con **justificante fechado** o por la sede electrónica de la entidad, conservando el acuse.
 - **Silencio administrativo:** si la entidad no resuelve en plazo, la reclamación se entiende denegada y se abre el plazo para demandar. Anotar la fecha en que se produce el silencio para no perder el plazo judicial esperando una respuesta que puede no llegar.
 - **Conciliación no aplicable:** en esta materia no hay que presentar papeleta, y presentarla no suspende ningún plazo.
 - **Prueba médica:** los informes de especialista con pruebas objetivas y descripción de limitaciones funcionales son la prueba decisiva. Un informe que solo consigna diagnósticos, sin limitaciones, tiene poco valor. Valorar un informe pericial de valoración del daño corporal cuando el asunto lo justifique.
 - **Compatibilidad y efectos:** advertir de las reglas de compatibilidad de cada grado con el trabajo, de la revisión periódica del grado reconocido, y del efecto de la reincorporación al trabajo sobre la prestación.
 - **Justicia gratuita:** las personas beneficiarias del sistema de la Seguridad Social tienen reconocido el derecho a la asistencia jurídica gratuita en el orden social en los términos legalmente previstos. Verificar el alcance vigente antes de informar.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -264,4 +264,4 @@ Anuncios fijos:
 8. **Profesión habitual:** no redactar una impugnación de grado sin una descripción real y detallada de las tareas del puesto. Es el argumento central y su omisión debilita el escrito.
 9. **Cita de jurisprudencia:** prohibido citar sentencias o doctrina no verificadas en esta misma sesión mediante `web_search` en una fuente oficial.
 10. **Solicitud del expediente:** pedir siempre la aportación del expediente administrativo completo con el historial clínico y los dictámenes, tanto en la reclamación previa como en la demanda.
-11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+11. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

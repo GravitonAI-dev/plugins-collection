@@ -1,5 +1,3 @@
-> DRAFT — para revisión por un abogado especialista en extranjería antes de su presentación. No constituye asesoramiento jurídico definitivo.
-
 # RECURSO {{TIPO_RECURSO_MAYUSCULAS}} CONTRA RESOLUCIÓN DE EXTRANJERÍA
 
 **AL {{ORGANO_DESTINATARIO}}**

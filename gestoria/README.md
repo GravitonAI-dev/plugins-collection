@@ -2,7 +2,7 @@
 
 Plugin de GravitonAI para la preparación de trámites administrativos de gestoría en España, verificando siempre la normativa y las tasas vigentes en el BOE y en la sede de cada organismo. Genera la solicitud o escrito, la hoja de datos para el formulario oficial y el checklist de documentos, tasas y organismo de presentación.
 
-Salida en DRAFT markdown para revisión profesional en el editor. La presentación telemática automática se abordara más adelante (conectores por API y presentación asistida por navegador con firma humana).
+Salida en markdown en el editor, lista para imprimir y firmar. La presentación telemática automática se abordara más adelante (conectores por API y presentación asistida por navegador con firma humana).
 
 ---
 
@@ -17,9 +17,8 @@ Salida en DRAFT markdown para revisión profesional en el editor. La presentaci�
 ## Qué NO hace
 
 - No presta asesoramiento jurídico ni redacta demandas (para eso, los plugins de derecho).
-- No presenta todavía los trámites de forma automática; genera el DRAFT e indica el organismo y la vía.
+- No presenta todavía los trámites de forma automática; genera el documento e indica el organismo y la vía.
 - No calcula con carácter definitivo cuotas ni impuestos: los importes se entregan como estimación y deben verificarse.
-- No sustituye la revisión por un gestor colegiado o profesional competente.
 
 ---
 
@@ -33,7 +32,7 @@ Invocación: `/gestoria:transferencia-vehiculo`
 
 Inputs: rol (comprador / vendedor / ambos); datos del vehículo (matrícula, bastidor, marca, modelo, fecha 1a matriculación); datos de vendedor y comprador; precio y fecha; comunidad autónoma (ITP); estado de la ITV.
 
-Output: contrato de compraventa, solicitud de cambio de titularidad (hoja de datos + checklist + tasa) y notificación de venta, en markdown, DRAFT.
+Output: contrato de compraventa, solicitud de cambio de titularidad (hoja de datos + checklist + tasa) y notificación de venta, en markdown.
 
 ### `alta-baja-autonomo`
 
@@ -43,7 +42,7 @@ Invocación: `/gestoria:alta-baja-autonomo`
 
 Inputs: tipo de operación (alta / baja); datos del interesado; actividad y epígrafe IAE; fecha de inicio o de cese; rendimientos netos previstos (para el tramo); régimen de IVA e IRPF; tarifa plana; domicilio de la actividad.
 
-Output: hojas de datos del alta o baja censal (036) y del alta o baja en RETA (con cuota estimada en el alta) y checklist de documentos, sedes y plazos, en markdown, DRAFT.
+Output: hojas de datos del alta o baja censal (036) y del alta o baja en RETA (con cuota estimada en el alta) y checklist de documentos, sedes y plazos, en markdown.
 
 ### `alta-baja-seguridad-social`
 
@@ -53,7 +52,7 @@ Invocación: `/gestoria:alta-baja-seguridad-social`
 
 Inputs: tipo de operación (alta / baja); sujeto (afiliación inicial / empresa / trabajador / empleada de hogar); datos del empleador (CIF, CCC); datos del trabajador (nombre, NIF, NUSS, grupo de cotización); fecha de efectos; tipo de contrato.
 
-Output: hoja de datos del modelo TA correspondiente, checklist de documentos, organismo (TGSS) y vía (Import@ss / Sistema RED) y plazos, en markdown, DRAFT.
+Output: hoja de datos del modelo TA correspondiente, checklist de documentos, organismo (TGSS) y vía (Import@ss / Sistema RED) y plazos, en markdown.
 
 ### `liquidacion-impuesto-sucesiones`
 
@@ -63,7 +62,7 @@ Invocación: `/gestoria:liquidacion-impuesto-sucesiones`
 
 Inputs: comunidad autónoma; datos del causante y del heredero (grupo I-IV); caudal hereditario (inventario y valores); cargas y deudas; seguros de vida; ajuar; vivienda habitual; empresa familiar; discapacidad.
 
-Output: borrador del modelo 650 (base y cuota estimada, marcada para verificar) y checklist de documentación, organismo y plazo (6 meses), en markdown, DRAFT. Avisa de la plusvalía municipal.
+Output: borrador del modelo 650 (base y cuota estimada, marcada para verificar) y checklist de documentación, organismo y plazo (6 meses), en markdown. Avisa de la plusvalía municipal.
 
 ### `extranjeria-residencia` — trasladada
 

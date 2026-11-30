@@ -1,11 +1,5 @@
 # COMUNICACIÓN DE NO SUPERACIÓN DEL PERIODO DE PRUEBA — {{RAZON_SOCIAL_EMPRESA: razón social}} a {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.**  
-> Versión del Estatuto de los Trabajadores verificada en el BOE: {{FECHA_VERIFICACION_ET: fecha (DD/MM/AAAA)}}  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
----
-
 **EMPRESA**  
 {{RAZON_SOCIAL_EMPRESA: razón social}}  
 CIF {{CIF_EMPRESA: CIF/NIF}}  
@@ -53,12 +47,3 @@ Recibo copia de la presente comunicación en fecha {{FECHA_RECIBI: fecha (DD/MM/
 
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma y entrega.  
-> 2. La resolución durante el periodo de prueba no requiere expresión de causa. **No debe consignarse motivo alguno** en la comunicación: hacerlo abre la puerta a discutir esa causa en juicio.  
-> 3. Verificar antes de la entrega que el pacto de periodo de prueba consta **por escrito** en el contrato, que no ha expirado y que su duración respeta el límite del convenio o, en su defecto, del artículo 14.1 del Estatuto de los Trabajadores. Sin pacto escrito y vigente, la extinción sería un despido.  
-> 4. Es nula la resolución que responda a un motivo discriminatorio o lesivo de derechos fundamentales, señaladamente en situación de embarazo. Verificar la ausencia de tales circunstancias antes de la entrega.  
-> 5. La interrupción del periodo de prueba por incapacidad temporal, nacimiento, adopción, guarda o violencia de género solo computa como suspensión si así se pactó expresamente (artículo 14.3).

@@ -55,7 +55,7 @@ inputs:
   - fechas_actividad: fecha del requerimiento, de la respuesta, de las sesiones celebradas y de la terminación
   - contenido_acuerdo: obligaciones asumidas por cada parte, plazos, forma de pago y garantías
 outputs:
-  - documento_masc: documento completo en markdown, DRAFT, con la mención expresa de los preceptos que lo amparan y la advertencia sobre su eficacia procesal
+  - documento_masc: documento completo en markdown, con la mención expresa de los preceptos que lo amparan y la advertencia sobre su eficacia procesal
 references:
   - references/fuentes-plantillas-validadas.md
   - references/masc-tipos-y-requisitos.md
@@ -71,8 +71,6 @@ assets:
 ---
 
 # Producir los Documentos del Medio Adecuado de Solución de Controversias
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma o presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -279,7 +277,6 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado colegiado antes de su remisión o presentación.
 - **Constancia fehaciente:** conservar el justificante del contenido, de la fecha de envío y de la recepción o del rechazo. Sin esa prueba, el intento no queda acreditado.
 - **Efecto sobre los plazos:** informar del efecto que la actividad negociadora produce sobre la prescripción y sobre la caducidad, con la redacción vigente verificada, y del momento en que el cómputo se reanuda.
 - **Terminación del intento:** explicar cuándo se entiende intentado sin acuerdo y por tanto cumplido el requisito, señaladamente por rechazo expreso, por incomparecencia injustificada a una citación válida y por transcurso del plazo máximo de duración sin acuerdo.

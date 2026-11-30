@@ -1,8 +1,5 @@
 # ACUERDO DE EXTINCIÓN DEL CONTRATO DE TRABAJO POR MUTUO ACUERDO — {{RAZON_SOCIAL_EMPRESA: razón social}} y {{NOMBRE_TRABAJADOR: nombre y apellidos}}
 
-> **DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.**  
-> Convenio colectivo aplicable: {{DENOMINACION_CONVENIO: denominación y ámbito del convenio colectivo}} (código {{CODIGO_CONVENIO: código de convenio}})
-
 En {{LUGAR_FIRMA: localidad}}, a {{FECHA_ACUERDO: fecha (DD/MM/AAAA)}}
 
 ---
@@ -70,13 +67,3 @@ Fdo.: {{NOMBRE_REPRESENTANTE: nombre y apellidos}}
 **LA PERSONA TRABAJADORA**  
 Fdo.: {{NOMBRE_TRABAJADOR: nombre y apellidos}}  
 DNI/NIE {{DNI_TRABAJADOR: DNI/NIE}}
-
----
-
-> **Advertencias:**  
-> 1. Este documento es un DRAFT. Debe ser revisado por un abogado o graduado social colegiado antes de su firma.  
-> 2. **La extinción por mutuo acuerdo NO constituye situación legal de desempleo y no da derecho a la prestación contributiva.** Es la consecuencia más importante de esta figura y debe explicarse a la persona trabajadora antes de la firma. Si lo que se pretende es documentar un despido con indemnización pactada, el cauce adecuado es distinto —habitualmente el acuerdo en el acto de conciliación—, y la calificación como mutuo acuerdo perjudica gravemente a la persona trabajadora.  
-> 3. **Fiscalidad:** la cantidad pactada en una extinción por mutuo acuerdo **no goza de la exención** aplicable a las indemnizaciones por despido, por no derivar de una obligación legal, y tributa íntegramente como rendimiento del trabajo. Verificar el tratamiento vigente antes de fijar el importe y la retención.  
-> 4. No incluir cláusulas de renuncia genérica al ejercicio de acciones ni de renuncia a derechos indisponibles: son contrarias al artículo 3.5 del Estatuto de los Trabajadores.  
-> 5. Un acuerdo alcanzado bajo presión, con vicio del consentimiento o sin información veraz sobre sus consecuencias es impugnable.  
-> 6. Debe tramitarse la baja en la Seguridad Social con efectos de la fecha pactada, teniendo en cuenta los días de vacaciones no disfrutadas que se liquiden.

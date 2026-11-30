@@ -50,8 +50,8 @@ inputs:
   - datos_notaria: notaría designada, población, fecha prevista de otorgamiento
   - comunidad_autonoma_residencia: para la advertencia del Impuesto sobre Sucesiones
 outputs:
-  - minuta_testamento_abierto: minuta de testamento abierto para llevar a la notaría, markdown, DRAFT
-  - checklist_planificacion_sucesoria: checklist de documentación, decisiones y avisos fiscales, markdown, DRAFT
+  - minuta_testamento_abierto: minuta de testamento abierto para llevar a la notaría, markdown
+  - checklist_planificacion_sucesoria: checklist de documentación, decisiones y avisos fiscales, markdown
 references:
   - references/cc-desheredacion-causas-tasadas.md
   - references/cc-formas-revocacion-y-sustituciones.md
@@ -59,14 +59,13 @@ references:
   - references/estilo-redaccion-escritos.md
   - references/fuentes-plantillas-validadas.md
   - references/vecindad-civil-y-ambito-de-la-skill.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-checklist-planificacion-sucesoria.md
   - assets/template-minuta-testamento-abierto.md
 ---
 
 # Planificación Sucesoria en Vida: Minuta de Testamento Abierto
-
-> DRAFT — para revisión por un abogado colegiado antes de su firma. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -302,7 +301,10 @@ Al rellenar cualquier hoja, aplica el estilo de `references/estilo-redaccion-esc
 
 Aplica rigurosamente las directivas `REG-FDB-01` y `REG-CLO-01` de `CLAUDE.md`:
 1. **Menú de Revisión Final (REG-FDB-01):** Presenta el menú interactivo de 5 opciones de realimentación y revisión.
-2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (carácter DRAFT, plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+2. **Advertencias Preceptivas de Cierre (REG-CLO-01):** Al dar por finalizado el documento (opción 5), emite las advertencias obligatorias de cierre (plazos de liquidación tributaria en 30 días hábiles cuando proceda, y elevación a instrumento público ante Notario para eficacia registral o ejecutiva).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
+
 ---
 
 ## Límites Legales y Guardrails de Dominio (Gobernados por Vectores)

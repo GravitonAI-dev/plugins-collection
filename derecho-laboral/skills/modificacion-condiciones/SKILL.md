@@ -55,13 +55,14 @@ inputs:
   - condiciones_nuevas: condición que se implanta y fecha de efectos
   - convenio_colectivo: denominación, ámbito y código
 outputs:
-  - documento_modificacion: comunicación o escrito completo en markdown, DRAFT, con acuse de recibo
+  - documento_modificacion: comunicación o escrito completo en markdown, con acuse de recibo
 references:
   - references/fuentes-plantillas-validadas.md
   - references/art41-modificacion-sustancial.md
   - references/art40-movilidad-geografica.md
   - references/art39-movilidad-funcional.md
   - references/opciones-del-trabajador-y-plazos.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-comunicacion-modificacion-sustancial-art41.md
   - assets/template-comunicacion-movilidad-funcional-art39.md
@@ -70,8 +71,6 @@ assets:
 ---
 
 # Generar el Documento de Modificación de Condiciones de Trabajo
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y entrega. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -228,11 +227,12 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de la firma y entrega.
 - **Plazo de impugnación:** 20 días hábiles desde la notificación, sin necesidad de conciliación previa en el proceso del artículo 138 de la Ley 36/2011. Verificar este extremo antes de informar de él.
 - **Extinción indemnizada:** el ejercicio del derecho de rescisión es incompatible con la impugnación de la medida; el trabajador debe elegir, y conviene asesorarle antes de que lo haga.
 - **Fraude por acumulación:** si en los noventa días siguientes se adoptan nuevas medidas de la misma naturaleza que superen los umbrales sin periodo de consultas, todas ellas serán nulas.
 - **Extinción por voluntad del trabajador:** cuando la modificación redunde en menoscabo de la dignidad del trabajador, este puede solicitar la extinción del contrato con la indemnización del despido improcedente (artículo 50.1.a).
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -247,4 +247,4 @@ Anuncios fijos:
 7. **Derecho de rescisión indemnizada:** informar siempre de él en el propio documento cuando la materia afectada lo genere, con su módulo y su tope. Omitirlo no lo extingue y agrava la posición de la empresa.
 8. **Movilidad funcional:** dentro del grupo profesional no requiere causa; fuera de él exige razones técnicas u organizativas y se limita al tiempo imprescindible, sin menoscabo de la dignidad ni perjuicio de la formación y promoción profesional. Nunca redactar una encomienda indefinida de funciones inferiores.
 9. **Cero invención:** no inventar causas, datos económicos, cifras de producción ni artículos de convenio. Los datos no aportados permanecen como marcador con su nombre propio de plantilla.
-10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+10. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.

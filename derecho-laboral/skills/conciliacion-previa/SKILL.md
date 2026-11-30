@@ -50,15 +50,16 @@ inputs:
   - fecha_hecho_impugnado: fecha de efectos del despido, de notificación de la sanción o de devengo de la deuda
   - cantidades_reclamadas: desglose por conceptos y periodos, con su total
 outputs:
-  - papeleta_conciliacion: papeleta completa en markdown, DRAFT, lista para su presentación
-  - burofax_reclamacion: carta de reclamación extrajudicial en markdown, DRAFT, para envío por burofax
-  - acuerdo_conciliatorio: propuesta de acuerdo en markdown, DRAFT, para su elevación al acta
+  - papeleta_conciliacion: papeleta completa en markdown, lista para su presentación
+  - burofax_reclamacion: carta de reclamación extrajudicial en markdown, para envío por burofax
+  - acuerdo_conciliatorio: propuesta de acuerdo en markdown, para su elevación al acta
 references:
   - references/fuentes-plantillas-validadas.md
   - references/conciliacion-previa-y-excepciones.md
   - references/plazos-suspension-y-caducidad.md
   - references/contenido-de-la-papeleta.md
   - references/organismos-de-conciliacion.md
+  - references/indicaciones-entrega.md
 assets:
   - assets/template-acuerdo-conciliatorio.md
   - assets/template-burofax-reclamacion-cantidades.md
@@ -68,8 +69,6 @@ assets:
 ---
 
 # Generar los Documentos de la Conciliación Previa
-
-> DRAFT — para revisión por un abogado o graduado social colegiado antes de su firma y presentación. No constituye asesoramiento jurídico definitivo.
 
 ---
 
@@ -230,12 +229,13 @@ Anuncios fijos:
 ```
 
 ### Advertencias Legales Preceptivas de Cierre
-- **Carácter DRAFT:** revisión por abogado o graduado social colegiado antes de su presentación.
 - **Efecto sobre los plazos:** la presentación de la solicitud **suspende** los plazos de caducidad e **interrumpe** los de prescripción. El cómputo de la caducidad se reanuda al día siguiente de intentada la conciliación o transcurridos quince días hábiles desde su presentación sin que se haya celebrado; y en todo caso, transcurridos treinta días, se tiene por terminado el procedimiento y cumplido el trámite.
 - **Cálculo del plazo restante:** recuerda al usuario cuántos días hábiles quedarán tras la conciliación para presentar la demanda, y adviértele de que presentar la papeleta el último día deja un margen mínimo.
 - **Asistencia obligatoria:** consecuencias de la incomparecencia de cada parte.
 - **Conservar copia sellada** de la papeleta con su fecha de presentación y la certificación del acto de conciliación: son documentos que deben acompañarse a la demanda.
 - **Eficacia del acuerdo:** lo acordado en conciliación tiene fuerza ejecutiva entre las partes sin necesidad de ratificación judicial, y se lleva a efecto por el trámite de ejecución de sentencias.
+
+**Indicaciones de entrega:** al entregar o cerrar cada documento, lee `references/indicaciones-entrega.md` y comunica en el chat las que correspondan a ese documento. El archivo no lleva avisos ni notas: contiene solo el instrumento, listo para imprimir y firmar.
 
 ---
 
@@ -249,4 +249,4 @@ Anuncios fijos:
 6. **Codemandados:** preguntar siempre por grupos de empresas, contratas, subcontratas, empresas de trabajo temporal y sucesión de empresa, y dirigir la papeleta contra todas las posibles responsables solidarias.
 7. **Domicilios de citación:** consignar domicilio social y de centro de trabajo. Un domicilio erróneo frustra el acto y consume el plazo.
 8. **Cero invención:** no inventar hechos, fechas, importes ni organismos. Los datos no aportados permanecen como marcador con su nombre propio de plantilla. El nombre exacto del organismo competente se verifica con `web_search`, nunca se escribe de memoria.
-9. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que el cliente y el profesional que revise vean qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
+9. **Sintaxis de los marcadores (`{{CLAVE: tipo de dato}}`):** cada marcador de las plantillas indica, tras los dos puntos, el **tipo de dato** que espera. Al rellenarlo se sustituye el marcador **completo**, incluidos los dos puntos y la descripción del tipo, por el dato real: nunca debe quedar rastro de la anotación en el documento escrito. Los marcadores cuyo dato aún no exista se conservan **íntegros, con su clave y su tipo**, para que se vea qué falta y de qué naturaleza es. Está PROHIBIDO sustituir la clave propia del marcador por un literal genérico.
