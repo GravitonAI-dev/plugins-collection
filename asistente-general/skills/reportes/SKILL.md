@@ -172,7 +172,8 @@ tools:
   - fetch_url
   - search_workspace
 context_budget_kb: 40
-prompt_layers: []
+prompt_layers:
+  - estilo-redaccion
 references:
   - references/catalogo-reportes.md
   - references/maquetas-reportes.md

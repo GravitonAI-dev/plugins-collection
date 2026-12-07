@@ -134,7 +134,8 @@ plugins-collection/                       ← raíz del marketplace
 │
 ├── CLAUDE.md                             ← system prompt global (núcleo, va siempre)
 ├── prompts/
-│   └── documentos-legales.md             ← capa de reglas de documentos jurídicos (solo plugins que la declaran)
+│   ├── documentos-legales.md             ← capa de reglas de documentos jurídicos (solo plugins que la declaran)
+│   └── estilo-redaccion.md               ← capa de normas de estilo (lenguaje claro): la declaran todos
 ├── README.md                             ← este archivo
 ├── .gitignore
 │
@@ -167,7 +168,7 @@ plugins-collection/                       ← raíz del marketplace
 | Marketplace | `.claude-plugin/marketplace.json` | Orquestador | "Qué plugins hay y dónde están" |
 | Catálogos globales | `mcp_servers.json`, `agent_tools.json` | Orquestador + validadores | Fuente única de verdad sobre servers y tools |
 | System prompt global | `CLAUDE.md` raíz | Agente | Núcleo: idioma, identidad, triaje, forma de respuesta, archivos, fuentes |
-| Capas de prompt | `prompts/<capa>.md` | Agente (si el plugin la declara) | Reglas extra por familia de plugins; hoy `documentos-legales` |
+| Capas de prompt | `prompts/<capa>.md` | Agente (si el plugin la declara) | Reglas extra por familia de plugins; hoy `documentos-legales` y `estilo-redaccion` |
 | Plugin manifest | `<plugin>/.claude-plugin/plugin.json` | Orquestador | Identidad, skills listadas, autor |
 | Plugin MCP ref | `<plugin>/.mcp.json` | Orquestador | Qué servers necesita este plugin |
 | Plugin tools ref | `<plugin>/agent_tools.json` | Orquestador | Qué tools necesita este plugin (referencias por id) |
@@ -224,7 +225,7 @@ plugins-collection/                       ← raíz del marketplace
 
 **Regla clave**: las reglas de un plugin solo pueden **estrechar** las reglas globales, nunca ampliarlas.
 
-**Núcleo y capas**: el `CLAUDE.md` raíz es solo el núcleo (≤ 6.000 caracteres, lo vigila `scripts/validar_skills.py`) y entra siempre en el system prompt, con cualquier plugin. Lo demás vive en capas, `prompts/<capa>.md`, que el orquestador añade detrás del núcleo únicamente a los plugins que las declaran en `plugin.json` con `"prompt_layers": ["<capa>"]`. Hoy hay una, `documentos-legales` (triaje completo, clientes y partes, cláusulas, ciclo de archivos, epistemología jurídica, fuentes), que declaran todos los plugins de documentos; una skill concreta que no redacte documentos jurídicos se excluye con `prompt_layers: []` en el frontmatter de su `SKILL.md` (lo hace `reportes`, que así no paga la capa en cada llamada). Una capa nueva es un fichero más en `prompts/` y su nombre en los `plugin.json` que la necesiten.
+**Núcleo y capas**: el `CLAUDE.md` raíz es solo el núcleo (≤ 6.000 caracteres, lo vigila `scripts/validar_skills.py`) y entra siempre en el system prompt, con cualquier plugin. Lo demás vive en capas, `prompts/<capa>.md`, que el orquestador añade detrás del núcleo únicamente a los plugins que las declaran en `plugin.json` con `"prompt_layers": ["<capa>"]`. Hoy hay dos. `documentos-legales` (triaje completo, clientes y partes, cláusulas, ciclo de archivos, epistemología jurídica, fuentes) la declaran todos los plugins de documentos. `estilo-redaccion` (normas de lenguaje claro para todo lo que el asistente escribe, en el chat y en los documentos; destiladas de la «Guía de redacción judicial clara» del Ministerio de Justicia, ≤ 8.000 caracteres) la declaran todos los plugins sin excepción; donde la referencia de estilo de una skill es más específica, prevalece la de la skill. Una skill concreta fija sus propias capas con `prompt_layers` en el frontmatter de su `SKILL.md`, que prevalece sobre el `plugin.json`: `reportes` declara solo `estilo-redaccion` y así no paga la capa legal en cada llamada. Una capa nueva es un fichero más en `prompts/` y su nombre en los `plugin.json` que la necesiten.
 
 ### 6.5 `README.md`
 
@@ -259,7 +260,7 @@ Un plugin es una unidad de **dominio vertical** (legal comercial, privacidad, pr
   "version": "0.1.0",
   "description": "...",
   "author": { "name": "GravitonAI" },
-  "prompt_layers": ["documentos-legales"],
+  "prompt_layers": ["documentos-legales", "estilo-redaccion"],
   "skills": ["./skills/nda-review"],
   "agents": [],
   "hooks": []

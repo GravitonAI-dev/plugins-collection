@@ -13,7 +13,9 @@ Comprueba, sobre cada `*/skills/*/SKILL.md`:
   4. Capas        — el nucleo `CLAUDE.md` raiz no pasa de 6000 caracteres, cada capa
                     declarada en `prompt_layers` existe en `prompts/<capa>.md` y todo
                     plugin con skills de documentos (assets/) declara `documentos-legales`
-                    (una skill se excluye con `prompt_layers: []`; README, seccion 6.4).
+                    (una skill cambia las capas del plugin con su propio `prompt_layers`);
+                    todo plugin, y toda skill con `prompt_layers` propio, declara
+                    `estilo-redaccion`, que no pasa de 8000 caracteres (README, seccion 6.4).
 
 Uso:  python3 scripts/validar_skills.py   (desde la raiz del repositorio)
 Salida: informe por skill y codigo de salida 1 si hay algun fallo.
@@ -372,8 +374,9 @@ for _r in sorted(glob.glob('*/skills/*/references/*.md')):
 # ---------------------------------------------------------------- prompt global por capas (README, seccion 6.4)
 # El nucleo (CLAUDE.md raiz) va siempre al system prompt y por eso debe ser corto; las reglas de
 # documentos juridicos viven en prompts/documentos-legales.md y solo las reciben los plugins que
-# declaran la capa en plugin.json; una skill que no redacte documentos juridicos (reportes) se excluye con
-# `prompt_layers: []` en su propio frontmatter.
+# declaran la capa en plugin.json; una skill que no redacte documentos juridicos (reportes) fija sus
+# capas en su propio frontmatter. Las normas de estilo (prompts/estilo-redaccion.md) valen para todo
+# lo que se escribe, asi que ningun plugin ni skill puede quedarse sin ellas.
 _NUCLEO=open('CLAUDE.md',encoding='utf-8').read()
 if len(_NUCLEO)>6000: print(f"  FALLO CLAUDE.md raiz supera los 6000 caracteres ({len(_NUCLEO)}): lo que no sea nucleo va a prompts/<capa>.md"); FALLOS+=1
 for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
@@ -384,6 +387,17 @@ for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
         if not os.path.isfile(f'prompts/{_c}.md'): print(f"  FALLO capa declarada sin fichero prompts/{_c}.md: {_p}"); FALLOS+=1
     if glob.glob(f'{_p}/skills/*/assets/') and 'documentos-legales' not in _capas:
         print(f"  FALLO plugin con skills de documentos (assets/) sin la capa documentos-legales en prompt_layers: {_p}"); FALLOS+=1
+    if 'estilo-redaccion' not in _capas: print(f"  FALLO plugin sin la capa estilo-redaccion en prompt_layers: {_p}"); FALLOS+=1
+    for _s in sorted(glob.glob(f'{_p}/skills/*/SKILL.md')):
+        try: _cs=(_yaml.safe_load(open(_s,encoding='utf-8').read().split('\n---\n')[0].split('---\n',1)[-1]) or {}).get('prompt_layers')
+        except Exception: continue   # el YAML invalido ya se ha contado arriba
+        if _cs is None: continue
+        if not isinstance(_cs,list) or 'estilo-redaccion' not in _cs:
+            print(f"  FALLO skill con prompt_layers propio sin la capa estilo-redaccion: {_s.split('/skills/')[1][:-9]}"); FALLOS+=1
+        for _c in (_cs if isinstance(_cs,list) else []):
+            if not os.path.isfile(f'prompts/{_c}.md'): print(f"  FALLO capa declarada sin fichero prompts/{_c}.md: {_s.split('/skills/')[1][:-9]}"); FALLOS+=1
+_ESTILO=len(open('prompts/estilo-redaccion.md',encoding='utf-8').read()) if os.path.isfile('prompts/estilo-redaccion.md') else 0
+if _ESTILO>8000: print(f"  FALLO prompts/estilo-redaccion.md supera los 8000 caracteres ({_ESTILO}): va en todas las llamadas"); FALLOS+=1
 
 if TH or TC: FALLOS+=1
 print(("\nOK — catalogo coherente" if not FALLOS else f"\n{FALLOS} comprobaciones fallidas"))
