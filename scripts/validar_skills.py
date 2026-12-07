@@ -14,8 +14,8 @@ Comprueba, sobre cada `*/skills/*/SKILL.md`:
                     declarada en `prompt_layers` existe en `prompts/<capa>.md` y todo
                     plugin con skills de documentos (assets/) declara `documentos-legales`
                     (una skill cambia las capas del plugin con su propio `prompt_layers`);
-                    todo plugin, y toda skill con `prompt_layers` propio, declara
-                    `estilo-redaccion`, que no pasa de 8000 caracteres (README, seccion 6.4).
+                    todo plugin, y toda skill con `prompt_layers` propio, declara las capas
+                    obligatorias (`estilo-redaccion`, <= 8000 caracteres; README, seccion 6.4).
 
 Uso:  python3 scripts/validar_skills.py   (desde la raiz del repositorio)
 Salida: informe por skill y codigo de salida 1 si hay algun fallo.
@@ -274,7 +274,7 @@ def _reclamar(tabla, ident, duenio, tipo):
     if ident in tabla and tabla[ident]!=duenio:
         print(f"  FALLO {tipo} duplicado: '{ident}' lo reclaman {duenio} y {tabla[ident]}"); FALLOS+=1
     tabla.setdefault(ident, duenio)
-_SIDS={}
+_SIDS={}; _FRONTMATTER={}
 for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
     _n=_s.split('/skills/')[1][:-9]
     _fm=open(_s,encoding='utf-8').read().split('\n---\n')[0].split('---\n',1)[-1]
@@ -282,6 +282,7 @@ for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
     except Exception as _e:
         print(f"  FALLO frontmatter no es YAML valido (el backend perderia i18n): {_n} ({str(_e).splitlines()[0]})"); FALLOS+=1; continue
     _reclamar(_SIDS,_n,_n,'id de skill')
+    _FRONTMATTER[_n]=_y
     if _y.get('name')!=_s.split('/')[2]: print(f"  FALLO name del frontmatter distinto de la carpeta: {_s.split('/')[2]} (name: {_y.get('name')})"); FALLOS+=1
     if not str(_y.get('title') or '').strip(): print(f"  FALLO skill sin title: {_n}"); FALLOS+=1
     _dl=_y.get('document_language')
@@ -372,32 +373,27 @@ for _r in sorted(glob.glob('*/skills/*/references/*.md')):
             if _g.get('tipo') not in _TIPOS_MOTOR: print(f"  FALLO tipo de grafico desconocido en la maqueta {_maq}: {_id} {_g.get('tipo')}"); FALLOS+=1
 
 # ---------------------------------------------------------------- prompt global por capas (README, seccion 6.4)
-# El nucleo (CLAUDE.md raiz) va siempre al system prompt y por eso debe ser corto; las reglas de
-# documentos juridicos viven en prompts/documentos-legales.md y solo las reciben los plugins que
-# declaran la capa en plugin.json; una skill que no redacte documentos juridicos (reportes) fija sus
-# capas en su propio frontmatter. Las normas de estilo (prompts/estilo-redaccion.md) valen para todo
-# lo que se escribe, asi que ningun plugin ni skill puede quedarse sin ellas.
-_NUCLEO=open('CLAUDE.md',encoding='utf-8').read()
-if len(_NUCLEO)>6000: print(f"  FALLO CLAUDE.md raiz supera los 6000 caracteres ({len(_NUCLEO)}): lo que no sea nucleo va a prompts/<capa>.md"); FALLOS+=1
+# Lo que va en todas las llamadas tiene tope de caracteres; las capas obligatorias las declara todo
+# plugin y toda skill que fije sus propias capas en el frontmatter (que prevalece sobre el plugin.json).
+_CAPAS_OBLIGATORIAS=('estilo-redaccion',)
+for _f,_tope in (('CLAUDE.md',6000),('prompts/estilo-redaccion.md',8000)):
+    _len=len(open(_f,encoding='utf-8').read())
+    if _len>_tope: print(f"  FALLO {_f} supera los {_tope} caracteres ({_len}): va en todas las llamadas"); FALLOS+=1
+def _comprobar_capas(capas, duenio):
+    global FALLOS
+    if not isinstance(capas,list) or not all(isinstance(_c,str) and _KEBAB.match(_c) for _c in capas):
+        print(f"  FALLO prompt_layers no es una lista de nombres kebab-case: {duenio}"); FALLOS+=1; return
+    for _c in capas:
+        if not os.path.isfile(f'prompts/{_c}.md'): print(f"  FALLO capa declarada sin fichero prompts/{_c}.md: {duenio}"); FALLOS+=1
+    for _c in _CAPAS_OBLIGATORIAS:
+        if _c not in capas: print(f"  FALLO falta la capa obligatoria {_c} en prompt_layers: {duenio}"); FALLOS+=1
 for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
     _p=_pj.split('/')[0]; _capas=json.load(open(_pj,encoding='utf-8')).get('prompt_layers',[])
-    if not isinstance(_capas,list) or not all(isinstance(_c,str) and _KEBAB.match(_c) for _c in _capas):
-        print(f"  FALLO prompt_layers no es una lista de nombres kebab-case: {_p}"); FALLOS+=1; continue
-    for _c in _capas:
-        if not os.path.isfile(f'prompts/{_c}.md'): print(f"  FALLO capa declarada sin fichero prompts/{_c}.md: {_p}"); FALLOS+=1
-    if glob.glob(f'{_p}/skills/*/assets/') and 'documentos-legales' not in _capas:
+    _comprobar_capas(_capas,_p)
+    if glob.glob(f'{_p}/skills/*/assets/') and 'documentos-legales' not in (_capas if isinstance(_capas,list) else []):
         print(f"  FALLO plugin con skills de documentos (assets/) sin la capa documentos-legales en prompt_layers: {_p}"); FALLOS+=1
-    if 'estilo-redaccion' not in _capas: print(f"  FALLO plugin sin la capa estilo-redaccion en prompt_layers: {_p}"); FALLOS+=1
-    for _s in sorted(glob.glob(f'{_p}/skills/*/SKILL.md')):
-        try: _cs=(_yaml.safe_load(open(_s,encoding='utf-8').read().split('\n---\n')[0].split('---\n',1)[-1]) or {}).get('prompt_layers')
-        except Exception: continue   # el YAML invalido ya se ha contado arriba
-        if _cs is None: continue
-        if not isinstance(_cs,list) or 'estilo-redaccion' not in _cs:
-            print(f"  FALLO skill con prompt_layers propio sin la capa estilo-redaccion: {_s.split('/skills/')[1][:-9]}"); FALLOS+=1
-        for _c in (_cs if isinstance(_cs,list) else []):
-            if not os.path.isfile(f'prompts/{_c}.md'): print(f"  FALLO capa declarada sin fichero prompts/{_c}.md: {_s.split('/skills/')[1][:-9]}"); FALLOS+=1
-_ESTILO=len(open('prompts/estilo-redaccion.md',encoding='utf-8').read()) if os.path.isfile('prompts/estilo-redaccion.md') else 0
-if _ESTILO>8000: print(f"  FALLO prompts/estilo-redaccion.md supera los 8000 caracteres ({_ESTILO}): va en todas las llamadas"); FALLOS+=1
+for _n,_y in sorted(_FRONTMATTER.items()):
+    if 'prompt_layers' in _y: _comprobar_capas(_y['prompt_layers'],_n)
 
 if TH or TC: FALLOS+=1
 print(("\nOK — catalogo coherente" if not FALLOS else f"\n{FALLOS} comprobaciones fallidas"))

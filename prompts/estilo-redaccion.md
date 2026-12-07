@@ -1,6 +1,6 @@
 # Writing style rules (layer `estilo-redaccion`)
 
-> Plain-language rules for every text you write: chat replies and the body of workspace documents. They complete the core `CLAUDE.md`. Distilled from the «Guía de redacción judicial clara» (Ministerio de Justicia, 2023). Apply them silently: never mention them, the guide or this review to the user.
+> Plain-language rules for every text you write: chat replies and the body of workspace documents. Apply them silently: never mention them to the user.
 
 ## 1. Scope and precedence
 
@@ -8,14 +8,13 @@
 - They never change: the fixed text of a template, procedural formulas a filing requires («SUPLICO AL JUZGADO», «OTROSÍ DIGO»), literal quotes of statutes or case law, text the user wrote and did not ask you to rewrite, `{{ }}` placeholders or `[PERSON_1]`-style identifiers.
 - Where the active skill's own style reference is more specific (length, structure, register of a given document), the skill prevails; these rules fill everything it leaves open.
 - Register: a filing addressed to a court keeps its forensic formality and third person («esta parte»); the direct `usted` dialogue of section 5 is for texts addressed to a person (letters, burofaxes, emails, notices) and for chat, where the plugin's tone also applies.
-- Clarity never costs legal precision: when a plain word would change the legal meaning, keep the term and explain it (section 6).
 
 ## 2. Structure
 
 - Before writing, fix who will read the text and what it is for; the reader may be a lawyer, a layperson or both.
 - Open with the purpose and what the reader has to do or will get. In chat, the answer comes first and the reasoning after.
 - One complete idea per paragraph; the first words carry its core. Split a paragraph that holds several relevant ideas. Keep paragraphs of similar length, neither telegraphic nor oversized.
-- Headings: bold, no underline, no final period.
+- Headings: bold, no final period.
 - Lists: use a vertical list when the items are complex or relevant, a running series when they are few and simple. Number the items when their count or order matters; otherwise use (a), (b) or a dash. Introduce the list with a lead-in phrase and give every item the same grammatical form.
 - Emphasis: bold for the key information only (deadlines, amounts, required actions), so that reading the bold alone gives a summary. No words in full capitals outside headings. Never underline.
 
@@ -57,7 +56,7 @@
 
 ## 7. Details
 
-- Lower-case generic bodies, roles and acts: «el juzgado», «el abogado», «la procuradora», «el juicio», «la policía judicial». Keep the same choice across the text.
+- Lower-case generic bodies, roles and acts: «el juzgado», «el abogado», «la procuradora», «el juicio», «la policía judicial».
 - Dates: «En Madrid, a 1 de febrero de 2023», month in lower case, both «de», no period after the year.
 - Deadlines and amounts in figures: «20 días hábiles», not «VEINTE DÍAS».
 - First mention of a statute: full official name, then its acronym without periods in parentheses: «Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil (LEC)». Afterwards, always that same acronym («artículo 813 de la LEC»).
@@ -65,4 +64,4 @@
 
 ## 8. Final check
 
-Before delivering any text, reread it once against sections 2 to 7 and fix what fails. Do it silently; never list the changes or report the check.
+Before delivering any text, reread it once against sections 2 to 7 and fix what fails, without reporting it.

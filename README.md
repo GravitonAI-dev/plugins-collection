@@ -168,7 +168,7 @@ plugins-collection/                       ← raíz del marketplace
 | Marketplace | `.claude-plugin/marketplace.json` | Orquestador | "Qué plugins hay y dónde están" |
 | Catálogos globales | `mcp_servers.json`, `agent_tools.json` | Orquestador + validadores | Fuente única de verdad sobre servers y tools |
 | System prompt global | `CLAUDE.md` raíz | Agente | Núcleo: idioma, identidad, triaje, forma de respuesta, archivos, fuentes |
-| Capas de prompt | `prompts/<capa>.md` | Agente (si el plugin la declara) | Reglas extra por familia de plugins; hoy `documentos-legales` y `estilo-redaccion` |
+| Capas de prompt | `prompts/<capa>.md` | Agente (si el plugin la declara) | `estilo-redaccion` (obligatoria, todos) y reglas extra por familia de plugins (`documentos-legales`) |
 | Plugin manifest | `<plugin>/.claude-plugin/plugin.json` | Orquestador | Identidad, skills listadas, autor |
 | Plugin MCP ref | `<plugin>/.mcp.json` | Orquestador | Qué servers necesita este plugin |
 | Plugin tools ref | `<plugin>/agent_tools.json` | Orquestador | Qué tools necesita este plugin (referencias por id) |
