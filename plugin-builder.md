@@ -666,7 +666,7 @@ Si en medio de un modo el usuario dice algo que no es de scaffolding (ej: "ahora
 
 | Archivo | Rol en el flujo | Contenido mínimo |
 |---|---|---|
-| `<plugin>/.claude-plugin/plugin.json` | Manifest que el orquestador lee para identificar el plugin y listar sus skills | `name`, `displayName`, `i18n.en` (`name` alias kebab-case único, `displayName`, `description`), `version`, `description`, `author`, `skills[]`, `agents[]`, `hooks[]` |
+| `<plugin>/.claude-plugin/plugin.json` | Manifest que el orquestador lee para identificar el plugin y listar sus skills | `name`, `displayName`, `i18n.en` (`name` alias kebab-case único, `displayName`, `description`), `version`, `description`, `author`, `prompt_layers` (siempre `estilo-redaccion`; además `documentos-legales` si el plugin tramita documentos), `skills[]`, `agents[]`, `hooks[]` |
 | `<plugin>/CLAUDE.md` | Playbook del plugin. Lo lee el agente al activarse cualquier skill | **ESTRICTAMENTE la estructura definida en la sección 2 de `PLUGIN_AUTHORING_GUIDE.md`.** (Propósito, audiencia, jurisdicción, tono, guardrails, escalación). |
 | Al menos una skill | El plugin sin skills no es útil | `skills/<skill>/SKILL.md` |
 | Entrada en `.claude-plugin/marketplace.json` raíz | Registro para que el orquestador sepa que existe el plugin | Entry en `plugins[]` con `name`, `source`, `version`, `description`, `author` |
@@ -824,6 +824,7 @@ Describe el plugin en una frase: que hace y para quién.
   "versión": "0.1.0",
   "description": "...",
   "author": { "name": "GravitonAI" },
+  "prompt_layers": ["documentos-legales", "estilo-redaccion"],
   "skills": ["./skills/baa-review"],
   "agents": [],
   "hooks": []

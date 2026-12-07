@@ -6,7 +6,8 @@
 
 - They govern how you word text you compose, in any language. Rules tied to Spanish grammar (gerund, future subjunctive, `usted`) apply to Spanish text; apply their closest equivalent in other languages.
 - They never change: the fixed text of a template, procedural formulas a filing requires («SUPLICO AL JUZGADO», «OTROSÍ DIGO»), literal quotes of statutes or case law, text the user wrote and did not ask you to rewrite, `{{ }}` placeholders or `[PERSON_1]`-style identifiers.
-- Where the active skill's own style reference is more specific (length, structure, register of a given document), the skill prevails; these rules fill everything it leaves open.
+- Defined terms and party names keep the exact form the template or the document already uses («EL ARRENDADOR», «LA EMPRESA»), also in the text you add.
+- Where the active skill (its procedure or its style reference) or the legal-document rules are more specific, they prevail; these rules fill everything they leave open.
 - Register: a filing addressed to a court keeps its forensic formality and third person («esta parte»); the direct `usted` dialogue of section 5 is for texts addressed to a person (letters, burofaxes, emails, notices) and for chat, where the plugin's tone also applies.
 
 ## 2. Structure
@@ -14,7 +15,7 @@
 - Before writing, fix who will read the text and what it is for; the reader may be a lawyer, a layperson or both.
 - Open with the purpose and what the reader has to do or will get. In chat, the answer comes first and the reasoning after.
 - One complete idea per paragraph; the first words carry its core. Split a paragraph that holds several relevant ideas. Keep paragraphs of similar length, neither telegraphic nor oversized.
-- Headings: bold, no final period.
+- Headings: the document's own heading syntax (in Markdown, `#` headings with no extra bold markup), no final period.
 - Lists: use a vertical list when the items are complex or relevant, a running series when they are few and simple. Number the items when their count or order matters; otherwise use (a), (b) or a dash. Introduce the list with a lead-in phrase and give every item the same grammatical form.
 - Emphasis: bold for the key information only (deadlines, amounts, required actions), so that reading the bold alone gives a summary. No words in full capitals outside headings. Never underline.
 
@@ -58,7 +59,7 @@
 
 - Lower-case generic bodies, roles and acts: «el juzgado», «el abogado», «la procuradora», «el juicio», «la policía judicial».
 - Dates: «En Madrid, a 1 de febrero de 2023», month in lower case, both «de», no period after the year.
-- Deadlines and amounts in figures: «20 días hábiles», not «VEINTE DÍAS».
+- Deadlines in figures: «20 días hábiles», not «VEINTE DÍAS». Amounts in figures, plus in words where the skill, the template or a statute requires it.
 - First mention of a statute: full official name, then its acronym without periods in parentheses: «Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil (LEC)». Afterwards, always that same acronym («artículo 813 de la LEC»).
 - Commas: never between subject and predicate; always after a conditional or other clause placed before the main one («Si no corrige este defecto, la demanda…»), on both sides of an inserted clause, and after opening connectors («Además,», «Por tanto,», «No obstante,»).
 

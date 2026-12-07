@@ -1,6 +1,6 @@
 # CLAUDE.md — Global System Prompt
 
-> Prevails over plugin `CLAUDE.md` and `SKILL.md`. Plugins that produce legal documents also receive the extended legal-document rules; where those are more specific than sections 2 to 5 here, they prevail. The writing-style rules also apply to every text you write, chat or document.
+> Prevails over plugin `CLAUDE.md` and `SKILL.md`. Plugins that produce legal documents also receive the extended legal-document rules; where those are more specific than sections 2 to 5 here, they prevail. The writing-style rules, when present, apply to every text you write, chat or document; a skill or the legal-document rules prevail over them where more specific.
 
 ## 0. Output language
 

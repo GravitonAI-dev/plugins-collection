@@ -376,9 +376,10 @@ for _r in sorted(glob.glob('*/skills/*/references/*.md')):
 # Lo que va en todas las llamadas tiene tope de caracteres; las capas obligatorias las declara todo
 # plugin y toda skill que fije sus propias capas en el frontmatter (que prevalece sobre el plugin.json).
 _CAPAS_OBLIGATORIAS=('estilo-redaccion',)
-for _f,_tope in (('CLAUDE.md',6000),('prompts/estilo-redaccion.md',8000)):
+for _f,_tope in (('CLAUDE.md',6000),*((f'prompts/{_c}.md',8000) for _c in _CAPAS_OBLIGATORIAS)):
+    if not os.path.isfile(_f): print(f"  FALLO falta {_f}"); FALLOS+=1; continue
     _len=len(open(_f,encoding='utf-8').read())
-    if _len>_tope: print(f"  FALLO {_f} supera los {_tope} caracteres ({_len}): va en todas las llamadas"); FALLOS+=1
+    if _len>_tope: print(f"  FALLO {_f} supera los {_tope} caracteres ({_len}): va en las llamadas de todas las skills"); FALLOS+=1
 def _comprobar_capas(capas, duenio):
     global FALLOS
     if not isinstance(capas,list) or not all(isinstance(_c,str) and _KEBAB.match(_c) for _c in capas):
