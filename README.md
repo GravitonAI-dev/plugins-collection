@@ -520,6 +520,11 @@ no se puede invocar por nombre ni por alias. Llega a las apps en la siguiente
 sincronización con Updates-Manager, sin publicar versión de la app. Cada rama es
 un catálogo: se prueba en `develop` antes de llevarlo a `main`.
 
+`scripts/validar_skills.py` no exige a un plugin apagado que esté registrado en
+`marketplace.json` ni que su id y su alias sean únicos (sirve para guardar una
+copia de respaldo con el mismo `name`). Si se vuelve a encender, esas
+comprobaciones vuelven a aplicarse.
+
 Como cualquier cambio, sube la versión del plugin (PATCH) en `plugin.json` y en
 `marketplace.json` (§15). Para volver a encenderlo, se quita el campo. Para ver
 qué está apagado: `grep -rnE '"enabled": *false|^enabled: *false' */`.
