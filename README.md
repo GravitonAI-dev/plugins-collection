@@ -217,7 +217,7 @@ plugins-collection/                       ← raíz del marketplace
 
 ### 6.4 `CLAUDE.md` (raíz)
 
-**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (documento limpio e imprimible, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id).
+**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (documento limpio e imprimible, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id). Su sección 9 (`Writing style`) recoge las normas de estilo de redacción: lenguaje claro para todo lo que escribe el asistente, en el chat y en los documentos, con cualquier plugin o skill. La app inyecta `CLAUDE.md` o, para las skills con `interaction: conversational`, `CLAUDE.conversational.md`, así que la sección 9 está en los dos con el mismo texto (lo vigila `scripts/validar_skills.py`); se cambia en ambos a la vez. Las skills no repiten reglas generales de estilo: su referencia de estilo solo añade lo propio de su documento y, donde es más específica, prevalece.
 
 **Regla clave**: las reglas de un plugin solo pueden **estrechar** las reglas globales, nunca ampliarlas.
 
@@ -519,6 +519,11 @@ apagado al cargar el catálogo: no aparece en la app, el clasificador no lo ve y
 no se puede invocar por nombre ni por alias. Llega a las apps en la siguiente
 sincronización con Updates-Manager, sin publicar versión de la app. Cada rama es
 un catálogo: se prueba en `develop` antes de llevarlo a `main`.
+
+`scripts/validar_skills.py` no exige a un plugin apagado que esté registrado en
+`marketplace.json` ni que su id y su alias sean únicos (sirve para guardar una
+copia de respaldo con el mismo `name`). Si se vuelve a encender, esas
+comprobaciones vuelven a aplicarse.
 
 Como cualquier cambio, sube la versión del plugin (PATCH) en `plugin.json` y en
 `marketplace.json` (§15). Para volver a encenderlo, se quita el campo. Para ver

@@ -10,6 +10,8 @@ Comprueba, sobre cada `*/skills/*/SKILL.md`:
   3. Ramas        — enumera el producto cartesiano de los dominios de los vectores
                     que consume la Fase 1.3 y verifica que ninguna combinacion se
                     quede sin rama, y que ninguna reciba dos plantillas exclusivas.
+  4. Estilo       — la seccion `## 9. Writing style` es identica en `CLAUDE.md` y en
+                    `CLAUDE.conversational.md` (la app inyecta uno u otro segun la skill).
 
 Uso:  python3 scripts/validar_skills.py   (desde la raiz del repositorio)
 Salida: informe por skill y codigo de salida 1 si hay algun fallo.
@@ -153,6 +155,10 @@ _reg=set()
 if _os.path.exists(_market):
     _m=json.load(open(_market,encoding='utf-8'))
     _reg={p['name'] for p in _m.get('plugins',[])}
+# Plugins con `"enabled": false` (README §14.1): la app no los carga, asi que no cuentan para el
+# registro en marketplace.json ni para los ids y alias duplicados. Se siguen validando en lo demas.
+_APAGADOS={_pj.split('/')[0] for _pj in glob.glob('*/.claude-plugin/plugin.json')
+           if json.load(open(_pj,encoding='utf-8')).get('enabled') is False}
 for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
     _p=_pj.split('/')[0]
     _d=json.load(open(_pj,encoding='utf-8'))
@@ -162,6 +168,7 @@ for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
     _sobra=[s for s in _listadas if s not in _reales]
     if _falta: print(f"  FALLO skills en disco que {_p}/plugin.json no carga: {_falta}"); FALLOS+=1
     if _sobra: print(f"  FALLO skills listadas en {_p}/plugin.json que no existen: {_sobra}"); FALLOS+=1
+    if _p in _APAGADOS: continue
     if _p not in _reg: print(f"  FALLO plugin sin registrar en marketplace.json: {_p}"); FALLOS+=1
     if _d.get('version')!=[x for x in _m.get('plugins',[]) if x['name']==_p][0].get('version') if _p in _reg else False:
         print(f"  FALLO version distinta entre {_p}/plugin.json y marketplace.json"); FALLOS+=1
@@ -291,8 +298,8 @@ for _s in sorted(glob.glob('*/skills/*/SKILL.md')):
         print(f"  FALLO ley base en i18n.en.description no en negrita: {_n}"); FALLOS+=1
 _PIDS={}
 for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
-    _p=_pj.split('/')[0]; _d=json.load(open(_pj,encoding='utf-8'))
-    _reclamar(_PIDS,_d.get('name'),_p,'id de plugin')
+    _p=_pj.split('/')[0]; _d=json.load(open(_pj,encoding='utf-8')); _cuenta=_p not in _APAGADOS
+    if _cuenta: _reclamar(_PIDS,_d.get('name'),_p,'id de plugin')
     _comprobar_enabled(_d,_p)
     if not str(_d.get('displayName') or '').strip(): print(f"  FALLO plugin sin displayName: {_p}"); FALLOS+=1
     _i=_d.get('i18n')
@@ -302,10 +309,11 @@ for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
         if not isinstance(_v,dict): print(f"  FALLO i18n.{_lang} no es un bloque: {_p}"); FALLOS+=1; continue
         for _k in ('name','displayName','description'):
             if not str(_v.get(_k) or '').strip(): print(f"  FALLO i18n.{_lang}.{_k} vacio: {_p}"); FALLOS+=1
-        _reclamar(_PIDS,_v.get('name'),_p,f'alias i18n.{_lang}.name')
+        if _cuenta: _reclamar(_PIDS,_v.get('name'),_p,f'alias i18n.{_lang}.name')
 
 _mkd={e['name']:e for e in json.load(open('.claude-plugin/marketplace.json',encoding='utf-8'))['plugins']}
 for _pj in sorted(glob.glob('*/.claude-plugin/plugin.json')):
+    if _pj.split('/')[0] in _APAGADOS: continue
     _d=json.load(open(_pj,encoding='utf-8')); _e=_mkd.get(_d['name'])
     if not _e: continue
     if _e.get('description')!=_d.get('description'):
@@ -357,6 +365,16 @@ for _r in sorted(glob.glob('*/skills/*/references/*.md')):
         except ValueError as _e: print(f"  FALLO datos de la maqueta {_maq} no son JSON valido: {_r} ({_e})"); FALLOS+=1; continue
         for _id,_g in (_d.get('graficos') or {}).items():
             if _g.get('tipo') not in _TIPOS_MOTOR: print(f"  FALLO tipo de grafico desconocido en la maqueta {_maq}: {_id} {_g.get('tipo')}"); FALLOS+=1
+
+# ---------------------------------------------------------------- estilo de redaccion (README, seccion 6.4)
+# La app inyecta CLAUDE.md o CLAUDE.conversational.md segun la skill: las normas de estilo van en los
+# dos, y tienen que ser el mismo texto para que ninguna skill quede con una version vieja.
+_ESTILO=re.compile(r'^## 9\. Writing style\n.*?(?=^## |\Z)',re.S|re.M)
+_estilos={_f:_ESTILO.search(open(_f,encoding='utf-8').read()) for _f in ('CLAUDE.md','CLAUDE.conversational.md')}
+for _f,_m in _estilos.items():
+    if not _m: print(f"  FALLO {_f} sin la seccion '## 9. Writing style'"); FALLOS+=1
+if all(_estilos.values()) and len({_m.group(0).strip() for _m in _estilos.values()})>1:
+    print("  FALLO la seccion '## 9. Writing style' difiere entre CLAUDE.md y CLAUDE.conversational.md"); FALLOS+=1
 
 if TH or TC: FALLOS+=1
 print(("\nOK — catalogo coherente" if not FALLOS else f"\n{FALLOS} comprobaciones fallidas"))
