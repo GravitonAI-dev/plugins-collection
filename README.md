@@ -217,7 +217,7 @@ plugins-collection/                       ← raíz del marketplace
 
 ### 6.4 `CLAUDE.md` (raíz)
 
-**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (documento limpio e imprimible, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id).
+**Rol en el flujo**: system prompt global. Lo lee el agente antes que cualquier `CLAUDE.md` de plugin. Define idioma (español), tono (profesional, sin emojis), guardrails (documento limpio e imprimible, atribución, defaults conservadores, gates, privacidad), convenciones (IDs con prefijo `io.gravitonai.`, semver, referencia por id). Su sección 9 (`Writing style`) recoge las normas de estilo de redacción: lenguaje claro para todo lo que escribe el asistente, en el chat y en los documentos, con cualquier plugin o skill. La app inyecta `CLAUDE.md` o, para las skills con `interaction: conversational`, `CLAUDE.conversational.md`, así que la sección 9 está en los dos con el mismo texto (lo vigila `scripts/validar_skills.py`); se cambia en ambos a la vez. Las skills no repiten reglas generales de estilo: su referencia de estilo solo añade lo propio de su documento y, donde es más específica, prevalece.
 
 **Regla clave**: las reglas de un plugin solo pueden **estrechar** las reglas globales, nunca ampliarlas.
 

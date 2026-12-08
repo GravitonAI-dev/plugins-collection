@@ -10,6 +10,8 @@ Comprueba, sobre cada `*/skills/*/SKILL.md`:
   3. Ramas        — enumera el producto cartesiano de los dominios de los vectores
                     que consume la Fase 1.3 y verifica que ninguna combinacion se
                     quede sin rama, y que ninguna reciba dos plantillas exclusivas.
+  4. Estilo       — la seccion `## 9. Writing style` es identica en `CLAUDE.md` y en
+                    `CLAUDE.conversational.md` (la app inyecta uno u otro segun la skill).
 
 Uso:  python3 scripts/validar_skills.py   (desde la raiz del repositorio)
 Salida: informe por skill y codigo de salida 1 si hay algun fallo.
@@ -357,6 +359,16 @@ for _r in sorted(glob.glob('*/skills/*/references/*.md')):
         except ValueError as _e: print(f"  FALLO datos de la maqueta {_maq} no son JSON valido: {_r} ({_e})"); FALLOS+=1; continue
         for _id,_g in (_d.get('graficos') or {}).items():
             if _g.get('tipo') not in _TIPOS_MOTOR: print(f"  FALLO tipo de grafico desconocido en la maqueta {_maq}: {_id} {_g.get('tipo')}"); FALLOS+=1
+
+# ---------------------------------------------------------------- estilo de redaccion (README, seccion 6.4)
+# La app inyecta CLAUDE.md o CLAUDE.conversational.md segun la skill: las normas de estilo van en los
+# dos, y tienen que ser el mismo texto para que ninguna skill quede con una version vieja.
+_ESTILO=re.compile(r'^## 9\. Writing style\n.*?(?=^## |\Z)',re.S|re.M)
+_estilos={_f:_ESTILO.search(open(_f,encoding='utf-8').read()) for _f in ('CLAUDE.md','CLAUDE.conversational.md')}
+for _f,_m in _estilos.items():
+    if not _m: print(f"  FALLO {_f} sin la seccion '## 9. Writing style'"); FALLOS+=1
+if all(_estilos.values()) and len({_m.group(0).strip() for _m in _estilos.values()})>1:
+    print("  FALLO la seccion '## 9. Writing style' difiere entre CLAUDE.md y CLAUDE.conversational.md"); FALLOS+=1
 
 if TH or TC: FALLOS+=1
 print(("\nOK — catalogo coherente" if not FALLOS else f"\n{FALLOS} comprobaciones fallidas"))
