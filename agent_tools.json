@@ -1696,7 +1696,7 @@
     {
       "id": "io.gravitonai.tools.search_case_law",
       "name": "search_case_law",
-      "description": "Busca qué han resuelto los tribunales ordinarios españoles (Tribunal Supremo, Audiencia Nacional, TSJ, Audiencias Provinciales y juzgados) sobre una cuestión jurídica. Encuentra en fuentes jurídicas secundarias las resoluciones que se citan, las ordena por cuántas fuentes distintas las citan y comprueba las primeras en el CENDOJ. Úsala, antes que web_search, para jurisprudencia ordinaria, o para convertir una pista devuelta por otro motor (challenged_decisions de search_tc, referring_court de search_eu_law) en su referencia oficial, con su número de recurso o de resolución en filters. question: la cuestión completa en una frase. queries: de 1 a 3 consultas de 2-5 palabras clave. Cada hit trae status: \"verified\" (con decision: roj, ecli, url del CENDOJ) o \"unverified\" (solo consta lo que afirma la fuente de cited_by: se le atribuye y se enlaza esa fuente, sin añadirle ROJ ni ECLI). Con un ROJ o ECLI concreto, get_cendoj_decision. Es nativa: está en todos los chats sin declararla. Sustituye a search_cendoj, que ya no se ofrece al modelo.",
+      "description": "Busca qué han resuelto los tribunales ordinarios españoles (Tribunal Supremo, Audiencia Nacional, TSJ, Audiencias Provinciales y juzgados) sobre una cuestión jurídica. Encuentra en fuentes jurídicas secundarias las resoluciones que se citan, las ordena por cuántas fuentes distintas las citan y comprueba las primeras en el CENDOJ. Úsala, antes que web_search, para jurisprudencia ordinaria, o para convertir una pista devuelta por otro motor (challenged_decisions de search_tc, referring_court de search_eu_law) en su referencia oficial, con su número de recurso o de resolución en filters. question: la cuestión completa en una frase. queries: de 1 a 3 consultas de 2-5 palabras clave. Cada hit trae status: \"verified\" (con decision: roj, ecli, url del CENDOJ) o \"unverified\" (solo consta lo que afirma la fuente de cited_by: se le atribuye y se enlaza esa fuente, sin añadirle ROJ ni ECLI). known_decisions: las sentencias que el modelo recuerda (órgano y nº de sentencia), para que el CENDOJ las confirme. Con un ROJ o ECLI concreto, get_cendoj_decision. Es nativa: está en todos los chats sin declararla. Sustituye a search_cendoj, que ya no se ofrece al modelo.",
       "version": "1.0.0",
       "input_schema": {
         "type": "object",
@@ -1788,6 +1788,26 @@
               }
             },
             "additionalProperties": false
+          },
+          "known_decisions": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "properties": {
+                "court": {
+                  "type": "string",
+                  "enum": ["an", "ap", "ts", "tsj"]
+                },
+                "number": {
+                  "type": "string",
+                  "description": "Nº de sentencia, p. ej. 805/2020 (no el ROJ)."
+                }
+              },
+              "required": ["court", "number"],
+              "additionalProperties": false
+            },
+            "description": "Sentencias que el modelo recuerda, para comprobarlas en el CENDOJ: vuelven verified con su ficha y su ROJ real, o not_found."
           }
         },
         "required": [
@@ -1807,7 +1827,7 @@
             "properties": {
               "hits": {
                 "type": "array",
-                "description": "Cada hit: citation (la resolución, como la cita la fuente), status (verified | unverified), date, cited_by (title, url y passage de cada fuente que la cita), y, si está verificada, decision (roj, ecli, kind, court, chamber, municipality, date, decision_number, case_number, rapporteur, title, url) y summary. verify_with nombra la tool con la que comprobar una del Tribunal Constitucional o del TJUE."
+                "description": "Cada hit: citation (la resolución, como la cita la fuente), status (verified | unverified | not_found: propuesta en known_decisions que el CENDOJ no tiene, no se cita), date, cited_by (title, url y passage de cada fuente que la cita), y, si está verificada, decision (roj, ecli, kind, court, chamber, municipality, date, decision_number, case_number, rapporteur, title, url) y summary. not_a_roj: citation es el nº de sentencia, no un ROJ (no sirve en get_cendoj_decision). verify_with nombra la tool con la que comprobar una del Tribunal Constitucional o del TJUE."
               },
               "warnings": {
                 "type": "array",
